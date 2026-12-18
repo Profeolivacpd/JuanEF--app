@@ -3255,7 +3255,7 @@
     "cursos": [
       6
     ],
-    "tipo": "motor",
+    "tipo": "deporte alternativo",
     "espacio": "Cancha cuadrada dividida en cuadrantes",
     "alumnos_min": null,
     "alumnos_max": null,
@@ -3323,7 +3323,7 @@
     "cursos": [
       6
     ],
-    "tipo": "motor",
+    "tipo": "deporte alternativo",
     "espacio": "campo de juego de dimensiones aproximadas a las de un campo de fútbol pero más estrecho",
     "alumnos_min": null,
     "alumnos_max": null,
@@ -3417,7 +3417,7 @@
     "cursos": [
       6
     ],
-    "tipo": "motor",
+    "tipo": "deporte alternativo",
     "espacio": "",
     "alumnos_min": null,
     "alumnos_max": null,
@@ -3484,7 +3484,7 @@
     "cursos": [
       6
     ],
-    "tipo": "motor",
+    "tipo": "deporte alternativo",
     "espacio": "campo de fútbol sala o balonmano",
     "alumnos_min": null,
     "alumnos_max": null,
@@ -3588,7 +3588,7 @@
     "cursos": [
       6
     ],
-    "tipo": "motor",
+    "tipo": "deporte alternativo",
     "espacio": "campo rectangular dividido en dos mitades",
     "alumnos_min": null,
     "alumnos_max": null,
@@ -3695,7 +3695,7 @@
     "cursos": [
       6
     ],
-    "tipo": "motor",
+    "tipo": "deporte alternativo",
     "espacio": "superficie de juego rectangular",
     "alumnos_min": null,
     "alumnos_max": null,
@@ -3822,7 +3822,7 @@
     "cursos": [
       6
     ],
-    "tipo": "motor",
+    "tipo": "deporte alternativo",
     "espacio": "Media pista o pista completa de pádel",
     "alumnos_min": null,
     "alumnos_max": null,
@@ -3893,7 +3893,7 @@
     "cursos": [
       6
     ],
-    "tipo": "motor",
+    "tipo": "deporte alternativo",
     "espacio": "",
     "alumnos_min": null,
     "alumnos_max": null,
@@ -3929,7 +3929,7 @@
     "cursos": [
       6
     ],
-    "tipo": "motor",
+    "tipo": "deporte alternativo",
     "espacio": "",
     "alumnos_min": null,
     "alumnos_max": null,
@@ -4279,7 +4279,7 @@
     "cursos": [
       6
     ],
-    "tipo": "motor",
+    "tipo": "deporte alternativo",
     "espacio": "",
     "alumnos_min": null,
     "alumnos_max": null,
@@ -4385,7 +4385,7 @@
     "cursos": [
       6
     ],
-    "tipo": "motor",
+    "tipo": "deporte alternativo",
     "espacio": "",
     "alumnos_min": null,
     "alumnos_max": null,
@@ -4452,7 +4452,7 @@
     "cursos": [
       6
     ],
-    "tipo": "motor",
+    "tipo": "deporte alternativo",
     "espacio": "cancha de fútbol sala o balonmano",
     "alumnos_min": null,
     "alumnos_max": null,
