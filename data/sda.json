@@ -2,18 +2,37 @@
   {
     "id": "sda1",
     "titulo": "El arte del equilibrio",
-    "cursos": [6],
+    "cursos": [
+      6
+    ],
     "trimestre": 1,
     "temporalizacion": "10 sesiones: 1-8 en octubre, 9-10 en noviembre",
-    "num_sesiones": 10,
+    "num_sesiones": 11,
     "criterios_evaluacion": [
-      { "codigo": "6.1.2", "texto": "Activación corporal, dosificar el esfuerzo, higiene y rutinas saludables" },
-      { "codigo": "6.2.1", "texto": "Proyectos motores individual y colaborativos, secuencia acciones y valora el proceso y el resultado" },
-      { "codigo": "6.2.3", "texto": "Adquiere un control y dominio corporal y resuelve problemas en situaciones motrices" }
+      {
+        "codigo": "6.1.2",
+        "texto": "Activación corporal, dosificar el esfuerzo, higiene y rutinas saludables"
+      },
+      {
+        "codigo": "6.2.1",
+        "texto": "Proyectos motores individual y colaborativos, secuencia acciones y valora el proceso y el resultado"
+      },
+      {
+        "codigo": "6.2.3",
+        "texto": "Adquiere un control y dominio corporal y resuelve problemas en situaciones motrices"
+      }
     ],
     "metodologia": "Aprendizaje por descubrimiento, cooperativo, Flipped Classroom, aprendizaje a través del juego y basado en problemas",
-    "producto_final": "Visual Thinking sobre coordinación y equilibrio, con al menos 6 ejercicios ilustrados; se entrega en Classroom.",
-    "recursos": [],
+    "producto_final": "Visual Thinking: representación gráfica y estructurada del tema (coordinación y equilibrio) con dibujos, iconos y texto mínimo; al menos 6 ejercicios ilustrados (3 de coordinación y 3 de equilibrio), con título, autor/es y curso; se entrega en Classroom. Alumnado lesionado: mini-proyecto «Mi cuaderno del equilibrio y la coordinación».",
+    "recursos": [
+      {
+        "tipo": "tecnologico",
+        "titulo": "Kahoots sobre coordinación y equilibrio",
+        "url": "https://create.kahoot.it/details/46901448-8986-4eb5-9725-3e7111c42382",
+        "sesion": 11,
+        "descripcion": "Realizar diferentes kahoots sobre coordinación y equilibrio. Ordenador por alumno/a y pantalla para su visualización."
+      }
+    ],
     "descripcion": "",
     "archivo_origen": "SDA 1. El arte del equilibrio (2).pdf"
   }

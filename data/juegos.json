@@ -6,14 +6,82 @@
     "sesion": 1,
     "fase": "activacion",
     "orden": 1,
-    "cursos": [6],
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Pista",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "ladrillos"
+    ],
+    "organizacion": "Gran grupo; uno se la queda",
+    "desarrollo": "se la queda un alumnos/a que hace de torito y tratan de pillar a los demás. Al que pillan, pasa a ser torito y el compañero/a se salva. Los demás alumnos/as para no ser pillados se pueden subir en alto (encima de unos ladrillos distribuidos por la pista) y mantener el equilibrio.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-02",
+    "nombre": "Circuito coordinación y equilibrio",
+    "sda_id": "sda1",
+    "sesion": 1,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Cancha",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos",
+      "conos pequeños",
+      "aros",
+      "pelota"
+    ],
+    "organizacion": "Individual, cada estudiante en un cono de las esquinas",
+    "desarrollo": "1. Cada estudiante comienza desde un cono en las esquinas de la cancha. 2. En el centro, deben sujetar los conos pequeños con los pies y saltar, colocándolos dentro de los aros. 3. Al terminar, regresan al cono de inicio y corren alrededor de todos los conos de la cancha. 4. Finalmente, corren al centro y atrapan la pelota desde el cono central.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DPO34MNjQcK/",
+        "titulo": "Circuito coordinación y equilibrio",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-03",
+    "nombre": "Carrera de ladrillos",
+    "sda_id": "sda1",
+    "sesion": 1,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
     "tipo": "motor",
     "espacio": "",
     "alumnos_min": null,
     "alumnos_max": null,
-    "material": ["ladrillos"],
-    "organizacion": "Gran grupo; uno se la queda",
-    "desarrollo": "Se la queda un alumno/a que hace de torito y trata de pillar a los demás. Al que pillan, pasa a ser torito y el compañero/a se salva. Los demás, para no ser pillados, se pueden subir en alto (encima de unos ladrillos distribuidos por la pista) y mantener el equilibrio.",
+    "material": [
+      "ladrillos"
+    ],
+    "organizacion": "4 o 5 equipos",
+    "desarrollo": "Se forman 4 o 5 equipos y deben ir desde la salida hasta la meta pisando solo los ladrillos. El recorrido se debe hacer solamente con los ladrillos, de modo que siempre debe estar encima de uno y los ladrillos no usados se van pasando delante para así avanzar.",
+    "reglas": [],
     "variantes": [],
     "adaptaciones_neae": "",
     "videos": [],
@@ -28,19 +96,1656 @@
     "sesion": 1,
     "fase": "aplicacion",
     "orden": 4,
-    "cursos": [6],
+    "cursos": [
+      6
+    ],
     "tipo": "motor",
     "espacio": "",
     "alumnos_min": null,
     "alumnos_max": null,
-    "material": ["conos"],
-    "organizacion": "4 o 5 equipos, por relevos",
-    "desarrollo": "Se forman 4 o 5 equipos y deben ir desde la salida hasta una zona delimitada, para invertir las posiciones de los conos, y llevarlos hasta su zona y dar el relevo al compañero/a. Gana quien consigue recoger más conos.",
+    "material": [
+      "conos"
+    ],
+    "organizacion": "4 o 5 equipos, relevos",
+    "desarrollo": "Se forman 4 o 5 equipos y deben ir desde la salida hasta una zona delimitada, para invertir las posiciones de los conos, y llevarlos hasta su zona y dar el relevo al compañero/a. Gana quien consigue recoger mas conos.",
+    "reglas": [],
     "variantes": [],
     "adaptaciones_neae": "",
     "videos": [
-      { "url": "https://www.instagram.com/p/Dfeu22uuyd0/", "titulo": "Los recolectores", "plataforma": "instagram" }
+      {
+        "url": "https://www.instagram.com/p/Dfeu22uuyd0/",
+        "titulo": "Los recolectores",
+        "plataforma": "instagram"
+      }
     ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-05",
+    "nombre": "La torre más alta",
+    "sda_id": "sda1",
+    "sesion": 1,
+    "fase": "aplicacion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelota",
+      "ladrillos"
+    ],
+    "organizacion": "Equipos",
+    "desarrollo": "Debemos lanzar la pelota desde la posición inicial a un compañero/a situado encima de un ladrillo. Si logra recepcionarla bien, consigues ese ladrillo. El equipo que consiga realizar la torre más alta, gana.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/Dd6oeqtyCq1/",
+        "titulo": "La torre más alta",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-06",
+    "nombre": "Desequilibrio con cuerda",
+    "sda_id": "sda1",
+    "sesion": 1,
+    "fase": "conclusion",
+    "orden": 6,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "ladrillos",
+      "cuerdas"
+    ],
+    "organizacion": "Parejas en postas",
+    "desarrollo": "Se establecen varias postas, donde colocaremos dos ladrillos enfrente de otros dos. Ambos alumnos/as compartirán una cuerda, que tirando de ellas deberán desequilibrar al compañero/a.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-07",
+    "nombre": "Casa Pica",
+    "sda_id": "sda1",
+    "sesion": 2,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "picas"
+    ],
+    "organizacion": "Gran grupo; uno se la queda",
+    "desarrollo": "Se la queda uno/a, y tiene que intentar pillar a los demás, que pueden agarrar una pica para salvarse (si otro compañero le pide la pica debe dejarla). Cuando logré pillar a uno/a, se la pasa a quedar.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-08",
+    "nombre": "Relevo de picas",
+    "sda_id": "sda1",
+    "sesion": 2,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "picas"
+    ],
+    "organizacion": "Cuatro Grupos",
+    "desarrollo": "Cuatro Grupos . Cada grupo con una pica. A La señal los primeros de cada grupo salen andando con la pica en la palma de la mano, recorren seis metros y vuelven dando el relevo al compañero. Cada vez que la pica se cae un punto de penalización (no vale agarrarla). VARIANTE: Con la mano izquierda, derecha. Ídem corriendo.",
+    "reglas": [
+      "Cada vez que la pica se cae un punto de penalización (no vale agarrarla)."
+    ],
+    "variantes": [
+      "Con la mano izquierda, derecha. Ídem corriendo."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-09",
+    "nombre": "Pescar conos",
+    "sda_id": "sda1",
+    "sesion": 2,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "picas",
+      "conos"
+    ],
+    "organizacion": "Cuatro grupos, en diferentes esquinas",
+    "desarrollo": "Cuatro grupos, colocados en diferentes esquinas, deberán salir con una pica a recolectar conos y trasladarlos a su sitio. El grupo que más conos logré capturar gana.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DFASst5xIzy/",
+        "titulo": "Pescar conos",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-10",
+    "nombre": "Camino de aros",
+    "sda_id": "sda1",
+    "sesion": 2,
+    "fase": "aplicacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "picas"
+    ],
+    "organizacion": "Cuatro grupo",
+    "desarrollo": "Cuatro grupo. Con dos aros y una pica, deben intentar llegar hasta la meta, que es un aro que se encuentra a unos 6 metros de distancia. Para ello, tienen que combinar movimientos coordinativos de manos (pica para mover los aros) y pies (al pasar de un aro a otro). Además de precisión y el control al mover el aro con la pica. Y el equilibrio con los saltos.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DEitnV9tZvc/",
+        "titulo": "Camino de aros",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-11",
+    "nombre": "Cono cooperativo",
+    "sda_id": "sda1",
+    "sesion": 2,
+    "fase": "aplicacion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "picas",
+      "3 conos grandes sin agujero",
+      "3 conos pequeños con agujero"
+    ],
+    "organizacion": "Dos grupos en círculo",
+    "desarrollo": "Dos grupos en círculo, cada uno con una pica. Deberán de pasarse diferentes conos, 3 conos grandes sin agujero y 3 conos pequeños con agujeros. El grupo que antes complete la vuelta con los diferentes cono, ganará un punto.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DFBqzkJA882/",
+        "titulo": "Cono cooperativo",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-12",
+    "nombre": "La pica",
+    "sda_id": "sda1",
+    "sesion": 2,
+    "fase": "conclusion",
+    "orden": 6,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pica"
+    ],
+    "organizacion": "Gran grupo en círculo",
+    "desarrollo": "Gran grupo en círculo, se coloca un compañero/a en medio del círculo con una pica. En ese momento, nombrará a otro compañero/a que deberá salir a por la pica, antes de que caiga al suelo. Cada alumno/a tendrá tres vidas.",
+    "reglas": [
+      "Cada alumno/a tendrá tres vidas."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-13",
+    "nombre": "Pillar por parejas",
+    "sda_id": "sda1",
+    "sesion": 3,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "Por parejas agarrados de la mano",
+    "desarrollo": "Por parejas agarrados de la mano. Una pareja se la queda, y tiene que pillar a otras pareja. Cuando lo logre, se la quedará la pareja que ha sido pillada. No vale volver.",
+    "reglas": [
+      "No vale volver."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-14",
+    "nombre": "Carrera de Sapos",
+    "sda_id": "sda1",
+    "sesion": 3,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "cono"
+    ],
+    "organizacion": "Dos equipos",
+    "desarrollo": "Se enfrentan dos equipos. Deben ir recogiendo los aros, saltando de uno en uno. El primero que logre recoger todos lo aros y colocarlo en en el cono gana.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DBd5p4Opdab/",
+        "titulo": "Carrera de Sapos",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-15",
+    "nombre": "Futbol-parejas o tríos",
+    "sda_id": "sda1",
+    "sesion": 3,
+    "fase": "activacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Cancha de baloncesto",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón",
+      "porterías"
+    ],
+    "organizacion": "Cuatro equipos",
+    "desarrollo": "Cuatro equipos, en la cancha de baloncesto y se juega sin porteros. Las mismas reglas de fútbol, pero con la única norma que deben ir en todo momento agarrados de la mano. Si se sueltan de la mano y golpean el balón sería falta para el otro equipo. variante: Si se juegan con porteros. Los porteros deben ir también agarrados y si se sueltan los porteros, provocarían penalti. Tenemos que tener en cuenta, que las porterías son más grande de lo normal.",
+    "reglas": [
+      "Las mismas reglas de fútbol, pero con la única norma que deben ir en todo momento agarrados de la mano.",
+      "Si se sueltan de la mano y golpean el balón sería falta para el otro equipo."
+    ],
+    "variantes": [
+      "Si se juegan con porteros. Los porteros deben ir también agarrados y si se sueltan los porteros, provocarían penalti. Tenemos que tener en cuenta, que las porterías son más grande de lo normal."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=abP4z_mBnZ4",
+        "titulo": "Futbol-parejas o tríos",
+        "plataforma": "youtube"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-16",
+    "nombre": "Cazador de aros",
+    "sda_id": "sda1",
+    "sesion": 3,
+    "fase": "activacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros"
+    ],
+    "organizacion": "Gran grupo en círculo",
+    "desarrollo": "En gran grupo en círculo, cada uno dentro de un aro. Un compañeros/a se la queda en medio y debe intentar meterse dentro de un aro a la señal del profesor/a. A esa señal, todo el alumnado que está dentro de un aro debe cambiar de aro. V: Se puede jugar por colores, y sólo se cambiaría el alumnado que tenga el aro de dicho color.",
+    "reglas": [],
+    "variantes": [
+      "Se puede jugar por colores, y sólo se cambiaría el alumnado que tenga el aro de dicho color."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DBhIp7DvzHf/",
+        "titulo": "Cazador de aros",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-17",
+    "nombre": "Pin y Pon",
+    "sda_id": "sda1",
+    "sesion": 3,
+    "fase": "conclusion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "Gran grupo. Dispuestos en círculo",
+    "desarrollo": "Gran grupo. Dispuestos en círculo. Se trata de que cada alumno /a diga un número siguiendo el orden, pero siempre teniendo en cuenta que el nº que tenga 5 (ya sea 5, 15, 25, …) será sustituido por la palabra \"Pin\", y el nº que tenga 9 (ya sea 9, 19, 29, …) será sustituido por la palabra \"Pon\". El alumno /a que se equivoque o tarde mucho en decirlo será eliminado /a y saldrá del círculo. Gana el alumno /a que se queda último /a.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-18",
+    "nombre": "Vuelta Americana",
+    "sda_id": "sda1",
+    "sesion": 4,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Campo",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos"
+    ],
+    "organizacion": "Gran grupo, con alumnado supervisor en cada cono",
+    "desarrollo": "Juego de carrera continua en el que el alumnado corre alrededor del campo sin ser el último en pasar por los conos colocados en los extremos y laterales. Cada cono tiene un alumno supervisor que anota un punto a quien pase último; al acumular tres puntos, el jugador realiza una prueba física. Cuando el profesor dice \"¡Cambio!\", todos deben invertir el sentido de la carrera, lo que exige atención y rapidez. Este juego permite trabajar la resistencia cardiovascular de forma lúdica y motivadora, evitando la monotonía de correr en círculos.",
+    "reglas": [
+      "Cada cono tiene un alumno supervisor que anota un punto a quien pase último; al acumular tres puntos, el jugador realiza una prueba física.",
+      "Cuando el profesor dice \"¡Cambio!\", todos deben invertir el sentido de la carrera."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DDpH0tAo5bE/",
+        "titulo": "Vuelta Americana",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-19",
+    "nombre": "Abrazados",
+    "sda_id": "sda1",
+    "sesion": 4,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "churros pequeños",
+      "ladrillos (5-6)"
+    ],
+    "organizacion": "En gran grupo. Se la quedan 4",
+    "desarrollo": "En gran grupo. Se la quedan 4. Los que se la quedan llevan un pequeño churro en la mano para identificarse. Cuando pillen a alguien le tienen que dar el churro que lleva en la mano. Por el suelo se dispersan diferentes ladrillos (5-6). Los que se quieran salvar tienen que subirse a uno de estos ladrillos abrazados a otro compañero/a.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-20",
+    "nombre": "Transporte de conos con los pies",
+    "sda_id": "sda1",
+    "sesion": 4,
+    "fase": "activacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos"
+    ],
+    "organizacion": "Cuatro Grupos",
+    "desarrollo": "Cuatro Grupos. Cada grupo tiene que transportar una serie de conos dando saltos con los pies juntos. El primer grupo en transportarlos todos, gana un punto.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-22",
+    "nombre": "El látigo",
+    "sda_id": "sda1",
+    "sesion": 4,
+    "fase": "activacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Se acota una pequeña zona",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelota atada a una cuerda"
+    ],
+    "organizacion": "El profesor en el centro; el resto del grupo alrededor",
+    "desarrollo": "Se acota una pequeña zona y el profesor con una pelota atada a una cuerda, intentará dar al alumnado para quitarle vidas. Éste la hará girar por arriba y por debajo con cuidado y el resto tratará de no ser tocado con ella al saltar o agachándose.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-23",
+    "nombre": "Traspaso de pelotas",
+    "sda_id": "sda1",
+    "sesion": 4,
+    "fase": "conclusion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "pelotas"
+    ],
+    "organizacion": "Individual",
+    "desarrollo": "Se colocan dos aros juntos y el alumno mirando en una dirección. El juego consiste en pasar las pelotas de un lado a otro, dando saltos sobre los aros con los dos pies de 180º. Ganará el jugador que antes consiga pasar las pelotas de un lugar a otro.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DDhY-mWNpGv/",
+        "titulo": "Traspaso de pelotas",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-24",
+    "nombre": "Comecocos",
+    "sda_id": "sda1",
+    "sesion": 5,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Pista con líneas",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "peto"
+    ],
+    "organizacion": "Gran grupo; uno se la queda",
+    "desarrollo": "deben correr por las líneas y sin salirse de las mismas, deben evitar ser atrapados por el alumno/a que se la queda. El alumno que se la queda pasará un peto para atrapar.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=1siwrMg-fwg",
+        "titulo": "Comecocos",
+        "plataforma": "youtube"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-25",
+    "nombre": "Pasar el aro por la cuerda",
+    "sda_id": "sda1",
+    "sesion": 5,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "cuerda larga"
+    ],
+    "organizacion": "Dos grupos",
+    "desarrollo": "Dos grupos. Se coloca un alumno/a frente a otro unidos por una cuerda larga. El objetivo del juego es pasar los aros que tiene el alumno/a 1 a través de su cuerpo y la cuerda al alumno/a 2.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/tv/Cc3VjJbggVM/",
+        "titulo": "Pasar el aro por la cuerda",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-26",
+    "nombre": "Transporte de aros con la barriga",
+    "sda_id": "sda1",
+    "sesion": 5,
+    "fase": "activacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "cono"
+    ],
+    "organizacion": "Grupos de 6. Por parejas",
+    "desarrollo": "Grupos de 6. Por parejas, deben transportar un aro de un lugar a otro, si se le cae deben empezar donde se les ha caído. E introducir el aro dentro del cono de llegada.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-27",
+    "nombre": "Carrera de Orugas",
+    "sda_id": "sda1",
+    "sesion": 5,
+    "fase": "activacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos",
+      "aros"
+    ],
+    "organizacion": "Grupo de 6, en fila india",
+    "desarrollo": "Grupo de 6. Colocamos unos conos entre el alumnado y en fila india deben ir pasando esos aros de cono en cono hacia detrás. El equipo que antes logre colocar todos los conos en el último, ganaría. El alumnado estaría sentado entre los conos.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-28",
+    "nombre": "Cilball",
+    "sda_id": "sda1",
+    "sesion": 5,
+    "fase": "activacion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "dos torres de conos",
+      "dos pelotas blandas"
+    ],
+    "organizacion": "Dos equipos",
+    "desarrollo": "Juego muy parecido al balontiro. Dos torres de conos y dos pelotas blandas. ✅ Ganas derribando la torre rival o eliminando a todo el equipo contrario ✅ Los eliminados siguen jugando desde la zona de apoyo, con un rol activo ✅ ¡Siempre pasan cosas! Ataque, defensa y cooperación al mismo tiempo",
+    "reglas": [
+      "Ganas derribando la torre rival o eliminando a todo el equipo contrario.",
+      "Los eliminados siguen jugando desde la zona de apoyo, con un rol activo."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DO_qPuCDcM8/",
+        "titulo": "Cilball",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-29",
+    "nombre": "Dinámica de coordinación",
+    "sda_id": "sda1",
+    "sesion": 5,
+    "fase": "conclusion",
+    "orden": 6,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "",
+    "desarrollo": "Una dinámica de palmadas y coordinador.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DOXSt5YjI6o/",
+        "titulo": "Dinámica de coordinación",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-30",
+    "nombre": "Pac Mac",
+    "sda_id": "sda1",
+    "sesion": 6,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Pista con líneas",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "peto",
+      "aros"
+    ],
+    "organizacion": "Gran grupo; uno se la queda",
+    "desarrollo": "Deben correr por las líneas y sin salirse de las mismas, deben evitar ser atrapados por el alumno/a que se la queda, que irá identificado con un peto. Pero con la diferencia que todos deben moverse arrastrando un aro en los pies y cada vez serán más Pac-mac.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DGGjqFDR19B/",
+        "titulo": "Pac Mac",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-31",
+    "nombre": "Carro Transportador",
+    "sda_id": "sda1",
+    "sesion": 6,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "carro o barreño",
+      "cuerda",
+      "pelotas"
+    ],
+    "organizacion": "El alumnado realiza un pasillo",
+    "desarrollo": "Se desliza un carro o barreño con una cuerda. El alumnado realiza un pasillo, con una distancia considerable. El objetivo del juego es intentar encestar la pelota dentro del carro o barreño. El alumnado que lo haga, irá consiguiendo puntos.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DAbAjz2ugrG/",
+        "titulo": "Carro Transportador",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-32",
+    "nombre": "Relevos de aros por grupo",
+    "sda_id": "sda1",
+    "sesion": 6,
+    "fase": "activacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros"
+    ],
+    "organizacion": "Grupo de 6",
+    "desarrollo": "Grupo de 6. Colocamos un aro enfrente del grupo y debe ir el primero y pasar el aro por su cuerpo, buscar al compañero/a y agarrados de la mano volver de nuevo a pasar el aro por el cuerpo, sin soltarse las manos. Así sucesivamente con todo el grupo. El grupo que consiga realizarlo más rápido ganará.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-33",
+    "nombre": "Encesto el aro",
+    "sda_id": "sda1",
+    "sesion": 6,
+    "fase": "activacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros"
+    ],
+    "organizacion": "Grupo con un alumno/a de pie frente al grupo",
+    "desarrollo": "Un alumno/a parado de pie frente al grupo y sus compañeros/as deben encestar el aro por su cuerpo. Como regla, puede mover los brazos para buscar el aro, pero no puede mover los pies. Variante: Sentado en la grada, pero no pueden levantar el culo de la grada. O encestar a un cono.",
+    "reglas": [
+      "Puede mover los brazos para buscar el aro, pero no puede mover los pies."
+    ],
+    "variantes": [
+      "Sentado en la grada, pero no pueden levantar el culo de la grada. O encestar a un cono."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-34",
+    "nombre": "Tragabolas",
+    "sda_id": "sda1",
+    "sesion": 6,
+    "fase": "activacion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "pelotas o conos de diferentes tamaños"
+    ],
+    "organizacion": "Cuatro grupos",
+    "desarrollo": "Forma cuatro grupos de alumnos y un aro cada grupo. En el medio coloca todas las pelotas o conos de diferentes tamaños que tengas en tu aula. Cada alumno tiene que lanzar un aro e intentar atrapar el mayor número de pelotas. Si lo consigue se las lleva para su grupo. Al final se contabilizan las pelotas y consiguió cada grupo y gana el equipo que más pelotas tenga.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DEz5a-6szNF/",
+        "titulo": "Tragabolas",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-35",
+    "nombre": "Girar el aro",
+    "sda_id": "sda1",
+    "sesion": 6,
+    "fase": "conclusion",
+    "orden": 6,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros"
+    ],
+    "organizacion": "De forma individual",
+    "desarrollo": "De forma individual, deben hacer girar el aro y ver que aro tarda más en caer quieto al suelo. Se puede competir por parejas, trios,….",
+    "reglas": [],
+    "variantes": [
+      "Se puede competir por parejas, trios,…."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-36",
+    "nombre": "Carrera de obstáculos",
+    "sda_id": "sda1",
+    "sesion": 7,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón"
+    ],
+    "organizacion": "Forman cuatro filas, unas frente a otras",
+    "desarrollo": "Forman cuatro filas, unas frente a otras. Cada alumno/a tiene un número. Cuando el profesor diga su número, deberán salir corriendo uno de cada fila, dar la vuelta por detrás de cada grupo y pasar por encima de su grupo para llegar a coger el balón, que está situado en medio.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-37",
+    "nombre": "Gnomo en equilibrio",
+    "sda_id": "sda1",
+    "sesion": 7,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos",
+      "pelota"
+    ],
+    "organizacion": "Dispuesto en círculo",
+    "desarrollo": "Dispuesto en círculo, con un cono en la cabeza y de cuclillas, deberán llegar hasta la pelota situada en medio.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-38",
+    "nombre": "Relevos de pelotas con conos por grupo",
+    "sda_id": "sda1",
+    "sesion": 7,
+    "fase": "activacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "tres pelotas",
+      "tres aros y dos conos por grupo"
+    ],
+    "organizacion": "Grupo de 6",
+    "desarrollo": "Grupo de 6. Colocamos tres pelotas y tres aros y deberán transportar las tres pelotas hasta los aros y posteriormente recogerlas. Y las pelotas deben ser transportadas con dos conos que le asignaremos a cada grupo.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-39",
+    "nombre": "Gorila Walk",
+    "sda_id": "sda1",
+    "sesion": 7,
+    "fase": "activacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos"
+    ],
+    "organizacion": "Por grupos y saldrá uno de cada grupo",
+    "desarrollo": "Transporte en la espalda de un cono. Ganará un punto el alumno que llegue antes a la meta sin que se le caiga el cono. Por grupos y saldrá uno de cada grupo.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-40",
+    "nombre": "La ola humana",
+    "sda_id": "sda1",
+    "sesion": 7,
+    "fase": "conclusion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "En fila",
+    "desarrollo": "Los alumnos se colocan en fila y simulan una ola, coordinando sus movimientos de arriba abajo.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-41",
+    "nombre": "Atrap_aro",
+    "sda_id": "sda1",
+    "sesion": 8,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "petos"
+    ],
+    "organizacion": "Parejas unidas por un aro y pilladores",
+    "desarrollo": "📢 SOLO PUEDO SOLTARME DEL ⭕ PARA SALVAR A OTRA PAREJA pero ahí es cuando puedo perder mi ROL y pasar a ser PILLADOR. 🎯 EL JUEGO ACABA CUANDO TODAS LAS 👨‍⚕️⭕👩 quedan paralizadas El objetivo del juego depende del rol que tengas. Si eres pillador, debes paralizar a todas las parejas del juego. Si eres portador de aro intenta no ser pillado para estar el máximo tiempo en movimiento hasta que acabe la partida ✅ 👚 Pilladores: Con un peto en mano deben introducir este por el aro ⭕ para paralizar a las parejas 👨‍⚕️⭕👩 👩⭕👨‍⚕️: Portadores de aros, deben intentar no ser pillados, esperar a que algún otro portador se deslique de su compañero soltandose el aro para meterse por dentro y liberarnos para poder correr de nuevo 🏃‍♀️: Pero cuidado ❌, si un jugador de libera para salvar puede ser pillado y en este caso cambia su rol y pierde su condición de portador de aro para convertirse en pillador",
+    "reglas": [
+      "Solo puedo soltarme del aro para salvar a otra pareja.",
+      "El juego acaba cuando todas las parejas quedan paralizadas.",
+      "Si un jugador se libera para salvar puede ser pillado y en este caso cambia su rol y pierde su condición de portador de aro para convertirse en pillador."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DPfupntjHn_/",
+        "titulo": "Atrap_aro",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-42",
+    "nombre": "Cadena humana de aros",
+    "sda_id": "sda1",
+    "sesion": 8,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros"
+    ],
+    "organizacion": "Cuatro Grupo",
+    "desarrollo": "Cuatro Grupo, deben pasarse los diferentes aros lanzándolos. Ganará el grupo que antes logre pasar los aros de un lugar a otro.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-43",
+    "nombre": "Avanzar con tres aros",
+    "sda_id": "sda1",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "tres aros",
+      "cono"
+    ],
+    "organizacion": "En grupo",
+    "desarrollo": "En grupo, debemos avanzar con los tres aros e irán pasando los dos aros de atrás hacia delante, así sucesivamente hasta llegar a tocar un cono que es la meta.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-44",
+    "nombre": "Transporte de aros",
+    "sda_id": "sda1",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "conos"
+    ],
+    "organizacion": "Se hacen 4 grupos",
+    "desarrollo": "Se hacen 4 grupos. Salen los primeros de cada grupo con su aro y deben dárselo al compañero que esta sentado de espaldas. este compañero lo cogerá y lo depositará dentro del cono establecido para cada grupo. Ganará un punto el equipo que antes transporte todos los conos.En grupos, sale el primero y le tiene que dar el aro, al compañero que está de espaldas, que debe colocarlo en el cono.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-45",
+    "nombre": "Salto de aros",
+    "sda_id": "sda1",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "5 aros",
+      "5 pelotas pequeñas"
+    ],
+    "organizacion": "En grupos de 4",
+    "desarrollo": "En grupos de 4, se colocan 5 aros de forma consecutiva, es decir, uno detrás de otro. En el otro extremo se coloca 5 pelotas pequeñas. El juego consiste en pasar los aros a la pata coja, recoger una pelota y llevarla hasta dónde se situa mi equipo. Todo ello sin apoyar los dos pies..",
+    "reglas": [
+      "Todo ello sin apoyar los dos pies."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-46",
+    "nombre": "Carrera de aros",
+    "sda_id": "sda1",
+    "sesion": 8,
+    "fase": "conclusion",
+    "orden": 6,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros"
+    ],
+    "organizacion": "Cuatro grupos",
+    "desarrollo": "Cuatro grupos, enfrente de cada grupo una filas de aros, igual que el número de niños. Debe ir el primero y aguantar el primer aros, para que el compañero/a pase por dentro del aro, así sucesivamente hasta que pase el último.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-47",
+    "nombre": "Blablacar",
+    "sda_id": "sda1",
+    "sesion": 9,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "tres aros de diferentes colores",
+      "petos de los mismos colores"
+    ],
+    "organizacion": "",
+    "desarrollo": "🎯 El objetivo depende del rol que tengas. Si perteneces a uno de los vehículos tratarás de llenarlo de pasajeros. Sin embargo, si eres pasajero, intentarás sobrevivir al final de la partida sin ser pillado. Para jugar necesitamos delimitar algunos aspectos: ⭕👚 Dispongo de tres aros de diferentes colores. Cada aro tiene asociado un peto del mismo color, que es quién recluta pasajeros pilándolos y llevándolos al bus de su mismo color. 🚌 El bus que tenga más pasajeros al finalizar el juego se lleva el punto de la partida. 📝 Como verán hay dos maneras de ganar puntos en la partida, creando un 🚐 más grande que el de los otros compañeros o sobreviviendo al final de la partida sin ser pillado",
+    "reglas": [
+      "El bus que tenga más pasajeros al finalizar el juego se lleva el punto de la partida."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DPk3fcpjLc7/",
+        "titulo": "Blablacar",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-48",
+    "nombre": "Baloncesto lúdico",
+    "sda_id": "sda1",
+    "sesion": 9,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balones",
+      "canasta",
+      "conos",
+      "tablero"
+    ],
+    "organizacion": "Por equipos",
+    "desarrollo": "Un juego por equipos donde gana el que anota más canastas. Por cada canasta anotada, el equipo avanza el cono correspondiente en el tablero; gana quien llegue primero al final.Inicialmente, cada canasta valía un punto, sin importar la distancia; luego cambié la regla: quien anotara un triple avanzaba 3 casillas en el tablero; quien anotara un tiro libre desde la zona, 2 casillas; y quien hiciera un mate o anotara bajo el aro, 1 casilla. Cada jugador tenía tres intentos seguidos, y si no anotaba, pasaba el turno al siguiente jugador de su equipo.",
+    "reglas": [
+      "Triple: 3 casillas.",
+      "Tiro libre desde la zona: 2 casillas.",
+      "Mate o bajo el aro: 1 casilla.",
+      "Cada jugador tiene tres intentos seguidos; si no anota, pasa el turno al siguiente jugador de su equipo."
+    ],
+    "variantes": [
+      "Inicialmente, cada canasta valía un punto, sin importar la distancia."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/Cze08siA381/",
+        "titulo": "Baloncesto lúdico",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-49",
+    "nombre": "Desafío de aros",
+    "sda_id": "sda1",
+    "sesion": 9,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros (aprox. 12)"
+    ],
+    "organizacion": "",
+    "desarrollo": "Se colocan una fila de aros, aproximadamente 12 aros. El juego consiste en saltar en cada aro teniendo en cuanta la colocación que tengan.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/CxYJHLwgD4o/",
+        "titulo": "Desafío de aros",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-50",
+    "nombre": "Tres en raya con destreza",
+    "sda_id": "sda1",
+    "sesion": 9,
+    "fase": "aplicacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "tablero de tres en raya",
+      "conos",
+      "botella"
+    ],
+    "organizacion": "Grupos, en relevos",
+    "desarrollo": "Para completar el tres en raya los estudiantes, por orden y como en las carreras de relevo, deberán correr hasta el tablero y podrán colocar el cono cuando consigan lanzar una botella giróndola y que caiga de pie. Ganará el grupo que complete antes el juego.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-51",
+    "nombre": "Peto encesto",
+    "sda_id": "sda1",
+    "sesion": 9,
+    "fase": "aplicacion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "petos",
+      "5 aros"
+    ],
+    "organizacion": "Por grupos se colocan en fila india",
+    "desarrollo": "Por grupos se colocan en fila india y deberán ir encestando el peto dentro de un aro. Una vez encestado, deberán correr hasta el siguiente aro y colocarlo seguidamente del siguiente y dar el el relevo al compañero/a. Así hasta completar los 5 aros. Ganará el equipo que antes logre encestar en el último aro.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/CzUCJinutu1/",
+        "titulo": "Peto encesto",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-52",
+    "nombre": "Pelota caliente",
+    "sda_id": "sda1",
+    "sesion": 9,
+    "fase": "conclusion",
+    "orden": 6,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aro",
+      "pelota"
+    ],
+    "organizacion": "Colocados en círculo",
+    "desarrollo": "Hacemos girar un aro. Y en ese momento colocados en círculo nos pasamos la pelota. Cuando el aro se pare, quien tenga la pelota perderá.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DP4x2YKDxMx/",
+        "titulo": "Pelota caliente",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-53",
+    "nombre": "Colgados del aro",
+    "sda_id": "sda1",
+    "sesion": 10,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Campo con zona de salvación",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "petos"
+    ],
+    "organizacion": "Dos compis unidos por un aro",
+    "desarrollo": "📝 Dos compis unidos por un aro ⭕ y cada uno con un peto 👚 en la mano libre 🖐. Intenta pillar al resto de parejas y que no me pillen. Si soy pillado me voy fuera del campo a la zona de salvación, para volver al terreno de juego de nuevo e incorporarme. 💡 Uno de los detalles más importantes de este juego es que si lanzo mi peto 👚 puedo coger otro que originariamente no fuese el mío para seguir pillando. Es importante este detalle ya que si no tengo peto no puedo optar a pillar a nadie ❌",
+    "reglas": [
+      "Si lanzo mi peto puedo coger otro que originariamente no fuese el mío para seguir pillando.",
+      "Si no tengo peto no puedo pillar a nadie."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DP9z-tpDOXf/",
+        "titulo": "Colgados del aro",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-54",
+    "nombre": "Avanza casillas al piedras, papel y tijeras",
+    "sda_id": "sda1",
+    "sesion": 10,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "conos"
+    ],
+    "organizacion": "Por equipos",
+    "desarrollo": "Se colocan una fila de aros para cada equipo. Y jugando a piedra, papel y tijeras, cada vez qe gana el cono se traslada un cono más. Gana la partida el grupo que lleve antes su cono al úlimo aro.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-55",
+    "nombre": "Cruzar el charco",
+    "sda_id": "sda1",
+    "sesion": 10,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros"
+    ],
+    "organizacion": "Por equipos",
+    "desarrollo": "Se colocan una serie de aros en diferentes lugares y dispersos. Deberán buscar el camino más rápido para cruzar el río. El equipo que antes lo realice ganará un punto.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/C5yXZ_Gs4DZ/",
+        "titulo": "Cruzar el charco",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-56",
+    "nombre": "Mising Pingbol",
+    "sda_id": "sda1",
+    "sesion": 10,
+    "fase": "aplicacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelotas",
+      "aros"
+    ],
+    "organizacion": "Por parejas, trios o cuartetos",
+    "desarrollo": "Por parejas, trios o cuartetos. Se trata de botar la pelota dentro del aro, estableciendo un orden de golpeo. Si erran el golpeo, fuera del círculo serán eliminados y pasarán a jugar a otro aro.",
+    "reglas": [
+      "Si erran el golpeo, fuera del círculo serán eliminados y pasarán a jugar a otro aro."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/C1foa5aJphn/",
+        "titulo": "Mising Pingbol",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-57",
+    "nombre": "Buscaminas de aros",
+    "sda_id": "sda1",
+    "sesion": 10,
+    "fase": "conclusion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Espacio reducido",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros"
+    ],
+    "organizacion": "",
+    "desarrollo": "Tenemos que pasar de un lugar a otro sin pisar ningún aro. Los aros se colocarán de manera dispersa en un espacio reducido.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
     "imagen_ficha": "",
     "origen": "propia",
     "revisado": false

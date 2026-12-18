@@ -18,6 +18,7 @@ const textoBotonVideo = {
 
 const tieneVideo = j => Array.isArray(j.videos) && j.videos.length > 0;
 const vacio = v => v === null || v === undefined || v === '' || (Array.isArray(v) && v.length === 0);
+const lista = v => (Array.isArray(v) ? v.filter(x => !vacio(x)) : []);
 const urlSegura = u => /^https?:\/\//i.test(u || '');
 
 function agruparPor(lista, clave) {
@@ -53,11 +54,11 @@ export function vistaListado({ juegos, sdas }) {
   for (const sdaId of ordenSdas) {
     const sda = sdas.find(s => s.id === sdaId);
     const titulo = sda ? sda.titulo : (sdaId ? `SDA ${sdaId}` : 'Sin SDA');
-    const lista = porSda.get(sdaId);
+    const deSda = porSda.get(sdaId);
     const bloqueSda = el('details', { open: true },
-      el('summary', {}, `${titulo} (${lista.length})`));
+      el('summary', {}, `${titulo} (${deSda.length})`));
 
-    const porSesion = agruparPor(lista, j => j.sesion ?? null);
+    const porSesion = agruparPor(deSda,j => j.sesion ?? null);
     const sesiones = [...porSesion.keys()].sort((a, b) => (a ?? Infinity) - (b ?? Infinity));
     for (const ses of sesiones) {
       const deSesion = porSesion.get(ses);
@@ -108,11 +109,12 @@ export function vistaFicha({ juegos, sdas }, id) {
   const ficha = el('article', { class: 'ficha' },
     el('h2', {}, j.nombre || '(sin nombre)'),
     meta.length ? el('ul', { class: 'meta' }, meta.map(m => el('li', {}, m))) : null,
-    !vacio(j.material) ? apartado('Material', el('p', {}, j.material.join(', '))) : null,
+    lista(j.material).length ? apartado('Material', el('p', {}, lista(j.material).join(', '))) : null,
     alumnos ? apartado('Alumnado', el('p', {}, alumnos)) : null,
     !vacio(j.organizacion) ? apartado('Organización', el('p', {}, j.organizacion)) : null,
     !vacio(j.desarrollo) ? apartado('Desarrollo', el('p', {}, j.desarrollo)) : null,
-    !vacio(j.variantes) ? apartado('Variantes', el('ul', {}, j.variantes.map(v => el('li', {}, v)))) : null,
+    lista(j.reglas).length ? apartado('Reglas', el('ul', {}, lista(j.reglas).map(r => el('li', {}, r)))) : null,
+    lista(j.variantes).length ? apartado('Variantes', el('ul', {}, lista(j.variantes).map(v => el('li', {}, v)))) : null,
     !vacio(j.adaptaciones_neae) ? apartado('Adaptaciones NEAE', el('p', {}, j.adaptaciones_neae)) : null,
     tieneVideo(j) ? apartado('Vídeos', el('div', {},
       j.videos.filter(v => urlSegura(v.url)).map(v =>

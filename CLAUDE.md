@@ -21,7 +21,7 @@ PWA para el maestro de EF (6º de Primaria).
 - Favoritos.
 - Herramientas: temporizador con sonido y vibración, equipos equilibrados desde lista pegada, juego al azar.
 - Generador de sesiones con las fases motivación, activación, aplicación y conclusión.
-- Modo proyección (`#/proyectar/<id>`): SDA entera con flechas, vídeo grande y reglas en letra grande.
+- Modo proyección (`#/proyectar/<id>`): SDA entera con flechas, vídeo grande y reglas en letra grande (usa el campo `reglas` del juego como resumen).
 - Alta/edición de fichas + importar/exportar JSON y CSV.
 
 ## Vídeos
@@ -93,6 +93,7 @@ Plan antes de cada fase y esperar OK. Commit al terminar cada fase.
 | material | string[] |
 | organizacion | string |
 | desarrollo | string |
+| reglas | string[] (frases sacadas del texto de la ficha; puede ir vacío) |
 | variantes | string[] |
 | adaptaciones_neae | string |
 | videos | `[{url, titulo, plataforma: "instagram"\|"youtube"\|"drive"\|"otro"}]` |
@@ -101,3 +102,8 @@ Plan antes de cada fase y esperar OK. Commit al terminar cada fase.
 | revisado | boolean |
 
 Sin `duracion_min`, sin competencias ni saberes.
+
+Notas:
+- La ficha muestra "Reglas" como lista después de Desarrollo, solo si hay alguna.
+- El modo proyección (fase 4) usará `reglas` como resumen en letra grande.
+- Una sesión puede no tener juegos (p. ej. la 11 de la SDA 1 solo tiene un Kahoot en `sda.recursos`).
