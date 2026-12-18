@@ -12,7 +12,7 @@ El informe de la SDA 1 está más abajo, en este mismo documento.
 | Fases (act./apl./concl.) | 13 / 27 / 7 | 13 / 17 / 8 |
 | Juegos con vídeo o enlace | 26 | 18 |
 | Juegos con reglas | 8 | 26 |
-| Recursos (tecnológicos / plan lector) | 5 / 0 | 19 / 16 |
+| Recursos (tecnológicos / plan lector) | 5 / 0 | 20 / 14 |
 | Criterios de evaluación | 4 | 5 |
 | Sesiones | 8 | 16 |
 
