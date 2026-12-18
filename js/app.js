@@ -3,6 +3,7 @@ import { el } from './dom.js';
 import { cargarDatos } from './storage.js';
 import { ruta, iniciarRouter } from './router.js';
 import { vistaListado, vistaFicha } from './juegos.js';
+import { vistaListaSda, vistaSda } from './sda.js';
 
 const contenedor = document.getElementById('app');
 
@@ -14,7 +15,8 @@ function vistaInicio(datos) {
     el('h2', {}, 'Inicio'),
     el('p', {}, `${datos.juegos.length} juegos en ${datos.sdas.length} SDA.`),
     el('div', { class: 'tarjetas' },
-      el('a', { href: '#/juegos' }, 'Ver juegos por SDA'),
+      el('a', { href: '#/juegos' }, 'Buscar juegos'),
+      el('a', { href: '#/sda' }, 'Ver las SDA'),
     ),
   );
 }
@@ -33,9 +35,10 @@ async function iniciar() {
   }
 
   ruta(/^\/$/, 'inicio', () => vistaInicio(datos));
-  ruta(/^\/juegos$/, 'juegos', () => vistaListado(datos));
+  ruta(/^\/juegos$/, 'juegos', query => vistaListado(datos, query));
   ruta(/^\/juego\/(.+)$/, 'juegos', id => vistaFicha(datos, id));
-  ruta(/^\/sda$/, 'sda', pendiente('SDA', 3));
+  ruta(/^\/sda$/, 'sda', () => vistaListaSda(datos));
+  ruta(/^\/sda\/([^/]+)$/, 'sda', (id, query) => vistaSda(datos, id, query));
   ruta(/^\/sesion$/, 'sesion', pendiente('Sesión', 6));
   ruta(/^\/herramientas$/, 'herramientas', pendiente('Herramientas', 5));
 

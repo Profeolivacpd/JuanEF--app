@@ -1,16 +1,30 @@
-// Router por hash: #/, #/juegos, #/juego/<id>, #/sda, #/sesion, #/herramientas.
+// Router por hash: #/, #/juegos, #/juego/<id>, #/sda, #/sda/<id>, #/sesion, #/herramientas.
+// Lo que va tras «?» (#/juegos?sda=sda5) llega a la vista como URLSearchParams, en el último argumento.
 
 const rutas = [];
+let anterior = '';
 
 export function ruta(patron, nav, vista) {
   rutas.push({ patron, nav, vista });
 }
 
+// Hash de la página anterior (con sus filtros), para los enlaces «Volver».
+export const hashAnterior = () => anterior;
+
 function resolver() {
   const hash = location.hash.replace(/^#/, '') || '/';
+  const i = hash.indexOf('?');
+  const camino = i === -1 ? hash : hash.slice(0, i);
+  const query = new URLSearchParams(i === -1 ? '' : hash.slice(i + 1));
   for (const r of rutas) {
-    const m = hash.match(r.patron);
-    if (m) return { ...r, params: m.slice(1).map(decodeURIComponent) };
+    const m = camino.match(r.patron);
+    if (m) {
+      try {
+        return { ...r, params: [...m.slice(1).map(decodeURIComponent), query] };
+      } catch {
+        return null;
+      }
+    }
   }
   return null;
 }
@@ -29,6 +43,10 @@ export function iniciarRouter(contenedor, noEncontrada) {
     marcarNav(r ? r.nav : null);
     window.scrollTo(0, 0);
   };
-  window.addEventListener('hashchange', () => { pintar(); contenedor.focus(); });
+  window.addEventListener('hashchange', e => {
+    try { anterior = new URL(e.oldURL).hash; } catch { anterior = ''; }
+    pintar();
+    contenedor.focus();
+  });
   pintar();
 }

@@ -1,5 +1,7 @@
 // Listado de juegos agrupado (SDA → sesión → fase) y ficha de juego.
 import { el } from './dom.js';
+import { leerEstado, estadoAParams, hayFiltros, filtrar, panelFiltros } from './filtros.js';
+import { hashAnterior } from './router.js';
 
 export const FASES = [
   ['motivacion', 'Motivación'],
@@ -50,47 +52,115 @@ function enlaceJuego(j) {
   );
 }
 
-export function vistaListado({ juegos, sdas }) {
+// Juegos de una sesión, por fases y en su orden.
+export function juegosPorFase(deSesion) {
+  const bloques = [];
+  for (const [clave, nombre] of FASES) {
+    const deFase = deSesion.filter(j => j.fase === clave)
+      .sort((a, b) => (a.orden ?? 0) - (b.orden ?? 0));
+    if (deFase.length === 0) continue;
+    bloques.push(el('div', { class: 'fase' },
+      el('h3', {}, nombre),
+      el('ul', { class: 'lista' }, deFase.map(enlaceJuego))));
+  }
+  const sinFase = deSesion.filter(j => !nombreFase[j.fase]);
+  if (sinFase.length) {
+    bloques.push(el('div', { class: 'fase' },
+      el('h3', {}, 'Sin fase'), el('ul', { class: 'lista' }, sinFase.map(enlaceJuego))));
+  }
+  return bloques;
+}
+
+// Sesiones ordenadas numéricamente (10 después de 9); «sin sesión» al final.
+export const ordenSesiones = claves => [...claves].sort((a, b) => (a ?? Infinity) - (b ?? Infinity));
+const tituloSesion = ses => (ses === null ? 'Sin sesión' : `Sesión ${ses}`);
+
+// Listado agrupado SDA → sesión → fase. Solo aparecen los grupos con juegos.
+function listadoAgrupado(juegos, sdas, abrirSesiones) {
+  const porSda = agruparPor(juegos, j => j.sda_id ?? '');
+  const ordenSdas = [...sdas.map(s => s.id).filter(id => porSda.has(id)),
+    ...[...porSda.keys()].filter(id => !sdas.some(s => s.id === id))];
+
+  return ordenSdas.map(sdaId => {
+    const sda = sdas.find(s => s.id === sdaId);
+    const titulo = sda ? sda.titulo : (sdaId ? `SDA ${sdaId}` : 'Sin SDA');
+    const deSda = porSda.get(sdaId);
+    const porSesion = agruparPor(deSda, j => j.sesion ?? null);
+    return el('details', { open: true },
+      el('summary', {}, `${titulo} (${deSda.length})`),
+      ordenSesiones(porSesion.keys()).map(ses =>
+        el('details', { open: abrirSesiones },
+          el('summary', {}, tituloSesion(ses)),
+          juegosPorFase(porSesion.get(ses)))));
+  });
+}
+
+const textoNumJuegos = n => (n === 1 ? '1 juego' : `${n} juegos`);
+
+export function vistaListado(datos, params) {
+  const { juegos, sdas } = datos;
   const cont = el('section', {}, el('h2', {}, 'Juegos'));
   if (juegos.length === 0) {
     cont.append(el('p', { class: 'aviso' }, 'Todavía no hay juegos.'));
     return cont;
   }
 
-  const porSda = agruparPor(juegos, j => j.sda_id ?? '');
-  const ordenSdas = [...sdas.map(s => s.id).filter(id => porSda.has(id)),
-    ...[...porSda.keys()].filter(id => !sdas.some(s => s.id === id))];
+  let estado = leerEstado(params);
+  const buscador = el('input', {
+    type: 'search', id: 'buscar', value: estado.q, autocomplete: 'off',
+    placeholder: 'Nombre, desarrollo, reglas o material',
+  });
+  const zonaPanel = el('div');
+  const contador = el('p', { class: 'contador', 'aria-live': 'polite' });
+  const quitar = el('button', { type: 'button', class: 'boton boton--secundario' }, 'Quitar filtros');
+  const zonaResultados = el('div');
 
-  for (const sdaId of ordenSdas) {
-    const sda = sdas.find(s => s.id === sdaId);
-    const titulo = sda ? sda.titulo : (sdaId ? `SDA ${sdaId}` : 'Sin SDA');
-    const deSda = porSda.get(sdaId);
-    const bloqueSda = el('details', { open: true },
-      el('summary', {}, `${titulo} (${deSda.length})`));
+  const guardarUrl = () => {
+    const qs = estadoAParams(estado).toString();
+    history.replaceState(null, '', `#/juegos${qs ? `?${qs}` : ''}`);
+  };
 
-    const porSesion = agruparPor(deSda,j => j.sesion ?? null);
-    const sesiones = [...porSesion.keys()].sort((a, b) => (a ?? Infinity) - (b ?? Infinity));
-    for (const ses of sesiones) {
-      const deSesion = porSesion.get(ses);
-      const bloqueSes = el('details', {},
-        el('summary', {}, ses === null ? 'Sin sesión' : `Sesión ${ses}`));
-      for (const [clave, nombre] of FASES) {
-        const deFase = deSesion.filter(j => j.fase === clave)
-          .sort((a, b) => (a.orden ?? 0) - (b.orden ?? 0));
-        if (deFase.length === 0) continue;
-        bloqueSes.append(el('div', { class: 'fase' },
-          el('h3', {}, nombre),
-          el('ul', { class: 'lista' }, deFase.map(enlaceJuego))));
-      }
-      const sinFase = deSesion.filter(j => !nombreFase[j.fase]);
-      if (sinFase.length) {
-        bloqueSes.append(el('div', { class: 'fase' },
-          el('h3', {}, 'Sin fase'), el('ul', { class: 'lista' }, sinFase.map(enlaceJuego))));
-      }
-      bloqueSda.append(bloqueSes);
-    }
-    cont.append(bloqueSda);
-  }
+  const pintar = () => {
+    const anterior = zonaPanel.querySelector('details');
+    const panel = panelFiltros(datos, estado, nuevo => {
+      const foco = document.activeElement && document.activeElement.id;
+      estado = nuevo;
+      guardarUrl();
+      pintar();
+      if (foco) document.getElementById(foco)?.focus();
+    });
+    if (anterior) panel.open = anterior.open;
+    zonaPanel.replaceChildren(panel);
+
+    const activos = hayFiltros(estado);
+    const resultado = activos ? filtrar(juegos, estado, sdas) : juegos;
+    contador.textContent = textoNumJuegos(resultado.length);
+    quitar.hidden = !activos;
+    zonaResultados.replaceChildren(...(resultado.length
+      ? listadoAgrupado(resultado, sdas, activos)
+      : [el('p', { class: 'aviso' }, 'No hay juegos con estos filtros.')]));
+  };
+
+  buscador.addEventListener('input', () => {
+    estado = { ...estado, q: buscador.value };
+    guardarUrl();
+    pintar();
+  });
+  quitar.addEventListener('click', () => {
+    estado = leerEstado(null);
+    buscador.value = '';
+    guardarUrl();
+    pintar();
+    buscador.focus();
+  });
+
+  pintar();
+  cont.append(
+    el('div', { class: 'campo' }, el('label', { for: 'buscar' }, 'Buscar'), buscador),
+    zonaPanel,
+    el('div', { class: 'resumen' }, contador, quitar),
+    zonaResultados,
+  );
   return cont;
 }
 
@@ -100,13 +170,17 @@ function apartado(titulo, contenido) {
 
 export function vistaFicha({ juegos, sdas }, id) {
   const j = juegos.find(x => x.id === id);
-  const volver = el('a', { class: 'volver', href: '#/juegos' }, '← Volver a juegos');
+  // Volver a donde se estaba (listado con sus filtros o página de la SDA).
+  const ant = hashAnterior();
+  const volver = /^#\/sda\//.test(ant)
+    ? el('a', { class: 'volver', href: ant }, '← Volver a la SDA')
+    : el('a', { class: 'volver', href: /^#\/juegos(\?|$)/.test(ant) ? ant : '#/juegos' }, '← Volver a juegos');
   if (!j) {
     return el('section', {}, volver, el('p', { class: 'aviso aviso--error' }, 'No se encuentra ese juego.'));
   }
   const sda = sdas.find(s => s.id === j.sda_id);
   const meta = [
-    sda ? `SDA: ${sda.titulo}` : null,
+    sda ? el('a', { href: `#/sda/${encodeURIComponent(sda.id)}` }, `SDA: ${sda.titulo}`) : null,
     j.sesion != null ? `Sesión ${j.sesion}` : null,
     nombreFase[j.fase] ? `Fase: ${nombreFase[j.fase]}` : null,
     !vacio(j.tipo) ? j.tipo : null,
