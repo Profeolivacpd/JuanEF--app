@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sda1",
+    "titulo": "El arte del equilibrio",
+    "cursos": [6],
+    "trimestre": 1,
+    "temporalizacion": "10 sesiones: 1-8 en octubre, 9-10 en noviembre",
+    "num_sesiones": 10,
+    "criterios_evaluacion": [
+      { "codigo": "6.1.2", "texto": "Activación corporal, dosificar el esfuerzo, higiene y rutinas saludables" },
+      { "codigo": "6.2.1", "texto": "Proyectos motores individual y colaborativos, secuencia acciones y valora el proceso y el resultado" },
+      { "codigo": "6.2.3", "texto": "Adquiere un control y dominio corporal y resuelve problemas en situaciones motrices" }
+    ],
+    "metodologia": "Aprendizaje por descubrimiento, cooperativo, Flipped Classroom, aprendizaje a través del juego y basado en problemas",
+    "producto_final": "Visual Thinking sobre coordinación y equilibrio, con al menos 6 ejercicios ilustrados; se entrega en Classroom.",
+    "recursos": [],
+    "descripcion": "",
+    "archivo_origen": "SDA 1. El arte del equilibrio (2).pdf"
+  }
+]

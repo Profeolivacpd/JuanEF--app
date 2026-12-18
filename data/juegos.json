@@ -1,0 +1,48 @@
+[
+  {
+    "id": "sda1-01",
+    "nombre": "Torito en alto",
+    "sda_id": "sda1",
+    "sesion": 1,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [6],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": ["ladrillos"],
+    "organizacion": "Gran grupo; uno se la queda",
+    "desarrollo": "Se la queda un alumno/a que hace de torito y trata de pillar a los demás. Al que pillan, pasa a ser torito y el compañero/a se salva. Los demás, para no ser pillados, se pueden subir en alto (encima de unos ladrillos distribuidos por la pista) y mantener el equilibrio.",
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda1-04",
+    "nombre": "Los recolectores",
+    "sda_id": "sda1",
+    "sesion": 1,
+    "fase": "aplicacion",
+    "orden": 4,
+    "cursos": [6],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": ["conos"],
+    "organizacion": "4 o 5 equipos, por relevos",
+    "desarrollo": "Se forman 4 o 5 equipos y deben ir desde la salida hasta una zona delimitada, para invertir las posiciones de los conos, y llevarlos hasta su zona y dar el relevo al compañero/a. Gana quien consigue recoger más conos.",
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      { "url": "https://www.instagram.com/p/Dfeu22uuyd0/", "titulo": "Los recolectores", "plataforma": "instagram" }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  }
+]
