@@ -4,6 +4,7 @@ import { cargarDatos } from './storage.js';
 import { ruta, iniciarRouter } from './router.js';
 import { vistaListado, vistaFicha } from './juegos.js';
 import { vistaListaSda, vistaSda } from './sda.js';
+import { vistaProyeccion } from './proyeccion.js';
 
 const contenedor = document.getElementById('app');
 
@@ -39,6 +40,7 @@ async function iniciar() {
   ruta(/^\/juego\/(.+)$/, 'juegos', id => vistaFicha(datos, id));
   ruta(/^\/sda$/, 'sda', () => vistaListaSda(datos));
   ruta(/^\/sda\/([^/]+)$/, 'sda', (id, query) => vistaSda(datos, id, query));
+  ruta(/^\/proyectar\/([^/]+)$/, 'proyectar', (id, query) => vistaProyeccion(datos, id, query));
   ruta(/^\/sesion$/, 'sesion', pendiente('Sesión', 6));
   ruta(/^\/herramientas$/, 'herramientas', pendiente('Herramientas', 5));
 

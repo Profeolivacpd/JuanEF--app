@@ -41,6 +41,7 @@ export function iniciarRouter(contenedor, noEncontrada) {
     const r = resolver();
     contenedor.replaceChildren(r ? r.vista(...r.params) : noEncontrada());
     marcarNav(r ? r.nav : null);
+    document.body.dataset.vista = r ? r.nav : '';
     window.scrollTo(0, 0);
   };
   window.addEventListener('hashchange', e => {

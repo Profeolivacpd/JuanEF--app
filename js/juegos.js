@@ -205,5 +205,13 @@ export function vistaFicha({ juegos, sdas }, id) {
         el('a', { class: 'boton', href: v.url, target: '_blank', rel: 'noopener noreferrer' },
           textoBoton(v, j))))) : null,
   );
-  return el('section', {}, volver, ficha);
+  // Proyectar la sesión del juego, empezando en él.
+  let proyectar = null;
+  if (sda) {
+    const qs = new URLSearchParams();
+    qs.set('sesion', j.sesion == null ? 'sin' : String(j.sesion));
+    qs.set('juego', j.id);
+    proyectar = el('a', { class: 'boton', href: `#/proyectar/${encodeURIComponent(sda.id)}?${qs}` }, '▶ Proyectar');
+  }
+  return el('section', {}, el('div', { class: 'ficha__arriba' }, volver, proyectar), ficha);
 }

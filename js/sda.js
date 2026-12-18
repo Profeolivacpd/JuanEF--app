@@ -3,6 +3,15 @@ import { el } from './dom.js';
 import { juegosPorFase, ordenSesiones } from './juegos.js';
 
 const urlSegura = u => /^https?:\/\//i.test(u || '');
+
+// Enlace a la proyección de una sesión (o de la SDA entera si ses es undefined).
+export const enlaceProyectar = (sdaId, ses, juegoId) => {
+  const qs = new URLSearchParams();
+  if (ses !== undefined) qs.set('sesion', ses === null ? 'sin' : String(ses));
+  if (juegoId) qs.set('juego', juegoId);
+  const s = qs.toString();
+  return `#/proyectar/${encodeURIComponent(sdaId)}${s ? `?${s}` : ''}`;
+};
 const texto = v => (v === null || v === undefined ? '' : String(v).trim());
 
 const PESTANAS = [
@@ -49,8 +58,12 @@ function panelJuegos(sda, deSda) {
   if (claves.size === 0) return [el('p', { class: 'aviso' }, 'Esta SDA no tiene juegos.')];
   return ordenSesiones(claves).map(ses => {
     const deSes = porSesion.get(ses) || [];
+    const tieneRecursos = (sda.recursos || []).some(r => (r.sesion ?? null) === ses);
     return el('details', {},
       el('summary', {}, `${ses === null ? 'Sin sesión' : `Sesión ${ses}`} (${deSes.length})`),
+      deSes.length || tieneRecursos
+        ? el('div', { class: 'acciones-sesion' }, el('a', { class: 'boton', href: enlaceProyectar(sda.id, ses) }, '▶ Proyectar sesión'))
+        : null,
       deSes.length ? juegosPorFase(deSes)
         : el('p', { class: 'nota' }, 'Esta sesión no tiene juegos. Mira los recursos.'));
   });
@@ -137,6 +150,8 @@ export function vistaSda({ juegos, sdas }, id, params) {
       el('li', {}, el('strong', {}, texto(c.codigo)), texto(c.texto) ? ` ${texto(c.texto)}` : '')))) : null,
     texto(sda.producto_final) ? bloque('Producto final', el('p', {}, texto(sda.producto_final))) : null,
     texto(sda.descripcion) ? bloque('Descripción', el('p', {}, texto(sda.descripcion))) : null,
+    el('div', { class: 'acciones-sda' },
+      el('a', { class: 'boton boton--secundario', href: enlaceProyectar(sda.id) }, 'Proyectar SDA entera')),
     ...pestanas(sda, deSda, params && params.get('pestana')),
   );
 }

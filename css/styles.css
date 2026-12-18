@@ -263,3 +263,95 @@ button.boton { border: 0; font: inherit; font-weight: 700; cursor: pointer; marg
 }
 .lista-recursos p { margin: .2rem 0 0; }
 .recurso__titulo { font-weight: 700; }
+/* Ficha y SDA: botones de proyectar (fase 4) */
+.ficha__arriba { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; }
+.ficha__arriba .boton { margin: 0; }
+.acciones-sesion { padding: 0 .9rem .25rem; }
+.acciones-sda { margin: 1rem 0 0; }
+.acciones-sda .boton { margin: 0; }
+
+/* Modo proyección: siempre oscuro, letra grande, sin barra inferior */
+body[data-vista="proyectar"] { padding-bottom: 0; overflow: hidden; }
+body[data-vista="proyectar"] .cabecera,
+body[data-vista="proyectar"] .barra,
+body[data-vista="proyectar"] .saltar { display: none; }
+body[data-vista="proyectar"] main { padding: 0; max-width: none; }
+.proy {
+  --p-fondo: #000;
+  --p-texto: #fff;
+  --p-suave: #c9d1dc;
+  --p-acento: #ffd23f;
+  --p-sup: #16191f;
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  background: var(--p-fondo);
+  color: var(--p-texto);
+  padding: max(.5rem, env(safe-area-inset-top)) clamp(.75rem, 2vw, 2rem) max(.5rem, env(safe-area-inset-bottom));
+}
+.proy a { color: var(--p-acento); }
+.proy__barra { display: flex; align-items: center; justify-content: space-between; gap: .5rem; flex-wrap: wrap; }
+.proy__contexto { margin: 0; font-weight: 700; color: var(--p-acento); font-size: clamp(.9rem, 1.6vw, 1.4rem); }
+.proy__acciones { display: flex; gap: .5rem; }
+.proy__btn {
+  display: inline-flex; align-items: center; min-height: 48px; padding: .3rem .9rem;
+  font: inherit; font-size: .9rem; font-weight: 700; cursor: pointer;
+  color: var(--p-texto) !important; background: var(--p-sup); border: 2px solid var(--p-suave); border-radius: 8px; text-decoration: none;
+}
+.proy__escenario { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: .5rem 0; }
+.proy__juego, .proy__portada { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.proy__portada { justify-content: center; overflow: auto; }
+.proy__titulo { margin: 0 0 .5rem; font-size: clamp(1.6rem, 4.5vw, 4rem); line-height: 1.1; color: var(--p-texto); }
+.proy__sda { margin: 0; color: var(--p-suave); font-size: clamp(1rem, 2vw, 1.8rem); }
+.proy__indice { font-size: clamp(1.1rem, 2.6vw, 2.2rem); margin: .5rem 0 0; padding-left: 1.5em; }
+.proy__indice span { color: var(--p-suave); font-size: .75em; }
+.proy__nota { font-size: clamp(1.1rem, 2.4vw, 2rem); color: var(--p-suave); }
+.proy__recursos { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; font-size: clamp(1rem, 1.8vw, 1.5rem); }
+.proy__recursos li { background: var(--p-sup); border: 2px solid var(--p-suave); border-radius: 10px; padding: .6rem 1rem; }
+.proy__recursos p { margin: .2rem 0; }
+.proy__etiqueta { color: var(--p-acento); font-size: .75em; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; }
+.proy__rtitulo { font-weight: 700; }
+.proy__cuerpo { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(.75rem, 2vw, 2rem); }
+.proy__cuerpo--sinvideo { grid-template-columns: minmax(0, 1fr); }
+.proy__video { min-height: 0; display: flex; flex-direction: column; gap: .5rem; }
+.proy__videos { display: flex; gap: .4rem; flex-wrap: wrap; }
+.proy .chip { color: var(--p-texto); background: var(--p-sup); border-color: var(--p-suave); }
+.proy .chip[aria-pressed="true"] { background: var(--p-acento); color: #000; border-color: var(--p-acento); }
+.proy__reproductor { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.proy__aviso {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .75rem; text-align: center;
+  background: var(--p-sup); border: 2px dashed var(--p-suave); border-radius: 12px; padding: 1rem; font-size: clamp(1rem, 1.8vw, 1.5rem);
+}
+.proy__aviso p { margin: 0; }
+.proy__play {
+  min-height: 72px; padding: .6rem 2rem; font: inherit; font-size: clamp(1.2rem, 2.6vw, 2.2rem); font-weight: 800; cursor: pointer;
+  color: #000; background: var(--p-acento); border: 0; border-radius: 999px;
+}
+.proy .boton--secundario { background: var(--p-sup); color: var(--p-texto); border-color: var(--p-suave) !important; }
+.proy__marco { flex: 1; min-height: 0; display: flex; justify-content: center; }
+.proy__marco iframe { border: 0; border-radius: 10px; background: #111; height: 100%; max-width: 100%; }
+.proy__marco iframe.horizontal { width: 100%; aspect-ratio: 16 / 9; height: auto; max-height: 100%; align-self: center; }
+.proy__marco iframe.vertical { aspect-ratio: 9 / 16; width: auto; }
+.proy__respaldo .boton { margin: .25rem 0 0; min-height: 48px; }
+.proy__texto { min-height: 0; overflow: auto; display: flex; flex-direction: column; }
+.proy__texto h3 { margin: 0 0 .3rem; color: var(--p-acento); font-size: clamp(1rem, 2vw, 1.6rem); text-transform: uppercase; letter-spacing: .05em; }
+.proy__reglas { margin: 0; padding-left: 1.2em; font-size: clamp(1.3rem, 3vw, 2.8rem); line-height: 1.3; }
+.proy__reglas li { margin-bottom: .4em; }
+.proy__texto--sinreglas { overflow: hidden; }
+.proy__dato { margin-bottom: .6rem; }
+.proy__dato p { margin: 0; font-size: clamp(1.2rem, 2.6vw, 2.3rem); line-height: 1.25; }
+.proy__desarrollo { flex: 1; min-height: 0; overflow: hidden; margin: .3rem 0 0; color: var(--p-suave); font-size: clamp(1rem, 1.7vw, 1.5rem); line-height: 1.35; }
+.proy__pie { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.proy__nav {
+  min-width: 96px; min-height: 64px; font-size: 2.6rem; line-height: 1; font-weight: 800; cursor: pointer;
+  color: #000; background: var(--p-acento); border: 0; border-radius: 12px;
+}
+.proy__nav:disabled { opacity: .3; cursor: default; }
+.proy__contador { font-weight: 700; font-size: clamp(1rem, 1.8vw, 1.5rem); }
+.proy :focus-visible { outline: 4px solid #4fc3ff; outline-offset: 2px; }
+@media (orientation: portrait), (max-width: 700px) {
+  .proy__cuerpo { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1.1fr) minmax(0, 1fr); }
+  .proy__cuerpo--sinvideo { grid-template-rows: minmax(0, 1fr); }
+}
