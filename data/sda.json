@@ -6,7 +6,7 @@
       6
     ],
     "trimestre": 1,
-    "temporalizacion": "10 sesiones: 1-8 en octubre, 9-10 en noviembre",
+    "temporalizacion": "11 sesiones: 1-9 en octubre, 10-11 en noviembre",
     "num_sesiones": 11,
     "criterios_evaluacion": [
       {
@@ -35,5 +35,350 @@
     ],
     "descripcion": "",
     "archivo_origen": "SDA 1. El arte del equilibrio (2).pdf"
+  },
+  {
+    "id": "sda4",
+    "titulo": "¡Conquistando el Monte Everest!",
+    "cursos": [
+      6
+    ],
+    "trimestre": 2,
+    "temporalizacion": "8 sesiones en enero",
+    "num_sesiones": 8,
+    "criterios_evaluacion": [
+      {
+        "codigo": "6.1.3",
+        "texto": "Adoptar medidas de seguridad en la práctica de actividad física, lúdica y deportiva, reconociendo los riesgo y actuando con precaución ante ellos."
+      },
+      {
+        "codigo": "6.2.2",
+        "texto": "Aplicar situaciones lúdicas en contextos reales, reflexionando sobre las soluciones obtenidas."
+      },
+      {
+        "codigo": "6.2.3",
+        "texto": "Adquirir un dominio corporal, de manera eficiente y creativa, haciendo frente a la resolución de problemas transferibles a su espacio vivencial."
+      },
+      {
+        "codigo": "6.2.1",
+        "texto": "Desarrollar proyectos motores de carácter individual y cooperativo, generando producciones motrices de calidad, valorando el proceso seguido"
+      }
+    ],
+    "metodologia": "Aprendizaje por descubrimiento y cooperativo",
+    "producto_final": "«FERIA DEL EVEREST»: cada equipo se encarga de una capacidad física básica, diseña una estación con un juego o ejercicio y se lo explica a los más pequeños (parte práctica) y explica qué capacidad trabaja, para qué sirve, qué partes del cuerpo usa y cómo hacerlo de forma segura (parte teórica). Roles: Explicador/a, Guía, Supervisor/a de seguridad, Observador/a, Motivador/a.",
+    "recursos": [
+      {
+        "tipo": "tecnologico",
+        "titulo": "La Expedición (vídeo de motivación)",
+        "url": "https://www.youtube.com/watch?v=A5Lie6Lddfc",
+        "sesion": 1,
+        "descripcion": "Comenzamos la clase con una historia emocionante sobre la escalada del Everest. Mostramos imágenes y videos de la montaña, destacando los desafíos físicos que enfrentan los escaladores."
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "La fuerza del equipo (vídeo motivacional)",
+        "url": "https://www.youtube.com/watch?v=-oYKJKMv7TU",
+        "sesion": 2,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "La fuerza del equipo (analizar el vídeo)",
+        "url": "https://www.youtube.com/watch?v=xmlfuACDFdo",
+        "sesion": 3,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "La fuerza mental",
+        "url": "https://www.youtube.com/watch?v=gaCb91AnP0k",
+        "sesion": 4,
+        "descripcion": "Realizar un pulso chino en clase con los compañeros. Y explicación de lo que genera en nuestro cerebro una actividad como ésta."
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Lluvia de ideas «Los abrazos»",
+        "url": "https://www.youtube.com/watch?v=OCZajn62HqE",
+        "sesion": 6,
+        "descripcion": ""
+      }
+    ],
+    "descripcion": "",
+    "archivo_origen": "SDA 4¡Conquistando el Monte Everest! (5).pdf"
+  },
+  {
+    "id": "sda5",
+    "titulo": "Juegos y Deportes Alternativos",
+    "cursos": [
+      6
+    ],
+    "trimestre": 2,
+    "temporalizacion": "16 sesiones, casi todas en marzo (la 4 en febrero y la última en mayo)",
+    "num_sesiones": 16,
+    "criterios_evaluacion": [
+      {
+        "codigo": "6.2.2",
+        "texto": "Aplicar situaciones lúdicas en contextos reales, reflexionando sobre las soluciones obtenidas."
+      },
+      {
+        "codigo": "6.3.1",
+        "texto": "Participar en actividades de carácter motor, controlando la impulsividad, gestionando las emociones y de forma asertiva"
+      },
+      {
+        "codigo": "6.3.2",
+        "texto": "Respetar las reglas de juego, y actuar con deportividad y juego limpio, reconociendo las actuaciones de compañeros/a y rivales."
+      },
+      {
+        "codigo": "6.3.3",
+        "texto": "Mostrar en los juegos habilidades sociales, diálogo y respeto, mostrando un compromiso frente a los estereotipos, las actuaciones discriminatorias y en el fomento de la igualdad de género."
+      },
+      {
+        "codigo": "6.4.2",
+        "texto": "Valorar el deporte como fenómeno cultural analizando los estereotipos de y los comportamientos sexistas. Adoptando actitudes que eviten su reproducción."
+      }
+    ],
+    "metodologia": "Aprendizaje por descubrimiento y cooperativo; en las sesiones 7 y 9, Aprendizaje Participativo y cooperativo",
+    "producto_final": "",
+    "recursos": [
+      {
+        "tipo": "plan_lector",
+        "titulo": "Visualización de la diferencia entre juegos tradicionales y alternativos",
+        "url": "https://www.youtube.com/watch?v=-U-oFEz7ibY",
+        "sesion": 1,
+        "descripcion": ""
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "Explicación sencilla",
+        "url": "https://docs.google.com/document/d/1pG5uGeO_GOiiO35KDZPVUjInzFGoXqED-C3UPxjtLPo/edit",
+        "sesion": 1,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "«Ultimate» Reglas y normas (vídeo)",
+        "url": "https://www.youtube.com/watch?v=KJovo3wp45Y",
+        "sesion": 2,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Vídeo introducción",
+        "url": "https://docs.google.com/presentation/d/199KUUEsCox8VmajUTmPP_j5OIgeW1SnQ/edit",
+        "sesion": 2,
+        "descripcion": ""
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "Discusión sobre las reglas y las normas del juego.",
+        "url": "",
+        "sesion": 2,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Futbeisbol – Modelo 1 (solo se juega con los pies)",
+        "url": "https://www.youtube.com/watch?v=4E_8u3cUMcA",
+        "sesion": 3,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Futbeisbol – Modelo 2 (más reglas para eliminar jugadores)",
+        "url": "https://www.youtube.com/watch?v=aAQWy6ZA2mE",
+        "sesion": 3,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Futbeisbol – Modelo 3",
+        "url": "https://www.youtube.com/watch?v=DUmVmhs5ilU",
+        "sesion": 3,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Reglamento (Rule book)",
+        "url": "https://docs.google.com/document/d/1PWB9WcwGJIUQpCrOCzBKzv7xH2SzWhjB/edit",
+        "sesion": 4,
+        "descripcion": ""
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "Realizar un pequeño debate sobre las reglas del juego.",
+        "url": "",
+        "sesion": 4,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Vídeo introductorio al Colpbol",
+        "url": "https://youtu.be/4_wa4b8vjbI",
+        "sesion": 5,
+        "descripcion": ""
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "Debate sobre las reglas y objetivos del juego. Lluvia de ideas sobre las posibles reglas de este deporte.",
+        "url": "",
+        "sesion": 5,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Vídeo introductorio al Ringol",
+        "url": "https://www.youtube.com/watch?v=6hPxjkCSM-s",
+        "sesion": 6,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Quizizz Ringol",
+        "url": "https://quizizz.com/admin/quiz/61d997b10c763e001d163cf0/deportes-alternativos-ringol",
+        "sesion": 6,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Kahoot Ringol",
+        "url": "https://create.kahoot.it/details/1e344454-b47e-4dc9-b85e-e1fc0272e151",
+        "sesion": 6,
+        "descripcion": ""
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "Lectura de las reglas y debate sobre ellas.",
+        "url": "https://www.ringol.es/",
+        "sesion": 6,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Vídeo introductorio (la ficha dice Pinfuvote)",
+        "url": "https://www.youtube.com/watch?v=y-Mhdpzz4FI",
+        "sesion": 7,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Kahoot",
+        "url": "https://create.kahoot.it/details/c9ee6084-f069-4ee0-ab95-47fd541f59c8",
+        "sesion": 7,
+        "descripcion": ""
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "Lectura de las reglas y debate sobre ellas.",
+        "url": "https://www.pinfuvote.net/el-juego/espanol-reglamento/",
+        "sesion": 7,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Vídeo introductorio al Pinfuvote. Reglas del Pinfuvote",
+        "url": "https://www.youtube.com/watch?v=XvF1wvjz9Cg",
+        "sesion": 8,
+        "descripcion": ""
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "Lectura de las reglas y debate sobre ellas.",
+        "url": "https://www.pinfuvote.net/",
+        "sesion": 8,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Puzle de Aronson Twincon",
+        "url": "https://drive.google.com/drive/folders/1-HUm2qwfnbZ-rOzR6LR-W3eOdRiEdQex",
+        "sesion": 10,
+        "descripcion": "Estrategia metodológica de explicación."
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Vídeo introductorio al Twincon",
+        "url": "https://www.youtube.com/watch?v=34s189-OvnI",
+        "sesion": 10,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Kahoot por equipos sobre las reglas (1)",
+        "url": "https://create.kahoot.it/details/02db46b5-583d-4df4-8084-d5cb718d170e",
+        "sesion": 10,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Kahoot por equipos sobre las reglas (2)",
+        "url": "https://create.kahoot.it/details/08025fbd-fd1a-4bfc-a012-213c22444ed8",
+        "sesion": 10,
+        "descripcion": ""
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "Reglas del Twincon",
+        "url": "https://twincon.es/reglamento-2/",
+        "sesion": 10,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Juego del Twincon (vídeo)",
+        "url": "https://www.youtube.com/watch?v=34s189-OvnI",
+        "sesion": 11,
+        "descripcion": ""
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "Repaso reglas del Twincon",
+        "url": "https://twincon.es/reglamento-2/",
+        "sesion": 11,
+        "descripcion": ""
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "Repaso reglas del Twincon",
+        "url": "https://twincon.es/reglamento-2/",
+        "sesion": 12,
+        "descripcion": ""
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "Repaso reglas del Twincon",
+        "url": "https://twincon.es/reglamento-2/",
+        "sesion": 13,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Vídeo introductorio al Launchball",
+        "url": "https://www.youtube.com/watch?v=InFejluq01U",
+        "sesion": 15,
+        "descripcion": ""
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "Reglas del Launchball",
+        "url": "https://sites.google.com/view/launchball-deportealternativo/inicio",
+        "sesion": 15,
+        "descripcion": ""
+      },
+      {
+        "tipo": "tecnologico",
+        "titulo": "Vídeo introductorio (la ficha dice launchball)",
+        "url": "https://www.youtube.com/watch?v=anT3xLi-88o",
+        "sesion": 16,
+        "descripcion": ""
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "Reglas del Artzikirol",
+        "url": "https://www.munideporte.com/imagenes/documentacion/ficheros/001B715A.pdf",
+        "sesion": 16,
+        "descripcion": ""
+      }
+    ],
+    "descripcion": "",
+    "archivo_origen": "SDA 5 Juegos y Deportes Alternativos (3).pdf"
   }
 ]

@@ -1749,5 +1749,2732 @@
     "imagen_ficha": "",
     "origen": "propia",
     "revisado": false
+  },
+  {
+    "id": "sda4-02",
+    "nombre": "Saltando por la montaña",
+    "sda_id": "sda4",
+    "sesion": 1,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "churro"
+    ],
+    "organizacion": "Gran grupo; uno hace de avalancha",
+    "desarrollo": "Los escaladores deben huir de la avalancha, pero sólo pueden saltar por los aros (simulando saltos en la montaña). Si la avalancha que va con un churro los toca se quedarán congelados. El último pasará a quedársela como avalancha.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DSGx1IcjT5d/",
+        "titulo": "Saltando por la montaña",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-03",
+    "nombre": "La Tirolina",
+    "sda_id": "sda4",
+    "sesion": 1,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "cuerda",
+      "carrito"
+    ],
+    "organizacion": "Dos alumnos sujetan la cuerda",
+    "desarrollo": "Se fija la cuerda con dos alumnos agarrándolas. La altura debe ser adecuada para que los alumnos puedan agarrarse cómodamente. A una señal, el alumnado comienzan desplazarse con el carrito de un lado a otro, agarrándose a la cuerda. Variante: Que los alumnos desde el campamento base rescaten tirando a un compañero/a que estará sentado en el carrito.",
+    "reglas": [],
+    "variantes": [
+      "Que los alumnos desde el campamento base rescaten tirando a un compañero/a que estará sentado en el carrito."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reels/C5yXZ_Gs4DZ/",
+        "titulo": "La Tirolina",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-04",
+    "nombre": "Porteando equipaje",
+    "sda_id": "sda4",
+    "sesion": 1,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "cuerdas"
+    ],
+    "organizacion": "En equipos",
+    "desarrollo": "Continuando con la temática de los escaladores, presento este divertido juego de velocidad y agilidad. Es un juego que se juega en equipos, donde los jugadores tendrán que hacer el recorrido de ida y vuelta una y otra vez hasta pasar por todos. Gana el equipo que antes haga todo el recorrido. Si utilizas cuerdas más largas y curvas trabajarás más la velocidad de desplazamiento.",
+    "reglas": [],
+    "variantes": [
+      "Si utilizas cuerdas más largas y curvas trabajarás más la velocidad de desplazamiento."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DSJ9SyxDFDZ/",
+        "titulo": "Porteando equipaje",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-05",
+    "nombre": "Al filo de montaña",
+    "sda_id": "sda4",
+    "sesion": 1,
+    "fase": "conclusion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Pista con líneas blancas",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos",
+      "aros"
+    ],
+    "organizacion": "En gran grupo",
+    "desarrollo": "En gran grupo dispondremos de un circuito de conos con aros puestos encima de los conos y deberán cruzar sin tocar los aros y sin dejar de pisar las líneas blancas de la pista.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reels/DCjsqeapAnh/",
+        "titulo": "Al filo de montaña",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-06",
+    "nombre": "Llegando a la cima",
+    "sda_id": "sda4",
+    "sesion": 1,
+    "fase": "aplicacion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón",
+      "aros"
+    ],
+    "organizacion": "En equipo, en fila",
+    "desarrollo": "En equipo debemos llevar el balón hasta el aro final, pero lo realizaremos como un buen escalador estableciendo una cadena colaborativa. Para ello, dispondremos de una serie de aros (Dependiendo del nª de alumnos por grupo) a una distancia. Sale el primero con la pelota y se coloca en el segundo aro, u debe lanzar la pelota al compañero de la fila que saldrá de nuevo corriendo hasta el tercer aro y lanzar la pelota en cadena, hasta que llegue al compañero/a situado en la fila. Así, hasta completar todos los aros y poder depositar el balón en el aro de meta.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-07",
+    "nombre": "Gira el Cono",
+    "sda_id": "sda4",
+    "sesion": 1,
+    "fase": "aplicacion",
+    "orden": 6,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos",
+      "balón"
+    ],
+    "organizacion": "En circulo",
+    "desarrollo": "En circulo, cada uno con un cono debe hacerlo caer de pie. Aquellos que lo consigan rápidamente cogen el balón e intentar dar a un compañero/a.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DDcXXFbuwBJ/",
+        "titulo": "Gira el Cono",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-08",
+    "nombre": "Los Escaladores",
+    "sda_id": "sda4",
+    "sesion": 1,
+    "fase": "aplicacion",
+    "orden": 7,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón"
+    ],
+    "organizacion": "",
+    "desarrollo": "Dos jugadores deben de pasarse el balón e intentar dar a los compañeros/as. Y estos, se irán uniendo al grupo de los escaladores. ganará el último alumno/a que quede.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-09",
+    "nombre": "El abrazo",
+    "sda_id": "sda4",
+    "sesion": 1,
+    "fase": "aplicacion",
+    "orden": 8,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Pista",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "",
+    "desarrollo": "Dos compañeros7as en lados opuestos de la pista deben intentar darse un abrazo. El resto del grupo debe impedirlo poniéndose delante, pero no se les puede tocar.",
+    "reglas": [
+      "no se les puede tocar."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DEsFJoaIXhw/",
+        "titulo": "El abrazo",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-11",
+    "nombre": "Ascenso al Podio del Everest",
+    "sda_id": "sda4",
+    "sesion": 2,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "tarjetas numeradas del 1 al 25"
+    ],
+    "organizacion": "",
+    "desarrollo": "Cada uno va a recibir una tarjeta con un número del 1 al 25. ⚠️ No podéis enseñarla ni decirla a nadie. 🔹 Ese número representa lo cerca que estás de la cima del Everest: • Cuanto más bajo, mejor. • El número 1 está en la cima. 🔹 Todos vais a moveros corriendo suave por el espacio. En cualquier momento podéis retar a un compañero. 🔹 Cuando dos escaladores se retan: • juegan a piedra, papel o tijeras (o pares o nones), • si gana el retado, decide si cambia o no la tarjeta. 👉 Si tienes un número bajo… quizá no te interese cambiar. 👉 Si tienes uno alto… puede ser buena idea arriesgar. 🔹 Cuando yo diga \"¡Se cierra la expedición!\", el juego se para. Nos colocamos en fila ordenados por número, del más pequeño al más grande. 🏆 Podio del Everest: 🥇 1 → Cima 🥈 2 🥉 3",
+    "reglas": [
+      "No podéis enseñarla ni decirla a nadie.",
+      "Cuando dos escaladores se retan juegan a piedra, papel o tijeras (o pares o nones); si gana el retado, decide si cambia o no la tarjeta."
+    ],
+    "variantes": [
+      "piedra, papel o tijeras (o pares o nones)"
+    ],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DTLTLTUiDRA/",
+        "titulo": "Ascenso al Podio del Everest",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-12",
+    "nombre": "Recopilando equipaje",
+    "sda_id": "sda4",
+    "sesion": 2,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "5 conos"
+    ],
+    "organizacion": "Tres alumno compiten",
+    "desarrollo": "Tres alumno compiten para intentar llevar a su aro tres conos. Cada alumno/a tiene un aro y se colocan 5 conos. Deben intentar coger del centro o de los aros del compañero los conos para completar dentro de su aro 3 conos.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DOs25xADQOa/",
+        "titulo": "Recopilando equipaje",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-13",
+    "nombre": "Traslado de equipaje",
+    "sda_id": "sda4",
+    "sesion": 2,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón",
+      "aros"
+    ],
+    "organizacion": "Los alumnos se dividen en grupos",
+    "desarrollo": "Los alumnos se dividen en grupos y deben trasladar un balón por relevos, pero andando como cangrejos. Pasan el balón de un aro a otro.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reels/DDdK_M2Jz4A/",
+        "titulo": "Traslado de equipaje",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-14",
+    "nombre": "Avanzando hacia la Cima (Piedra, papel o tijeras)",
+    "sda_id": "sda4",
+    "sesion": 2,
+    "fase": "aplicacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "conos",
+      "pelota"
+    ],
+    "organizacion": "Dos equipos. Colocados en fila india",
+    "desarrollo": "Dos equipos. Colocados en fila india deben ir pasando esos aros de un compañero/a a otro hasta hacer llegar al aro final y jugar a piedra, papel y tijeras. Si gana la pelota pasa de un cono al otro. Cuando la pelota llegue al último cono, 1 punto para ese equipo.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DC-P1MYyXKb/",
+        "titulo": "Avanzando hacia la Cima (Piedra, papel o tijeras)",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-15",
+    "nombre": "Sincronía en la Montaña",
+    "sda_id": "sda4",
+    "sesion": 2,
+    "fase": "conclusion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "En gran grupo",
+    "desarrollo": "En gran grupo. Indicar al alumno/a que es una máquina humana y que imiten ese movimiento. Después añadimos un sonido, y vamos juntando los movimientos y sonido. Alternamos con movimientos en cámara lenta o rápida.",
+    "reglas": [],
+    "variantes": [
+      "Alternamos con movimientos en cámara lenta o rápida."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reels/DDZu9FcNcsq/",
+        "titulo": "Sincronía en la Montaña",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-17",
+    "nombre": "Cruzando el Campamento Base",
+    "sda_id": "sda4",
+    "sesion": 3,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Pista dividida en dos campos",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "Gran grupo; uno en la frontera",
+    "desarrollo": "deben cruzar la frontera sin ser tocados por el compañero/a que está en la frontera (se encuentra en la mitad de la pista sobre la línea que marca los dos campos).Cuando el compañero/a dé la señal todos deben cruzar la frontera. El escalador no puede salirse de la línea, sólo desplazarse por encima de ella. No se puede cruzar de un sitio a otro seguidamente, y hasta que no hayan cruzado todos los demás escaladores. Los tocados o cogidos pasan a ser también escaladores.",
+    "reglas": [
+      "El escalador no puede salirse de la línea, sólo desplazarse por encima de ella.",
+      "No se puede cruzar de un sitio a otro seguidamente, y hasta que no hayan cruzado todos los demás escaladores."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-18",
+    "nombre": "Pases y pilladas",
+    "sda_id": "sda4",
+    "sesion": 3,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelota"
+    ],
+    "organizacion": "En parejas",
+    "desarrollo": "En parejas, se pasan la pelota con los brazos de uno a otro. 2. Cuando el profesor diga \"¡Ya!\", el que no tenga la pelota debe pillar al otro. 3. El que tiene la pelota debe llevarla hasta una línea de meta. 4. Gana puntos quien logre su objetivo.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-19",
+    "nombre": "Pasar la montaña",
+    "sda_id": "sda4",
+    "sesion": 3,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "4 conos"
+    ],
+    "organizacion": "jugamos uno contra uno",
+    "desarrollo": "Tenemos que intentar marcar un gol en la portería rival. Formamos un cuadrado con 4 conos, y jugamos uno contra uno. Cualquiera de los dos jugadores puede tomar la iniciativa para conseguir gol, es decir, pasar entre los dos conos rivales. Pero antes debo tocar un cono, el de la izquierda o la derecha y el rival antes de poderme pillar debe tocar el cono opuesto. Si consigo pasar la línea de gol rival sin tocarme consigo el gol.",
+    "reglas": [
+      "antes debo tocar un cono, el de la izquierda o la derecha y el rival antes de poderme pillar debe tocar el cono opuesto."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-20",
+    "nombre": "Lucha de escaladores",
+    "sda_id": "sda4",
+    "sesion": 3,
+    "fase": "aplicacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "cuerdas"
+    ],
+    "organizacion": "Por parejas",
+    "desarrollo": "Por parejas, uno frente a otro dentro de un aro, debemos de intentar sacar a nuestro oponente del aro tirando de una cuerda.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-21",
+    "nombre": "Buscando la ruta de la cima",
+    "sda_id": "sda4",
+    "sesion": 3,
+    "fase": "conclusion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "croquis"
+    ],
+    "organizacion": "dos equipo",
+    "desarrollo": "Se coloca tres filas de aros y el alumnado deberá encontrar el camino para subir a la cima. Deberán memorizar los aros correctos hasta llegar a la cima. para ello realizamos dos equipo. *Croqui con diferentes caminos.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://docs.google.com/document/d/1WiJ10z7MPckyqQg-usY2VCbTXSKIe2jT1zqVqqVNeJM/edit",
+        "titulo": "Croquis",
+        "plataforma": "drive"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-23",
+    "nombre": "Encordados",
+    "sda_id": "sda4",
+    "sesion": 4,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "churros de espuma"
+    ],
+    "organizacion": "Uno se la queda",
+    "desarrollo": "Uno se la queda. Cuando pille a alguien, se agarran por el churo de espuma y continúan. Cuando vuelvan a pillar a otro, los tres van agarrados de los churros. Así sucesivamente hasta que estén todos pillados",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-24",
+    "nombre": "La Batalla de los Campamentos del Everest: Los Sherpas, los alpinistas y los exploradores",
+    "sda_id": "sda4",
+    "sesion": 4,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Campo con tres refugios",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "3 equipos",
+    "desarrollo": "3 equipos claramente diferenciados distribuidos por todo el campo. Los Sherpas tienen derecho a coger a los alpinistas. Los alpinistas a los exploradores, y estos últimos a los Sherpas. A la señal, se trata de coger a todos los jugadores del equipo adverso; cuando ocurre esto, le conduce a su refugio (uno para cada bando); los 2 jugadores son, en ese momento, invulnerables. Los prisioneros pueden ser librados si algún compañero les toca. Cada equipo protege su ruta.",
+    "reglas": [
+      "Los prisioneros pueden ser librados si algún compañero les toca."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-25",
+    "nombre": "Relevos de Escaladores",
+    "sda_id": "sda4",
+    "sesion": 4,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos pequeños y grandes"
+    ],
+    "organizacion": "Se forman 4 equipos",
+    "desarrollo": "Se forman 4 equipos. Deben intercambiar por relevos los conos pequeños por los conos grandes.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=u2oM-HYQhrU",
+        "titulo": "Relevos de Escaladores",
+        "plataforma": "youtube"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-26",
+    "nombre": "El guardián de la montaña",
+    "sda_id": "sda4",
+    "sesion": 4,
+    "fase": "aplicacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros (bases)",
+      "objetos en el centro"
+    ],
+    "organizacion": "Equipos y un guardián",
+    "desarrollo": "Misión: Los miembros de los equipos deben correr hacia el centro, recoger un solo objeto por persona y llevarlo de vuelta a su base (aro). El Guardián: Su función es tocar a los jugadores de los otros equipos para evitar que se lleven el material. ○ Si vas vacío y te toca el guardián, debes volver a tu base y salir otro compañero/a. ○ Si ya tienes un objeto y te tocan, debes devolver el material al centro antes de regresar a tu base. El juego termina cuando se acaba el material en el centro, ganando el equipo que más objetos haya recolectado en su base.",
+    "reglas": [
+      "Si vas vacío y te toca el guardián, debes volver a tu base y salir otro compañero/a.",
+      "Si ya tienes un objeto y te tocan, debes devolver el material al centro antes de regresar a tu base."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=6ZItEqyHZ28",
+        "titulo": "El guardián de la montaña",
+        "plataforma": "youtube"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-27",
+    "nombre": "Relevos de escaladores (conclusión)",
+    "sda_id": "sda4",
+    "sesion": 4,
+    "fase": "conclusion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Recorrido marcado de forma cuadrada",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "testigo"
+    ],
+    "organizacion": "Equipos de cuatro",
+    "desarrollo": "Equipos de cuatro. Sobre un recorrido marcado de forma cuadrada. Se coloca un miembro de cada equipo en cada uno de los vértices. Consiste en una carrera de relevos, haciendo el recorrido y llegando al punto de partida con el mensaje (testigo) en el menor tiempo posible. Gana el equipo que antes llegue al punto de partida.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=u2oM-HYQhrU",
+        "titulo": "Relevos de escaladores (conclusión)",
+        "plataforma": "youtube"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-29",
+    "nombre": "Avalancha",
+    "sda_id": "sda4",
+    "sesion": 5,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelotas",
+      "conos"
+    ],
+    "organizacion": "Equipos en casas",
+    "desarrollo": "Se puede hacer de a dos o más, pero la cantidad de pelotas por cada casa tiene que ser la misma cantidad de los que están en esa casa (2 jugadores 2 pelotas, ganan si tienen 3/ 3 jugadores 3 pelotas, ganan si tienen 4 y así. Se pueden usar conos o lo que quieras y tengas. NO SE PUEDE DEFENDER LO QUE HAY EN CADA CASA",
+    "reglas": [
+      "NO SE PUEDE DEFENDER LO QUE HAY EN CADA CASA"
+    ],
+    "variantes": [
+      "Se pueden usar conos o lo que quieras y tengas."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DTTV9UTEWCA/",
+        "titulo": "Avalancha",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-30",
+    "nombre": "Cruzando el Glaciar",
+    "sda_id": "sda4",
+    "sesion": 5,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "ladrillos",
+      "aros",
+      "cuerdas",
+      "…"
+    ],
+    "organizacion": "Por equipos",
+    "desarrollo": "Coloca diferentes objetos en el suelo para simular los sitios donde puedes pisar sin caer al agujero del glaciar (ladrillos, aros, cuerdas,…). Los estudiantes deberán encontrar la mejor manera de cruzarlas sin tocar el suelo. Además se le darán diferentes objetos por equipo que ganarán jugando al piedra papel o tijeras. Dichos objetos, se podrán utilizar durante el juego para cruzar el glaciar. Ganará el equipo que consiga pasar a todo/as.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-31",
+    "nombre": "Camino de aros por equipo",
+    "sda_id": "sda4",
+    "sesion": 5,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pica",
+      "dos aros por equipo"
+    ],
+    "organizacion": "Se forman equipos",
+    "desarrollo": "Se forman equipos. Ayudado de una pica y dos aros, deben llegar hasta un aro central (meta). El primero del grupo que lo consiga gana un punto.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DEitnV9tZvc/",
+        "titulo": "Camino de aros por equipo",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-32",
+    "nombre": "Sherpas contra Alpinistas",
+    "sda_id": "sda4",
+    "sesion": 5,
+    "fase": "aplicacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "cinturones de placaje",
+      "4 conos"
+    ],
+    "organizacion": "",
+    "desarrollo": "Juego parecido a robar la bandera pero utilizaremos cinturones de placaje y deberán robar 4 conos.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-33",
+    "nombre": "Pañuelito Modificado",
+    "sda_id": "sda4",
+    "sesion": 5,
+    "fase": "aplicacion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "vallas",
+      "conos y aros…"
+    ],
+    "organizacion": "",
+    "desarrollo": "Antes de llegar a recoger el cono, deberá completar una serie de obstáculos. (vallas, conos y aros…)",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/b4Ry87p5ijM",
+        "titulo": "Pañuelito Modificado",
+        "plataforma": "youtube"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-34",
+    "nombre": "Circuito Motriz",
+    "sda_id": "sda4",
+    "sesion": 5,
+    "fase": "conclusion",
+    "orden": 6,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros"
+    ],
+    "organizacion": "Relevos",
+    "desarrollo": "Ejemplo: Deben pasar por dentro del aro y después unirse al relevo.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DEf60WHqQB1/",
+        "titulo": "Circuito Motriz",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-35",
+    "nombre": "Contorsionista",
+    "sda_id": "sda4",
+    "sesion": 5,
+    "fase": "conclusion",
+    "orden": 7,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelota grande"
+    ],
+    "organizacion": "En fila india",
+    "desarrollo": "Ejemplo (Clic para ver el video en el ejemplo). En fila india deberán pasarse una pelota grande de diferentes formas.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/dB_SRxWcARE",
+        "titulo": "Contorsionista",
+        "plataforma": "youtube"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-37",
+    "nombre": "ROMPECADENAS",
+    "sda_id": "sda4",
+    "sesion": 6,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "5 «imanes» y el resto «liberados»",
+    "desarrollo": "El objetivo del juego está en crear la cadena más grande para los 5 imanes, mientras que para los liberados la meta es no ser pillados o romper las diferentes cadenas que haya formadas en ese momento en el juego, haciendo que el juego comience desde el principio.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DTeubHdjO93/",
+        "titulo": "ROMPECADENAS",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-38",
+    "nombre": "Encesto",
+    "sda_id": "sda4",
+    "sesion": 6,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelotas",
+      "cajas"
+    ],
+    "organizacion": "Nos distribuimos en 4 equipos",
+    "desarrollo": "Nos distribuimos en 4 equipos. El juego consiste en correr hasta el lugar donde se han habilitado para cada equipo unas pelotas y deben intentar encestar dentro de una caja. Y volvemos a nuestro sitio, para dar relevo al siguiente. Si fallo el tiro debo recoger la pelota y ponerlas con las demás.",
+    "reglas": [
+      "Si fallo el tiro debo recoger la pelota y ponerlas con las demás."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DEb_B32MKsw/",
+        "titulo": "Encesto",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-39",
+    "nombre": "La cima coronada",
+    "sda_id": "sda4",
+    "sesion": 6,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos pequeños y grandes",
+      "silla"
+    ],
+    "organizacion": "Dos equipos",
+    "desarrollo": "Dos equipos se enfrentan y deben colocar encima unos conos pequeños distribuidos en el centro, en los conos mas grandes. Una vez colocados deben sentarse en la silla situada en medio. El primero en hacerlo, su equipo gana un punto. El siguiente en salir, realizará en el ejercicio al revés, es decir, quitar los conos pequeños de los grandes y colocarlos en su sitio inicial, y sentarse en la silla para coronarla.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DEgBvgxhF8F/",
+        "titulo": "La cima coronada",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-40",
+    "nombre": "Lateralidad y Reacción",
+    "sda_id": "sda4",
+    "sesion": 6,
+    "fase": "aplicacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Pista de baloncesto",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos"
+    ],
+    "organizacion": "Se colocan en dos equipos",
+    "desarrollo": "Se colocan en dos equipos, y a la señal del profesor deben salir corriendo hasta unos conos colocados a unos 5 metros. En ese instante el profesor dará la orden de izquierda o derecha. Si dice derecha, el compañero de la derecha deberá irse hacía el lado derecho y seguir la línea circular del área de baloncesto y el compañero de la izquierda deberá intentar pillarlo. Lo mismo ocurre si dice el lado izquierdo.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DEa6e1Au3qu/",
+        "titulo": "Lateralidad y Reacción",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-41",
+    "nombre": "Sinucabol",
+    "sda_id": "sda4",
+    "sesion": 6,
+    "fase": "conclusion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "picas",
+      "bolas",
+      "conos"
+    ],
+    "organizacion": "",
+    "desarrollo": "Juego parecido al billar. El alumnado con una pica debe golpear una bola, como si estuvieran jugando al billar. Y esa bola deben intentar introducirla dentro de unos conos que forman un semicírculo.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DAlNvS2OwqL/",
+        "titulo": "Sinucabol",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-44",
+    "nombre": "Among Us y la escalada del Everest",
+    "sda_id": "sda4",
+    "sesion": 8,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "diapositivas",
+      "tarjetas de «salas» (pp. 17-27)"
+    ],
+    "organizacion": "",
+    "desarrollo": "\"Diapositivas explicando las normas del juego\"",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://drive.google.com/drive/u/1/folders/1j0SB-VLBLZdGigjJE2dkaAJybymQXORL",
+        "titulo": "Among Us y la escalada del Everest",
+        "plataforma": "drive"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-45",
+    "nombre": "Sala 1 (Among Us)",
+    "sda_id": "sda4",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Las dos pistas",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "Individual",
+    "desarrollo": "DA 2 VUELTAS COMPLETAS ALREDEDOR DE LAS DOS PISTAS SIN PARAR DE CORRER. VE DESPACITO O NO AGUANTARÁS. ¡APRENDE A MOVERTE FUERA DE LA NAVE!",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-46",
+    "nombre": "Sala 2 (Among Us)",
+    "sda_id": "sda4",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "Individual",
+    "desarrollo": "UN BUEN TRIPULANTE DEBE SABER AGACHARSE Y SALTAR MUY RÁPIDO PARA DEFENDERSE. ¡HAZ 15 «SENTADILLAS» Y 15 SALTOS SEGUIDOS!",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-47",
+    "nombre": "Sala 3 (Among Us)",
+    "sda_id": "sda4",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "Individual",
+    "desarrollo": "¡PELIGRO! ¡LA SALA ESTÁ ELECTRIFICADA! ¡DEBES SALVARTE! ¡DEBES MANTENERTE EN EQUILIBRIO Y CONTAR 30 APOYANDO SOLAMENTE UN PIE!",
+    "reglas": [],
+    "variantes": [
+      "Versión alternativa en p27 (pasar tres pelotas por el banco al cubo)."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-48",
+    "nombre": "Sala 4 (Among Us)",
+    "sda_id": "sda4",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "Individual",
+    "desarrollo": "¡EL EQUILIBRIO ES IMPORTANTE PARA UN TRIPULANTE! ¡MANTÉN LA POSTURA DEL DIBUJO DURANTE 30 SEGUNDOS SIN PERDER EL EQUILIBRIO! ¡CUENTA EN VOZ ALTA!",
+    "reglas": [],
+    "variantes": [
+      "Versión alternativa en p26 (plancha pasando pelotas de aro a aro)."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-49",
+    "nombre": "Sala 5 (Among Us)",
+    "sda_id": "sda4",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 6,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Escaleras de la grada",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "Individual",
+    "desarrollo": "¡CUIDADO! ¡POTENTE DETECTOR DE MOVIMIENTO! ¡SUBE LAS ESCALERAS DE LA GRADA 5 VECES! ÁNIMO QUE PUEDES HACERLO.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-50",
+    "nombre": "Sala 6 (Among Us)",
+    "sda_id": "sda4",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 7,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelotas",
+      "aro"
+    ],
+    "organizacion": "En fila si hay más tripulantes",
+    "desarrollo": "¡TE HAS QUEDADO ENCERRADO EN LA SALA! COGE LA PELOTA E INTRODÚCELO EN EL ARO PARA PODER SALIR. SI HAY MÁS TRIPULANTES DEBÉIS HACER UNA FILA Y ESPERAR VUESTRO TURNO PARA SALIR. ¡SUERTE!",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-51",
+    "nombre": "Sala 7 (Among Us)",
+    "sda_id": "sda4",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 8,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "comba"
+    ],
+    "organizacion": "Individual",
+    "desarrollo": "¡VIRUS PELIGROSO! ¡ESTÁS INFECTADO! PARA EXPULSARLO DE TU CUERPO DEBES DAR MÁS DE 10 SALTOS A LA COMBA. SI NO SABES HACERLOS SEGUIDOS NO PASA NADA. HAZLOS DE UNO EN UNO",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "SI NO SABES HACERLOS SEGUIDOS NO PASA NADA. HAZLOS DE UNO EN UNO",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-52",
+    "nombre": "Sala 8 (Among Us)",
+    "sda_id": "sda4",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 9,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "tiza"
+    ],
+    "organizacion": "Individual",
+    "desarrollo": "¡ALERTA! LA SALA ESTÁ LLENA DE ENERGÍA NEGATIVA! ESCRIBE CON LA TIZA EN EL SUELO UNA PALABRA O MENSAJE POSITIVO. ¡VAMOS!",
+    "reglas": [],
+    "variantes": [
+      "Versión alternativa en p25 (tres bolas dentro de los conos)."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-53",
+    "nombre": "Sala 8, versión 2 (Among Us)",
+    "sda_id": "sda4",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 10,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "bolas",
+      "conos",
+      "aro"
+    ],
+    "organizacion": "Individual",
+    "desarrollo": "¡ALERTA! LA SALA ESTÁ LLENA DE ENERGÍA! PARA DESCARGAR ENERGÍA, DEBES INTRODUCIR TRES BOLAS DENTRO DE LOS CONOS ¡VAMOS!",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-54",
+    "nombre": "Sala 4, versión 2 (Among Us)",
+    "sda_id": "sda4",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 11,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelotas",
+      "dos aros"
+    ],
+    "organizacion": "Individual",
+    "desarrollo": "¡LA FUERZA ES IMPORTANTE PARA UN TRIPULANTE! ¡DEBES PASAR LAS PELOTAS DE UN ARO A OTRO EN POSICIÓN E PLANCHA! ¡VAMOS, PUEDES HACERLO!",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda4-55",
+    "nombre": "Sala 3, versión 2 (Among Us)",
+    "sda_id": "sda4",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 12,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelotas",
+      "banco",
+      "cubo"
+    ],
+    "organizacion": "Individual",
+    "desarrollo": "¡PELIGRO! ¡LA SALA ESTÁ ELECTRIFICADA! ¡DEBES SALVARTE! ¡¡DEBES INTENTAR PASAR TRES PELOTASQUE POR EL BANCO Y CAIGA AL CUBO!",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-02",
+    "nombre": "Comecocos suicidas",
+    "sda_id": "sda5",
+    "sesion": 1,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Pista polideportiva (líneas del campo)",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "Se la queda un jugador",
+    "desarrollo": "Se juega en pista polideportiva aprovechando las líneas del campo. Se la queda un jugador y conforme vaya pillando se van uniendo más jugadores. Ganaría el último jugador que quede sin pillar.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-03",
+    "nombre": "Four Square",
+    "sda_id": "sda5",
+    "sesion": 1,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Cancha cuadrada dividida en cuadrantes",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelota",
+      "tiza"
+    ],
+    "organizacion": "Cuatro jugadores",
+    "desarrollo": "Es un juego de pelota que se juega entre cuatro jugadores en una cancha cuadrada dividida en cuadrantes. El objetivo de cuatro cuadrados es eliminar a otros jugadores para lograr el rango más alto en la cancha, y esto se hace rebotando la pelota de un lado a otro entre los cuadrantes. Un jugador es eliminado cuando una pelota rebota en el cuadrante de un jugador y el jugador no puede tocar la pelota en el cuadrante de otro jugador.",
+    "reglas": [
+      "Un jugador es eliminado cuando una pelota rebota en el cuadrante de un jugador y el jugador no puede tocar la pelota en el cuadrante de otro jugador."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=0Y8dLJi4UFc",
+        "titulo": "Four Square",
+        "plataforma": "youtube"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=3snA-57CiX8",
+        "titulo": "Four Square (2)",
+        "plataforma": "youtube"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-05",
+    "nombre": "Cazadores de freesbe",
+    "sda_id": "sda5",
+    "sesion": 2,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "frisbis"
+    ],
+    "organizacion": "Dos cazadores; el resto huye",
+    "desarrollo": "Se juega pasando el freesbee, entre dos comapñeros/as, e intentar darle con él al resto del alumnado. Los que sean golperados se irán unido al grupo de cazadores y ampliando el número de freesbe",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-06",
+    "nombre": "Ultimate",
+    "sda_id": "sda5",
+    "sesion": 2,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "campo de juego de dimensiones aproximadas a las de un campo de fútbol pero más estrecho",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "disco volador"
+    ],
+    "organizacion": "Dos equipos de siete jugadores",
+    "desarrollo": "Es un deporte de no-contacto, autoarbitrado jugado con un disco volador. Dos equipos de siete jugadores compiten en un campo de juego de dimensiones aproximadas a las de un campo de fútbol pero más estrecho. En cada extremo del campo hay una zona de anotación o endzone. Cada equipo defiende una zona. Se marca un gol si un jugador coge un disco en la zona opuesta. El jugador con el disco es el lanzador. El lanzador no puede correr con el disco. El disco, sin embargo, se mueve pasándolo en cualquier dirección a un compañero de equipo. El equipo defensor toma la posesión del disco si un pase no es atrapado por un jugador del equipo del lanzador. Entonces el equipo defensor se convierte en el equipo atacante y puede intentar anotar en la zona opuesta.",
+    "reglas": [
+      "Se marca un gol si un jugador coge un disco en la zona opuesta.",
+      "El lanzador no puede correr con el disco.",
+      "El equipo defensor toma la posesión del disco si un pase no es atrapado por un jugador del equipo del lanzador."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-07",
+    "nombre": "¿Quien soy?",
+    "sda_id": "sda5",
+    "sesion": 2,
+    "fase": "conclusion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "",
+    "desarrollo": "Un alumno de espaldas a los compañeros/as debe reconocer por la voz a sus compañeros/as. para ello, sólo podrán decir una frase corta. La frase será: ¿Puedo ir al baño?",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DFDKFP5IX1S/",
+        "titulo": "¿Quien soy?",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-10",
+    "nombre": "Pelota canadiense",
+    "sda_id": "sda5",
+    "sesion": 3,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Pasillo hecho con los conos, con una línea central",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelota",
+      "conos"
+    ],
+    "organizacion": "Dos equipos",
+    "desarrollo": "Dos equipos compiten: uno batea y corre, el otro defiende y \"quema\". • El bateador intenta golpear la pelota con el pie y corre por el pasillo hecho con los conos, con una línea central que divide el pasillo (No se puede cruzar la línea central).Los defensores intentan coger la pelota y \"quemar\" a los corredores lanzándosela. Si un corredor da la vuelta completa sin ser \"quemado\", anota un punto. Los equipos intercambian roles cuando todos hayan golpeado. El equipo con más puntos al final del juego es el ganador.",
+    "reglas": [
+      "No se puede cruzar la línea central.",
+      "Si un corredor da la vuelta completa sin ser \"quemado\", anota un punto.",
+      "Los equipos intercambian roles cuando todos hayan golpeado."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-11",
+    "nombre": "Futbeisbol",
+    "sda_id": "sda5",
+    "sesion": 3,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón",
+      "bases"
+    ],
+    "organizacion": "Dos equipos",
+    "desarrollo": "Los equipos deben golpear el balón lanzado por el pitcher del otro equipo, teniendo 3 oportunidades para hacerlo bien. Cada fallo es un strike, al tercer strike de un jugador es eliminado. Después de batear los jugadores deben finalizar un recorrido ( bases) sin ser eliminados para sumar una carrera para su equipo. Variante: Se pueden ir introduciendo las variantes que explicamos al inicio de la explicación.",
+    "reglas": [
+      "Cada fallo es un strike, al tercer strike de un jugador es eliminado."
+    ],
+    "variantes": [
+      "Se pueden ir introduciendo las variantes que explicamos al inicio de la explicación."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-14",
+    "nombre": "La bola giratoria",
+    "sda_id": "sda5",
+    "sesion": 4,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Pasillo hecho con conos",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos",
+      "pelota",
+      "cuerda"
+    ],
+    "organizacion": "Dos equipos",
+    "desarrollo": "El juego consiste en que dos equipos compiten para recoger conos situados al final de un pasillo hecho con conos, mientras un profesor hace girar una pelota con una cuerda. Los jugadores deben coger los conos y llevarlos a su equipo sin ser golpeados por la pelota y sin salirse del pasillo.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DFe1S4AJlKN/",
+        "titulo": "La bola giratoria",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-15",
+    "nombre": "Bijbol",
+    "sda_id": "sda5",
+    "sesion": 4,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "campo de fútbol sala o balonmano",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelota grande",
+      "porterías"
+    ],
+    "organizacion": "Dos equipos mixtos sin porteros",
+    "desarrollo": "El Bijbol es un deporte mixto sin porteros, donde el objetivo es marcar goles en la portería contraria utilizando una pelota grande. • Los jugadores no pueden agarrar ni retener la pelota; deben golpearla o desplazarla con cualquier parte del cuerpo. • El juego se desarrolla en un campo de fútbol sala o balonmano, y está prohibido entrar en las áreas. • Los goles son válidos cuando la pelota cruza completamente la línea de portería. • El equipo con más goles al final del partido es el ganador.",
+    "reglas": [
+      "Los jugadores no pueden agarrar ni retener la pelota; deben golpearla o desplazarla con cualquier parte del cuerpo.",
+      "Está prohibido entrar en las áreas.",
+      "Los goles son válidos cuando la pelota cruza completamente la línea de portería."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=N-EnOfciHHg",
+        "titulo": "Bijbol",
+        "plataforma": "youtube"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-16",
+    "nombre": "Ping Pong nombrado",
+    "sda_id": "sda5",
+    "sesion": 4,
+    "fase": "conclusion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelota"
+    ],
+    "organizacion": "En círculo",
+    "desarrollo": "Se realiza un círculo y tienen que dar un bote la pelota y decir el nombre de un compañero/a. este compañero/a, deberá coger el balón antes que toque en el suelo.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/reel/DF8BXT5OWQ1/",
+        "titulo": "Ping Pong nombrado",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-18",
+    "nombre": "Conos locos",
+    "sda_id": "sda5",
+    "sesion": 5,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos"
+    ],
+    "organizacion": "4 equipos",
+    "desarrollo": "El juego consiste en que 4 equipos compiten para intentar llegar a la meta. Pero para avanzar tienen que conseguir hacer un \"cono challenger\". De esta forma irá avanzando los conos de los diferentes equipos, es decir, realizando \"conos Challenger\".",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DWZvlrBDUzb/",
+        "titulo": "Conos locos",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-19",
+    "nombre": "Colpbol",
+    "sda_id": "sda5",
+    "sesion": 5,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "campo rectangular dividido en dos mitades",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "una pelota grande y dos porterías"
+    ],
+    "organizacion": "Dos equipos mixtos",
+    "desarrollo": "El Colpbol es un deporte de equipo mixto que se juega con una pelota grande y dos porterías. El objetivo es marcar goles golpeando la pelota con las manos, brazos o parte superior del cuerpo para introducirla en la portería contraria. • Los jugadores no pueden sujetar ni retener la pelota. Solo se permite el golpeo y está prohibido golpear la pelota dos veces seguidas (lo que se conoce como \"dobles\"). • Se juega en un campo rectangular dividido en dos mitades",
+    "reglas": [
+      "Los jugadores no pueden sujetar ni retener la pelota.",
+      "Solo se permite el golpeo y está prohibido golpear la pelota dos veces seguidas (lo que se conoce como \"dobles\")."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=IpWqyJgC4aU",
+        "titulo": "Colpbol",
+        "plataforma": "youtube"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-20",
+    "nombre": "Cargate los que puedas",
+    "sda_id": "sda5",
+    "sesion": 5,
+    "fase": "conclusion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "venda para los ojos",
+      "cojín",
+      "cascabeles"
+    ],
+    "organizacion": "Equipo rojo y equipo azul",
+    "desarrollo": "Un jugador del equipo rojo entra con los ojos vendados y armado con un cojín. Su misión es encontrar y golpear a los jugadores del equipo azul para eliminarlos. El problema es que no puede ver nada. Solo puede guiarse por el sonido de los cascabeles que llevan en las muñecas los jugadores del equipo azul mientras intentan esquivarlo.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DVy9ZpTDeG5/",
+        "titulo": "Cargate los que puedas",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-22",
+    "nombre": "Recolectores de aros",
+    "sda_id": "sda5",
+    "sesion": 6,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "pelota"
+    ],
+    "organizacion": "tres equipos",
+    "desarrollo": "ElSe hacen tres equipos con el objetivo de intentar recoger el mayor número de aros posibles, a través de lanzaminetos y recepciones. Se colococan los equipos en un lugar determinado y los aroa a una diatnacia considerable. Debe lanzar la pelota, al compañero/a que este en un aro y recepcionarla para conseguir el aro. Si no la recepciona, no puede coger el aro y pasa al final de la fila.",
+    "reglas": [
+      "Si no la recepciona, no puede coger el aro y pasa al final de la fila."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DYvi5AGurME/",
+        "titulo": "Recolectores de aros",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-23",
+    "nombre": "RinGol",
+    "sda_id": "sda5",
+    "sesion": 6,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "superficie de juego rectangular",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón",
+      "porterías y aros"
+    ],
+    "organizacion": "dos equipos mixtos de 7 u 8 jugadores",
+    "desarrollo": "Deporte que se practica a un solo golpeo, en una superficie de juego rectangular, entre dos equipos mixtos de 7 u 8 jugadores que, intentan introducir el balón en la portería o aro contrarios mediante golpeos con todas las partes del cuerpo excepto cabeza y puños, y agarre del balón dentro del área contraria.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "La infografía de p11 incluye la figura de jugador con movilidad reducida (puede agarrar el balón).",
+    "videos": [
+      {
+        "url": "https://www.ringol.es/",
+        "titulo": "Más información (web)",
+        "plataforma": "otro"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-24",
+    "nombre": "Batallas de colchonetas",
+    "sda_id": "sda5",
+    "sesion": 6,
+    "fase": "conclusion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "colchonetas"
+    ],
+    "organizacion": "Por equipos",
+    "desarrollo": "Por equipos deben de intentar desplazar la colchoneta de un lugar a otro. Se desplazan tirandose en ella. El primero equipo que lleve su colchoneta a la meta, suma 1 punto.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DUA4HvsE2ew/",
+        "titulo": "Batallas de colchonetas",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-26",
+    "nombre": "Mantener el balón en el aire",
+    "sda_id": "sda5",
+    "sesion": 7,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón"
+    ],
+    "organizacion": "",
+    "desarrollo": "Mantener el balón en el aire: • Pie • Muslo • Cabeza • Combinaciones (Con bote permitido.)",
+    "reglas": [],
+    "variantes": [
+      "Pie; Muslo; Cabeza; Combinaciones (Con bote permitido.)"
+    ],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-27",
+    "nombre": "Saque a las islas",
+    "sda_id": "sda5",
+    "sesion": 7,
+    "fase": "activacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón",
+      "aros pequeños y grandes",
+      "red"
+    ],
+    "organizacion": "",
+    "desarrollo": "El alumnado realiza saques desde el centro. Objetivo: 👉 Hacer botar el balón dentro de zonas puntuables. Puntuaciones ejemplo 🔵 Aro pequeño = 3 puntos 🟢 Aro grande = 2 puntos 🟡 Zona contraria de la red = 1 punto",
+    "reglas": [
+      "Aro pequeño = 3 puntos; Aro grande = 2 puntos; Zona contraria de la red = 1 punto"
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-28",
+    "nombre": "Reto recepción Padvolé",
+    "sda_id": "sda5",
+    "sesion": 7,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Media pista o pista completa de pádel",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón"
+    ],
+    "organizacion": "2 equipos. Cada equipo dividido en parejas. Un equipo comienza: sacando, el otro recepcionando",
+    "desarrollo": "👥 Organización • 2 equipos • Cada equipo dividido en parejas • Media pista o pista completa de pádel Un equipo comienza: • sacando • el otro recepcionando ▶️ Desarrollo La pareja sacadora realiza el saque desde el centro. La pareja receptora debe: ✔ Controlar el balón ✔ Utilizar máximo: • 3 toques • 2 botes ✔ Devolver el balón correctamente al campo contrario. 🏅 SISTEMA DE PUNTUACIÓN ✅ Punto para el equipo sacador Si la pareja receptora: • no controla el balón • no logra devolverlo • envía fuera • incumple normas 👉 La pareja receptora cambia. Entra una nueva pareja a recibir.",
+    "reglas": [
+      "Máximo 3 toques y 2 botes.",
+      "Punto para el equipo sacador si la pareja receptora no controla el balón, no logra devolverlo, envía fuera o incumple normas."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-29",
+    "nombre": "Salvese quién pueda",
+    "sda_id": "sda5",
+    "sesion": 7,
+    "fase": "conclusion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "venda para los ojos",
+      "cojín"
+    ],
+    "organizacion": "Equipo rojo y equipo azul",
+    "desarrollo": "Un jugador del equipo rojo entra con los ojos vendados y armado con un cojín. Su misión es encontrar y golpear a los jugadores del equipo azul para eliminarlos.El problema es que no puede ver nada.Solo puede guiarse por el sonido que reralizan los alumnos/as Perseguir, escuchar, intuir por dónde moverse… y lanzar el golpe en el momento justo. Un juego tan caótico como divertido donde cualquier movimiento puede delatarte.",
+    "reglas": [],
+    "variantes": [
+      "Es una variante de «Cargate los que puedas» (sesión 5) sin cascabeles."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DVy9ZpTDeG5/",
+        "titulo": "Salvese quién pueda",
+        "plataforma": "instagram"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=JdeFjToRr9I",
+        "titulo": "Sálvese quién pueda (2)",
+        "plataforma": "youtube"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-31",
+    "nombre": "Pinfuvote",
+    "sda_id": "sda5",
+    "sesion": 8,
+    "fase": "aplicacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón",
+      "red"
+    ],
+    "organizacion": "de 4 hasta 20 jugadores por equipo. Los equipos suelen ser mixtos",
+    "desarrollo": "En el Pinfuvote pueden participar de 4 hasta 20 jugadores por equipo. Los equipos suelen ser mixtos Cada equipo puede golpear al balón hasta tres veces antes de pasarlo al campo contrario por encima de la red, pudiendo éste botar en el suelo entre toque y toque sólo una vez. Se puede golpear con cualquier parte del cuerpo. El saque es libre. Si la pelota no pasa la red sería punto para el equipo contrario y recuperación del saque, pudiendo conseguir cada jugador 3 puntos seguidos, en cuyo caso sacaría otro compañero y habría una rotación de posiciones. La puntuación es similar al voleibol, gana el equipo que consiga ganar 3 sets de 25 puntos cada uno.",
+    "reglas": [
+      "Hasta tres golpeos por equipo; un bote entre toque y toque; se puede golpear con cualquier parte del cuerpo; saque libre; si la pelota no pasa la red, punto para el contrario; máximo 3 puntos seguidos por jugador y rotación; 3 sets de 25 puntos."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=XvF1wvjz9Cg",
+        "titulo": "Pinfuvote",
+        "plataforma": "youtube"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-33",
+    "nombre": "Pinfuvote II",
+    "sda_id": "sda5",
+    "sesion": 9,
+    "fase": "aplicacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón",
+      "red"
+    ],
+    "organizacion": "de 4 hasta 8 jugadores por equipo. Los equipos suelen ser mixtos",
+    "desarrollo": "pinfivote adaptado. Donde juegan más jugadores y el balón se puede coger con las manos. En el Pinfuvote pueden participar de 4 hasta 8 jugadores por equipo. Los equipos suelen ser mixtos Cada equipo puede golpear o coger el balón hasta tres veces antes de pasarlo al campo contrario por encima de la red, no pudiendo éste botar en el suelo entre toque o pase sólo una vez. Se puede golpear con cualquier parte del cuerpo. El saque es libre. Si la pelota no pasa la red sería punto para el equipo contrario y recuperación del saque, pudiendo conseguir cada jugador 3 puntos seguidos, en cuyo caso sacaría otro compañero y habría una rotación de posiciones. La puntuación es similar al voleibol, gana el equipo que consiga ganar 3 sets de 25 puntos cada uno.",
+    "reglas": [],
+    "variantes": [
+      "Es la variante adaptada del Pinfuvote: el balón se puede coger con las manos."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DWo1mFcAT3Y/",
+        "titulo": "Pinfuvote II",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-37",
+    "nombre": "Pelota sentada",
+    "sda_id": "sda5",
+    "sesion": 11,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "cualquier lugar",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelota"
+    ],
+    "organizacion": "Dos equipos",
+    "desarrollo": "El juego de pelota sentada es un juego de motricidad gruesa y lanzamientos. Es un juego muy divertido y dinámico, que se puede jugar en cualquier lugar. El objetivo del juego es sentar a los jugadores del equipo contrario lanzándoles la pelota. Los jugadores que son sentados no pueden salir del juego, pero pueden volver a ponerse de pie si recogen un balón que haya pasado cerca de ellos",
+    "reglas": [
+      "Los jugadores que son sentados no pueden salir del juego, pero pueden volver a ponerse de pie si recogen un balón que haya pasado cerca de ellos"
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-38",
+    "nombre": "Los diez pases",
+    "sda_id": "sda5",
+    "sesion": 11,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón",
+      "canasta"
+    ],
+    "organizacion": "dos equipos con el mismo número de alumnos",
+    "desarrollo": "Se forman dos equipos con el mismo número de alumnos. Los dos equipos van a enfrentarse uno contra el otro. El juego consiste en hacer pases entre los jugadores del mismo equipo hasta conseguir 10 para después poder lanzar al tablero de la canasta para conseguir un punto. Para anotar 1 punto, todos los jugadores deberán recibir el balón. Reglas: no puede haber desplazamiento con el balón en la mano; la distancia entre jugadores será de 1 metro, el poseedor del balón solo podrá ser marcado por un jugador; la pelota pasará al equipo contrario cuando la pelota caiga al suelo.",
+    "reglas": [
+      "no puede haber desplazamiento con el balón en la mano; la distancia entre jugadores será de 1 metro, el poseedor del balón solo podrá ser marcado por un jugador; la pelota pasará al equipo contrario cuando la pelota caiga al suelo."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-39",
+    "nombre": "Balón torre",
+    "sda_id": "sda5",
+    "sesion": 11,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón",
+      "cuerda"
+    ],
+    "organizacion": "Dos equipos",
+    "desarrollo": "Dos equipos. Se coloca un círculo marcado con una cuerda. Dentro del círculo hay un jugador, llamado torre, del equipo contrario. El jugador torre no puede salir del círculo. El objetivo es realizar pases entre los compañeros de equipo y finalizar realizando un pase a la torre de su equipo para poder anotar un punto. Reglas. No se puede correr con el balón en la mano. La distancia entre jugadores será de 1 metro. Ningún jugador puede entrar dentro del aro o círculo donde se encuentra la torre. Y si el balón cae al suelo pasa al otro equipo. No se puede estar más de 5 segundo con el balón.",
+    "reglas": [
+      "No se puede correr con el balón en la mano.",
+      "La distancia entre jugadores será de 1 metro.",
+      "Ningún jugador puede entrar dentro del aro o círculo donde se encuentra la torre.",
+      "Y si el balón cae al suelo pasa al otro equipo.",
+      "No se puede estar más de 5 segundo con el balón."
+    ],
+    "variantes": [
+      "Versión más detallada en la segunda sesión 12 (p27)."
+    ],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-40",
+    "nombre": "El juego del 30",
+    "sda_id": "sda5",
+    "sesion": 11,
+    "fase": "conclusion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "Gran grupo, sentados",
+    "desarrollo": "El juego de grupo más difícil. Consiste en intentar contar hasta 30, pero siguiendo las siguientes 3 reglas: 1. No pueden hablar dos personas a la vez. 2. No puedes hablar después de alguien sentado a tu lado. 3. No se puede seguir un orden prestablecido. ¿Llegaréis hasta 30?",
+    "reglas": [
+      "1.",
+      "No pueden hablar dos personas a la vez.",
+      "2.",
+      "No puedes hablar después de alguien sentado a tu lado.",
+      "3.",
+      "No se puede seguir un orden prestablecido."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-41",
+    "nombre": "Pelota cazadoras",
+    "sda_id": "sda5",
+    "sesion": 12,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "medio campo de la pista",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balones"
+    ],
+    "organizacion": "Individual; se la quedan dos cazadores",
+    "desarrollo": "El terreno de juego será el medio campo de la pista. Todos los alumnos, individualmente, corren por la pista y se la quedan dos, los cazadores. Ellos tienes que ir pasando el balón e intentar dar a un compañero/a, que se convertirá en cazador. Regla principal, con el el balón no se pueden desplazar. Conforme más cazadores, más balones se integrarán en el juego. Gana el último jugado que quede.",
+    "reglas": [
+      "con el el balón no se pueden desplazar."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-42",
+    "nombre": "Mareo de 7 x 2",
+    "sda_id": "sda5",
+    "sesion": 12,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelota",
+      "cono"
+    ],
+    "organizacion": "grupos de 6 alumnos distribuidos en círculo con una separación de unos 2 metros entre sí",
+    "desarrollo": "Se forman grupos de 6 alumnos distribuidos en círculo con una separación de unos 2 metros entre sí. El grupo se pasa una pelota. Dos jugadores se colocan al medio y deben intentar tocar la pelota durante el vuelo del pase o tocar al jugador con balón. El jugador que ejecute un pase inadecuado o se le caiga la pelota, pasará al centro. Intentarán defender un cono colocado en el centro.",
+    "reglas": [
+      "El jugador que ejecute un pase inadecuado o se le caiga la pelota, pasará al centro."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-43",
+    "nombre": "Pases cortos en movimiento con un defensa de 3 en 3",
+    "sda_id": "sda5",
+    "sesion": 12,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "Un extremo del campo con 2 conos separados 5 metros",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "2 conos",
+      "balón"
+    ],
+    "organizacion": "tríos formando 3 filas",
+    "desarrollo": "A un extremo del campo se colocan 2 conos separados 5 metros. Los alumnos se agrupan por tríos formando 3 filas (cada componente situado detrás de un cono). Nos desplazamos desde el extremo opuesto del campo realizando pases cortos, de abajo hacia arriba, alternando las posiciones. El objetivo es sobrepasar al defensa (maestro) y, a los pocos metros del blanco, lanzamos con una mano con la intención de derribar un cono. Aquel jugador con posesión del balón no podrá desplazarse. Al finalizar, cada jugador cambiará de fila. Si cae el balón al suelo, se colocan vuelven al final de la fila.",
+    "reglas": [
+      "Aquel jugador con posesión del balón no podrá desplazarse.",
+      "Si cae el balón al suelo, se colocan vuelven al final de la fila."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-44",
+    "nombre": "Concurso de Twins",
+    "sda_id": "sda5",
+    "sesion": 12,
+    "fase": "conclusion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos"
+    ],
+    "organizacion": "dos filas a una distancia de 3 metros detrás de cada twin",
+    "desarrollo": "Explicación de Twin y cuándo puede ocurrir. Se colocarán 2 Twins: dos conos invertidos superpuestos. Los alumnos harán dos filas a una distancia de 3 metros detrás de cada twin. Intentarán derribar los conos lanzando con una mano: si tira uno, se logra 1 punto y si tira los dos, 2 puntos. Gana quien consiga más puntos.",
+    "reglas": [
+      "si tira uno, se logra 1 punto y si tira los dos, 2 puntos.",
+      "Gana quien consiga más puntos."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://edpuzzle.com/media/67312f2a5f9143922a014004",
+        "titulo": "Concurso de Twins",
+        "plataforma": "otro"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-45",
+    "nombre": "Pelota de colores",
+    "sda_id": "sda5",
+    "sesion": 13,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "dos balones rojos",
+      "un balón amarillo"
+    ],
+    "organizacion": "Dos compañeros la quedan",
+    "desarrollo": "Pilla-pilla en el que dos compañeros la quedan con un balón rojo cada uno que tratan de impactar contra todos los demás a través de lanzamientos. El alumno/a que sea impactado tiene que sentarse en el suelo en el lugar donde ha sido golpeado. Los que no la quedan tienen en posesión un balón amarillo que tiene la capacidad de salvar a los que están sentados si estos la reciben. El balón amarillo puede ir pasando por medio de lanzamientos y recepciones sin caerse al suelo, pero quien lo tiene en posesión no puede desplazarse.",
+    "reglas": [
+      "El alumno/a que sea impactado tiene que sentarse en el suelo en el lugar donde ha sido golpeado.",
+      "Quien tiene el balón amarillo no puede desplazarse."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-46",
+    "nombre": "Cono defensivo",
+    "sda_id": "sda5",
+    "sesion": 13,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "dos zonas contrapuestas, una defensiva y otra ofensiva",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos",
+      "balones"
+    ],
+    "organizacion": "Dos equipos",
+    "desarrollo": "Dos equipos la quedan en dos zonas contrapuestas, una defensiva y otra ofensiva. Detrás de la zona defensiva se encuentran unos conos dispuestos como en el Twincon. En un tiempo predeterminado controlado el equipo ofensivo trata de derribar la mayor cantidad posible de conos mientras el equipo defensivo trata de evitarlo. Quien tiene el balón no puede desplazarse. Si un balón se queda en la zona donde están los conos, el equipo ofensivo puede ir a recogerlo, y empezará el ataque desde su zona. Si un balón se queda en la zona defensiva, los integrantes de este equipo lo devolverán a la zona del equipo atacante.",
+    "reglas": [
+      "Quien tiene el balón no puede desplazarse."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-47",
+    "nombre": "Partido de Twincon",
+    "sda_id": "sda5",
+    "sesion": 13,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón",
+      "conos"
+    ],
+    "organizacion": "Dos equipos",
+    "desarrollo": "Las reglas son: no pueden andar con el balón a la mano, la distancia entre jugadores será de un metro, la persona con posesión de balón solo podrá ser marcado por un jugador, si la pelota cae al suelo a un equipo se cambiará de posesión del balón.",
+    "reglas": [
+      "no pueden andar con el balón a la mano, la distancia entre jugadores será de un metro, la persona con posesión de balón solo podrá ser marcado por un jugador, si la pelota cae al suelo a un equipo se cambiará de posesión del balón."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://twincon.es/reglamento-2/",
+        "titulo": "Más información (web)",
+        "plataforma": "otro"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-48",
+    "nombre": "Protege el cono",
+    "sda_id": "sda5",
+    "sesion": 13,
+    "fase": "conclusion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "cono",
+      "balón"
+    ],
+    "organizacion": "Grupos de 5 jugadores atacantes colocados en aros y uno defiende el cono",
+    "desarrollo": "Grupos de 5 jugadores son atacantes colocados en aros y uno defiende el cono evitando que sea derribado. El objetivo del defensor es eliminar a todos los jugadores y el de los atacantes derribar el cono. Reglas: 1. Si el jugador lanza y no le da al aro o es bloqueado por el defensor, ese jugador se elimina. 2. Si el balón cae al suelo se elimina el jugador que se le ha caído. Cambio de roles.",
+    "reglas": [
+      "1.",
+      "Si el jugador lanza y no le da al aro o es bloqueado por el defensor, ese jugador se elimina.",
+      "2.",
+      "Si el balón cae al suelo se elimina el jugador que se le ha caído.",
+      "Cambio de roles."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-49",
+    "nombre": "Balón torre (versión ampliada)",
+    "sda_id": "sda5",
+    "sesion": 14,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "A 3 metros de la línea de meta",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aro grande o un círculo marcado con una cuerda",
+      "petos de dos colores",
+      "balón"
+    ],
+    "organizacion": "dos equipos con el mismo número de alumnos",
+    "desarrollo": "Se forman dos equipos con el mismo número de alumnos. Los dos equipos, con color de peto diferente, se enfrentan uno contra otro. A 3 metros de la línea de meta se coloca un aro grande o un círculo marcado con una cuerda. Dentro del círculo hay un jugador, llamado torre, del equipo contrario. El jugador torre no puede salir del círculo. El objetivo es realizar pases entre los compañeros de equipo y finalizar realizando un pase a la torre de su equipo para poder anotar un punto. Reglas. No se puede correr con el balón en la mano. La distancia entre jugadores será de 1 metro. Ningún jugador puede entrar dentro del aro o círculo donde se encuentra la torre. Y si el balón cae al suelo pasa al otro equipo. No se puede estar más de 5 segundo con el balón.",
+    "reglas": [
+      "No se puede correr con el balón en la mano.",
+      "La distancia entre jugadores será de 1 metro.",
+      "Ningún jugador puede entrar dentro del aro o círculo donde se encuentra la torre.",
+      "Y si el balón cae al suelo pasa al otro equipo.",
+      "No se puede estar más de 5 segundo con el balón."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-52",
+    "nombre": "Launchball",
+    "sda_id": "sda5",
+    "sesion": 15,
+    "fase": "aplicacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "bases",
+      "balón"
+    ],
+    "organizacion": "",
+    "desarrollo": "El objetivo del juego será conseguir la mayor puntuación posible derribando las \"bases\" del equipo contrario. Cada base tendrá un a puntuación diferentes, pudiendo obtenerse 1,2 o 3 puntos.",
+    "reglas": [
+      "Cada base tendrá un a puntuación diferentes, pudiendo obtenerse 1,2 o 3 puntos."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://sites.google.com/view/launchball-deportealternativo/inicio",
+        "titulo": "Más información (web)",
+        "plataforma": "otro"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-54",
+    "nombre": "Cesto móvil",
+    "sda_id": "sda5",
+    "sesion": 16,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "igual de un campo de balonmano",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "dos aros y un balón."
+    ],
+    "organizacion": "Dos equipos de 6-8 jugadores.",
+    "desarrollo": "• Espacio de juego: igual de un campo de balonmano• Dos equipos de 6-8 jugadores. • Material: Dos aros y un balón. • Dos equipos frente a frente, el objetivo de cada uno de ellos es pasar el balón al compañero que se haya situado detrás la línea de fondo contraria en toda su extensión. Para ello utilizarán los pases entre todos los miembros del equipo. Cada vez que se consigue dar un pase, el equipo atacante se adjudica un punto. • Está prohibido el contacto personal y desplazarse dando más de tres pasos con el balón. Entrar en la línea de fondo, invadiendo el espacio destinado al portero móvil. Cuando el balón sale por los laterales, se pondrá en juego desde el lugar desde donde ha salido.",
+    "reglas": [
+      "Está prohibido el contacto personal y desplazarse dando más de tres pasos con el balón.",
+      "Entrar en la línea de fondo, invadiendo el espacio destinado al portero móvil.",
+      "Cuando el balón sale por los laterales, se pondrá en juego desde el lugar desde donde ha salido."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda5-55",
+    "nombre": "Artzikirol",
+    "sda_id": "sda5",
+    "sesion": 16,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "cancha de fútbol sala o balonmano",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balón"
+    ],
+    "organizacion": "Dos equipos de 6 jugadores",
+    "desarrollo": "• El objetivo del juego será conseguir Artzikirol es un juego creado por José Ramón Rey en 2007 en Artziniega, Álava. • Se juega en una cancha de fútbol sala o balonmano. • Dos equipos de 6 jugadores compiten, y el balón se puede jugar con manos o pies. • El objetivo es marcar goles, y un \"tocado\" (tocar al jugador con el balón) resulta en falta. • Es un juego que busca fomentar la práctica deportiva, con reglas que permiten la participación mixta.",
+    "reglas": [
+      "el balón se puede jugar con manos o pies; un \"tocado\" (tocar al jugador con el balón) resulta en falta."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "reglas que permiten la participación mixta",
+    "videos": [
+      {
+        "url": "https://www.munideporte.com/imagenes/documentacion/ficheros/001B715A.pdf",
+        "titulo": "Más información (web)",
+        "plataforma": "otro"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
   }
 ]

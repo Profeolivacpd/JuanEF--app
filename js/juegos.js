@@ -12,11 +12,21 @@ const nombreFase = Object.fromEntries(FASES);
 const textoBotonVideo = {
   instagram: 'Abrir en Instagram',
   youtube: 'Abrir en YouTube',
-  drive: 'Abrir en Drive',
-  otro: 'Abrir vídeo',
+  drive: 'Abrir enlace',
+  otro: 'Abrir enlace',
 };
 
+// Si el título del enlace aporta algo (varios vídeos, «Más información (web)», «Croquis»…), se añade al botón.
+function textoBoton(v, juego) {
+  const base = textoBotonVideo[v.plataforma] || textoBotonVideo.otro;
+  const titulo = (v.titulo || '').trim();
+  const varios = juego.videos.length > 1;
+  return titulo && (varios || titulo !== juego.nombre) ? `${base}: ${titulo}` : base;
+}
+
 const tieneVideo = j => Array.isArray(j.videos) && j.videos.length > 0;
+// ▶ en el listado solo para vídeos de verdad (Instagram o YouTube), no para webs o documentos.
+const tieneVideoReal = j => tieneVideo(j) && j.videos.some(v => v.plataforma === 'instagram' || v.plataforma === 'youtube');
 const vacio = v => v === null || v === undefined || v === '' || (Array.isArray(v) && v.length === 0);
 const lista = v => (Array.isArray(v) ? v.filter(x => !vacio(x)) : []);
 const urlSegura = u => /^https?:\/\//i.test(u || '');
@@ -35,7 +45,7 @@ function enlaceJuego(j) {
   return el('li', {},
     el('a', { href: `#/juego/${encodeURIComponent(j.id)}` },
       el('span', {}, j.nombre || '(sin nombre)'),
-      tieneVideo(j) ? el('span', { class: 'icono-video', 'aria-label': 'Tiene vídeo', role: 'img' }, '▶') : null,
+      tieneVideoReal(j) ? el('span', { class: 'icono-video', 'aria-label': 'Tiene vídeo', role: 'img' }, '▶') : null,
     ),
   );
 }
@@ -116,10 +126,10 @@ export function vistaFicha({ juegos, sdas }, id) {
     lista(j.reglas).length ? apartado('Reglas', el('ul', {}, lista(j.reglas).map(r => el('li', {}, r)))) : null,
     lista(j.variantes).length ? apartado('Variantes', el('ul', {}, lista(j.variantes).map(v => el('li', {}, v)))) : null,
     !vacio(j.adaptaciones_neae) ? apartado('Adaptaciones NEAE', el('p', {}, j.adaptaciones_neae)) : null,
-    tieneVideo(j) ? apartado('Vídeos', el('div', {},
+    tieneVideo(j) ? apartado('Vídeos y enlaces', el('div', {},
       j.videos.filter(v => urlSegura(v.url)).map(v =>
         el('a', { class: 'boton', href: v.url, target: '_blank', rel: 'noopener noreferrer' },
-          textoBotonVideo[v.plataforma] || textoBotonVideo.otro)))) : null,
+          textoBoton(v, j))))) : null,
   );
   return el('section', {}, volver, ficha);
 }
