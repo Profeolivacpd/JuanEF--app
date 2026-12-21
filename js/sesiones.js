@@ -2,6 +2,7 @@
 // Tiempos orientativos: 6 min por juego y 15 por deporte alternativo. La sesión en curso se guarda en este dispositivo.
 import { el } from './dom.js';
 import { normalizar, GRUPOS_MATERIAL } from './filtros.js';
+import { icono, ICONO_FASE } from './iconos.js';
 
 const CLAVE = 'eff.sesionActual';
 const MIN_MOTIVACION = 5;
@@ -221,8 +222,8 @@ export function vistaSesion(datos) {
     const sda = sdaDe(sesion.sda);
     const recursos = sda && Array.isArray(sda.recursos) ? sda.recursos : [];
     const nombreTipo = { tecnologico: 'Tecnológico', plan_lector: 'Plan lector' };
-    return el('section', { class: 'sesion__fase' },
-      el('h3', {}, `Motivación · ${MIN_MOTIVACION} min`),
+    return el('section', { class: 'sesion__fase fase--motivacion' },
+      el('h3', {}, icono(ICONO_FASE.motivacion, { tam: 26 }), `Motivación · ${MIN_MOTIVACION} min`),
       recursos.length ? el('details', { class: 'sesion__recursos no-imprimir', open: recursos.length <= 6 },
         el('summary', {}, `Recursos de la SDA (${recursos.length})`),
         el('ul', { class: 'lista-recursos' }, recursos.map(r => el('li', {},
@@ -234,8 +235,8 @@ export function vistaSesion(datos) {
 
   function bloqueFase(fase, nombre) {
     const ids = sesion.fases[fase];
-    return el('section', { class: 'sesion__fase' },
-      el('h3', {}, `${nombre} · ${minutosFase(fase)} min`),
+    return el('section', { class: `sesion__fase fase--${fase}` },
+      el('h3', {}, icono(ICONO_FASE[fase], { tam: 26 }), `${nombre} · ${minutosFase(fase)} min`),
       ids.length ? el('ol', { class: 'sesion__juegos' }, ids.map((id, i) => filaJuego(fase, id, i)))
         : el('p', { class: 'nota-campo' }, 'Sin juegos en esta fase.'),
       anadir(fase),
@@ -251,7 +252,7 @@ export function vistaSesion(datos) {
       const ids = f === 'motivacion' ? [] : sesion.fases[f];
       const nota = texto(sesion.notas[f]);
       return el('section', { class: 'hoja__fase' },
-        el('h2', {}, `${nombre} · ${minutosFase(f)} min`),
+        el('h2', {}, icono(ICONO_FASE[f], { tam: 18, clase: 'icono hoja__icono' }), `${nombre} · ${minutosFase(f)} min`),
         ids.map(id => {
           const j = juego(id);
           lista(j.material).forEach(m => { const k = normalizar(m); if (!material.has(k)) material.set(k, m); });

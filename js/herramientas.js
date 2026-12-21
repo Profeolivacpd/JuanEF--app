@@ -1,6 +1,7 @@
 // Herramientas de pista: temporizador (cuenta atrás e intervalos), equipos equilibrados y juego al azar.
 // Los nombres del alumnado solo se guardan en este dispositivo (localStorage) y nunca se envían a ningún sitio.
 import { el } from './dom.js';
+import { icono } from './iconos.js';
 import { leerEstado, estadoAParams, filtrar, panelFiltros } from './filtros.js';
 
 const enPagina = nodo => document.body.contains(nodo);
@@ -9,11 +10,11 @@ const enPagina = nodo => document.body.contains(nodo);
 export function vistaHerramientas() {
   return el('section', {},
     el('h2', {}, 'Herramientas'),
-    el('div', { class: 'tarjetas' },
-      el('a', { href: '#/herramientas/temporizador' }, '⏱ Temporizador e intervalos'),
-      el('a', { href: '#/herramientas/equipos' }, '👥 Equipos equilibrados'),
-      el('a', { href: '#/herramientas/azar' }, '🎲 Juego al azar'),
-      el('a', { href: '#/herramientas/datos' }, '💾 Datos: exportar e importar juegos'),
+    el('div', { class: 'tarjetas tarjetas--dibujo' },
+      el('a', { href: '#/herramientas/temporizador', class: 'herr--rojo' }, icono('cronometro', { tam: 44 }), 'Temporizador e intervalos'),
+      el('a', { href: '#/herramientas/equipos', class: 'herr--verde' }, icono('peto', { tam: 44 }), 'Equipos equilibrados'),
+      el('a', { href: '#/herramientas/azar', class: 'herr--morado' }, icono('dado', { tam: 44 }), 'Juego al azar'),
+      el('a', { href: '#/herramientas/datos', class: 'herr--azul' }, el('span', { class: 'tarjetas__emoji', 'aria-hidden': 'true' }, '💾'), 'Datos: exportar e importar juegos'),
     ));
 }
 

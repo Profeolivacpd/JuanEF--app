@@ -137,5 +137,5 @@ export function escenaPista() {
 }
 
 // Dibujos de cada SDA (las que no aparecen llevan solo su color).
-const DIBUJOS_SDA = { sda4: ['montana'], sda5: ['frisbi', 'pelota'] };
+const DIBUJOS_SDA = { sda1: ['pica', 'ladrillo'], sda4: ['montana'], sda5: ['frisbi', 'pelota'] };
 export const iconosSda = (id, tam = 28) => (DIBUJOS_SDA[id] || []).map(n => icono(n, { tam }));

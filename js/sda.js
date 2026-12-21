@@ -1,6 +1,7 @@
 // Vista por SDA: tarjetas (#/sda) y página de una SDA con pestañas (#/sda/<id>?pestana=…).
 import { el } from './dom.js';
 import { juegosPorFase, ordenSesiones } from './juegos.js';
+import { iconosSda } from './iconos.js';
 
 const urlSegura = u => /^https?:\/\//i.test(u || '');
 
@@ -33,7 +34,8 @@ export function vistaListaSda({ juegos, sdas }) {
       s.num_sesiones ? `${s.num_sesiones} sesiones` : null,
       n === 1 ? '1 juego' : `${n} juegos`,
     ].filter(Boolean).join(' · ');
-    return el('li', {}, el('a', { href: `#/sda/${encodeURIComponent(s.id)}` },
+    return el('li', { 'data-sda': s.id }, el('a', { href: `#/sda/${encodeURIComponent(s.id)}`, class: 'tarjeta-sda' },
+      el('span', { class: 'tarjeta-sda__dibujos' }, iconosSda(s.id, 40)),
       el('span', { class: 'tarjeta__titulo' }, s.titulo || s.id),
       el('span', { class: 'tarjeta__datos' }, datos)));
   })));
@@ -142,8 +144,8 @@ export function vistaSda({ juegos, sdas }, id, params) {
   const criterios = (Array.isArray(sda.criterios_evaluacion) ? sda.criterios_evaluacion : [])
     .filter(c => texto(c.codigo) || texto(c.texto));
 
-  return el('section', {}, volver,
-    el('h2', {}, sda.titulo || sda.id),
+  return el('section', { class: 'pagina-sda', 'data-sda': sda.id }, volver,
+    el('div', { class: 'sda__cabecera' }, el('h2', {}, sda.titulo || sda.id), el('span', { class: 'sda__dibujos' }, iconosSda(sda.id, 44))),
     texto(sda.temporalizacion) ? bloque('Temporalización', el('p', {}, texto(sda.temporalizacion))) : null,
     texto(sda.metodologia) ? bloque('Metodología', el('p', {}, texto(sda.metodologia))) : null,
     criterios.length ? bloque('Criterios de evaluación', el('ul', { class: 'criterios' }, criterios.map(c =>

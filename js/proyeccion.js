@@ -3,6 +3,10 @@
 import { el } from './dom.js';
 import { FASES } from './juegos.js';
 import { hashAnterior } from './router.js';
+import { icono, ICONO_FASE } from './iconos.js';
+
+// Etiqueta de fase con su color y su dibujo.
+const etiquetaFase = f => (nombreFase[f] ? el('span', { class: `proy__fase fase--${f}` }, icono(ICONO_FASE[f], { tam: 26 }), nombreFase[f]) : null);
 
 const nombreFase = Object.fromEntries(FASES);
 const ordenFase = Object.fromEntries(FASES.map(([c], i) => [c, i]));
@@ -140,7 +144,7 @@ function diapoPortada(d, sda) {
     el('h2', { class: 'proy__titulo' }, tituloSesion(d.ses)),
     d.juegos.length
       ? el('ol', { class: 'proy__indice' }, d.juegos.map(j =>
-        el('li', {}, j.nombre || '(sin nombre)', nombreFase[j.fase] ? el('span', {}, ` · ${nombreFase[j.fase]}`) : null)))
+        el('li', {}, j.nombre || '(sin nombre)', ' ', etiquetaFase(j.fase))))
       : el('p', { class: 'proy__nota' }, d.hayRecursos ? 'Esta sesión no tiene juegos: mira sus recursos.' : 'Esta sesión no tiene juegos.'));
 }
 
@@ -190,7 +194,7 @@ export function vistaProyeccion({ juegos, sdas }, id, params) {
   const sesionSola = sesParam === null || sesParam === '' ? undefined : (sesParam === 'sin' ? null : Number(sesParam));
   const diapos = construirDiapositivas(sda, juegos, sesionSola);
 
-  const raiz = el('section', { class: 'proy', 'aria-roledescription': 'presentación', 'aria-label': `Proyección: ${sda.titulo}` });
+  const raiz = el('section', { class: 'proy', 'data-sda': sda.id, 'aria-roledescription': 'presentación', 'aria-label': `Proyección: ${sda.titulo}` });
   if (!diapos.length) {
     raiz.append(el('div', { class: 'proy__portada' }, el('p', {}, 'No hay nada que proyectar.'),
       el('a', { class: 'boton', href: salirA }, 'Salir')));
@@ -214,9 +218,9 @@ export function vistaProyeccion({ juegos, sdas }, id, params) {
   const pintar = () => {
     const d = diapos[actual];
     const pendientes = [];
-    contexto.textContent = d.tipo === 'juego'
-      ? [tituloSesion(d.ses), nombreFase[d.j.fase], `${d.n}/${d.total}`].filter(Boolean).join(' · ')
-      : d.tipo === 'recursos' ? `${tituloSesion(d.ses)} · Recursos` : (sda.titulo || '');
+    contexto.replaceChildren(...(d.tipo === 'juego'
+      ? [`${tituloSesion(d.ses)} · `, etiquetaFase(d.j.fase), ` · ${d.n}/${d.total}`].filter(Boolean)
+      : [d.tipo === 'recursos' ? `${tituloSesion(d.ses)} · Recursos` : (sda.titulo || '')]));
     escenario.replaceChildren(d.tipo === 'portada' ? diapoPortada(d, sda)
       : d.tipo === 'recursos' ? diapoRecursos(d) : diapoJuego(d, f => pendientes.push(f)));
     contador.textContent = `${actual + 1} / ${diapos.length}`;

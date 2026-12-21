@@ -616,3 +616,54 @@ body[data-vista="proyectar"] .aviso-version { bottom: .75rem; }
 .vacio p { margin: .5rem 0 0; font-weight: 700; }
 .vacio__cono { transform: rotate(-80deg); }
 .grupo-sda > summary { gap: .4rem; }
+
+/* SDA */
+[data-sda] .pestana[aria-selected="true"] { border-bottom-color: var(--acento, var(--primario)); }
+.tarjeta-sda { display: grid !important; grid-template-columns: auto 1fr; column-gap: .75rem; align-items: center;
+  border-left: 10px solid var(--acento, var(--borde)) !important; background: var(--acento-claro, var(--superficie)) !important; }
+.tarjeta-sda__dibujos { grid-row: span 2; display: flex; }
+.tarjeta-sda .tarjeta__titulo { color: var(--texto); }
+
+.sda__cabecera { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin: .5rem 0 1rem;
+  padding: .75rem 1rem; border-radius: 10px; border-left: 10px solid var(--acento, var(--primario)); background: var(--acento-claro, var(--superficie)); }
+.sda__cabecera h2 { margin: 0; }
+.sda__dibujos { display: flex; flex: none; }
+.pagina-sda .bloque h3 { color: var(--acento-texto, var(--texto)); }
+.pestana[aria-selected="true"] { box-shadow: inset 0 -4px 0 var(--acento, var(--primario)); }
+
+/* Proyección: etiqueta de fase con su color (texto blanco sobre color oscuro en la pizarra) */
+.proy__fase { display: inline-flex; align-items: center; gap: .35rem; padding: .1rem .7rem .1rem .25rem; border-radius: 999px;
+  color: #fff; font-weight: 700; vertical-align: middle; }
+.proy__fase .icono { background: #fff; border-radius: 50%; padding: 2px; }
+.proy__fase.fase--motivacion { background: #7b1fa2; }
+.proy__fase.fase--activacion { background: #c43e00; }
+.proy__fase.fase--aplicacion { background: #1565c0; }
+.proy__fase.fase--conclusion { background: #2e7d32; }
+.proy__indice .proy__fase { font-size: .6em; color: #fff; }
+.proy[data-sda] .proy__barra { border-bottom: 4px solid var(--acento, transparent); padding-bottom: .3rem; }
+.proy[data-sda="sda1"] { --acento: #a8bd3a; } .proy[data-sda="sda4"] { --acento: #6fb6de; } .proy[data-sda="sda5"] { --acento: #ffd21f; }
+
+/* Sesión */
+.sesion__fase { border-left: 8px solid var(--borde); padding-left: .75rem; }
+.sesion__fase > h3 { display: flex; align-items: center; gap: .5rem; }
+.sesion__fase > h3 .icono { background: #fff; border-radius: 50%; padding: 2px; }
+.sesion__fase.fase--motivacion { border-left-color: var(--fase-motivacion); }
+.sesion__fase.fase--activacion { border-left-color: var(--fase-activacion); }
+.sesion__fase.fase--aplicacion { border-left-color: var(--fase-aplicacion); }
+.sesion__fase.fase--conclusion { border-left-color: var(--fase-conclusion); }
+
+/* Herramientas */
+.tarjetas--dibujo a { display: flex; align-items: center; gap: .75rem; border-left-width: 8px; }
+.tarjetas__emoji { font-size: 2rem; width: 44px; text-align: center; }
+.herr--rojo { border-left-color: #e53935 !important; }
+.herr--verde { border-left-color: #2fb84f !important; }
+.herr--morado { border-left-color: var(--fase-motivacion) !important; }
+.herr--azul { border-left-color: var(--fase-aplicacion) !important; }
+
+/* Impresión: dibujo pequeño de cada fase, en gris */
+.hoja__icono { display: none; }
+@media print {
+  .hoja__icono { display: inline-block; vertical-align: -3pt; margin-right: 4pt; filter: grayscale(1); }
+}
+.sesion__fase > h3 { color: #fff; padding: .3rem .8rem .3rem .35rem; border-radius: 999px; width: fit-content; max-width: 100%; }
+@media (prefers-color-scheme: dark) { .sesion__fase > h3 { color: #000; } }
