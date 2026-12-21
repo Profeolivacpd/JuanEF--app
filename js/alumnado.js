@@ -135,7 +135,7 @@ const bolsasAzar = new Map();
 
 // Pastilla de nivel y género para listas y equipos.
 const marcaNivel = n => (n ? el('span', { class: `marca-nivel marca-nivel--${n}`, title: `Nivel ${n}` }, String(n)) : null);
-const marcaGenero = g => (g ? el('span', { class: 'marca-genero', title: g === 'M' ? 'Masculino' : 'Femenino' }, g) : null);
+const marcaGenero = g => (g ? el('span', { class: `marca-genero marca-genero--${g}`, title: g === 'M' ? 'Masculino' : 'Femenino' }, g) : null);
 
 function descargar(nombre, contenido, tipo) {
   const url = URL.createObjectURL(new Blob([contenido], { type: tipo }));

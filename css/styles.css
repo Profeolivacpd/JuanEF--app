@@ -689,8 +689,9 @@ body[data-vista="proyectar"] .aviso-version { bottom: .75rem; }
 .opcion--nivel-1[aria-pressed="true"], .marca-nivel--1 { background: #f8c9c4; color: #5c0f08; }
 .opcion--nivel-2[aria-pressed="true"], .marca-nivel--2 { background: #ffe38a; color: #4a3800; }
 .opcion--nivel-3[aria-pressed="true"], .marca-nivel--3 { background: #a9e2b4; color: #0d3d17; }
-.opcion--genero-M[aria-pressed="true"], .opcion--genero-F[aria-pressed="true"] { background: var(--primario); color: #fff; }
-@media (prefers-color-scheme: dark) { .opcion--genero-M[aria-pressed="true"], .opcion--genero-F[aria-pressed="true"] { background: #8ab4ff; color: #000; } }
+.opcion--genero-M[aria-pressed="true"] { background: #1565c0; color: #fff; }
+.opcion--genero-F[aria-pressed="true"] { background: #7b1fa2; color: #fff; }
+@media (prefers-color-scheme: dark) { .opcion--genero-M[aria-pressed="true"] { background: #8ab4ff; color: #000; } .opcion--genero-F[aria-pressed="true"] { background: #d7a6ea; color: #000; } }
 .alumnado__quitar { min-width: 48px; min-height: 48px; border: 2px solid var(--borde); border-radius: 8px; background: var(--fondo);
   color: var(--texto); font: inherit; font-size: 1.1rem; cursor: pointer; }
 .alumnado__quitar[hidden] { display: none; }
@@ -725,3 +726,6 @@ body[data-vista="proyectar"] .aviso-version { bottom: .75rem; }
   text-align: center; font-size: clamp(2rem, 9vw, 4.5rem); font-weight: 800; line-height: 1.1; overflow-wrap: anywhere; }
 .alumno-azar__boton { font-size: 1.2rem; }
 .registro__dia .alumnado__quitar, .alumnado li > .alumnado__quitar { align-self: center; }
+.marca-genero--M { border-color: #1565c0; color: #1565c0; }
+.marca-genero--F { border-color: #7b1fa2; color: #7b1fa2; }
+@media (prefers-color-scheme: dark) { .marca-genero--M { border-color: #8ab4ff; color: #8ab4ff; } .marca-genero--F { border-color: #d7a6ea; color: #d7a6ea; } }
