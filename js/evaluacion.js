@@ -10,7 +10,8 @@ const SIN_SDA = 'sin';
 const formato = n => n.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const media = notas => (notas.length ? Math.round((notas.reduce((s, n) => s + Number(n.nota), 0) / notas.length) * 10) / 10 : null);
 // Tramos de color (el número se ve siempre): <5 rojo, 5–<7 amarillo, 7–<9 azul, ≥9 verde.
-export const tramo = v => (v === null ? 'pendiente' : v < 5 ? 'rojo' : v < 7 ? 'amarillo' : v < 9 ? 'azul' : 'verde');
+// El color sale del valor ya redondeado que se ve (4,96 se ve «5,0» → amarillo).
+export const tramo = valor => { if (valor === null) return 'pendiente'; const v = Math.round(valor * 10) / 10; return v < 5 ? 'rojo' : v < 7 ? 'amarillo' : v < 9 ? 'azul' : 'verde'; };
 const fechaCorta = iso => new Date(`${iso}T12:00:00`).toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' });
 const corto = codigo => codigo.replace(/^EFI\./, '');
 

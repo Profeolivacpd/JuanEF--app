@@ -1,5 +1,5 @@
 // Service worker de la app. Al publicar cambios en la app (no en los datos), sube VERSION para que avise de la versión nueva.
-const VERSION = 'v5';
+const VERSION = 'v6';
 const CACHE_APP = `eff-app-${VERSION}`;
 const CACHE_DATOS = 'eff-datos';
 
