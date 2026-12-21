@@ -1,5 +1,6 @@
 // Carga de datos (/data) y almacenamiento local.
-// Favoritos, ajustes y listas de alumnado en localStorage: fases 3, 5 y 7.
+// Listas de alumnado, sesión y cambios de juegos en localStorage.
+import { aplicarCapa } from './cambios.js';
 
 async function cargarJSON(ruta) {
   const resp = await fetch(ruta, { cache: 'no-cache' });
@@ -19,5 +20,8 @@ export async function cargarDatos() {
   if (!Array.isArray(juegos) || !Array.isArray(sdas)) {
     throw new Error('Los datos no tienen el formato esperado (deben ser listas).');
   }
-  return { juegos, sdas };
+  // juegos.json tal cual en «base»; «juegos» lleva además los cambios locales (js/cambios.js).
+  const datos = { base: juegos, juegos, sdas };
+  aplicarCapa(datos);
+  return datos;
 }

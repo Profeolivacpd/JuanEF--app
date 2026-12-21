@@ -13,6 +13,7 @@ export function vistaHerramientas() {
       el('a', { href: '#/herramientas/temporizador' }, '⏱ Temporizador e intervalos'),
       el('a', { href: '#/herramientas/equipos' }, '👥 Equipos equilibrados'),
       el('a', { href: '#/herramientas/azar' }, '🎲 Juego al azar'),
+      el('a', { href: '#/herramientas/datos' }, '💾 Datos: exportar e importar juegos'),
     ));
 }
 

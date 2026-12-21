@@ -59,6 +59,15 @@ PWA para el maestro de EF (6º de Primaria).
 
 Plan antes de cada fase y esperar OK. Commit al terminar cada fase.
 
+## Edición de juegos → exportar → publicar
+1. Editar: "Editar" en la ficha o "+ Nuevo juego" en Juegos. Id nuevo: `<sda>-n<número>` (o `libre-n<número>` sin SDA).
+2. Los cambios (altas, ediciones, borrados) se guardan en `localStorage` (`eff.cambiosJuegos`) como capa sobre `data/juegos.json`; toda la app usa los datos efectivos. Inicio avisa: "Tienes N cambios sin publicar · Exportar".
+3. Exportar: Herramientas → Datos → "Exportar juegos.json" (todos los juegos con los cambios). CSV para Excel: `;`, UTF-8 con BOM, listas con " | ", vídeos en `videos_url`/`videos_titulo`.
+4. Publicar: sustituir `data/juegos.json` por el exportado, commit y push. Al cargar la versión publicada, la capa local se vacía sola (los cambios ya coinciden).
+5. Importar JSON o CSV: vista previa (nuevos, modificados, errores por fila) y "Aplicar" a la capa local. La fila `id = ejemplo` de la plantilla se ignora.
+- Service worker (`sw.js`): si cambia el código de la app (HTML, CSS, JS, iconos), subir `VERSION` para que salga "Hay una versión nueva · Recargar". Los datos van con red primero y no lo necesitan. Al añadir un archivo JS, añadirlo a `SHELL`.
+- Rutas siempre relativas: se publica en `/ef-app/`.
+
 ## Modelo de datos
 
 ### sda.json — array de objetos

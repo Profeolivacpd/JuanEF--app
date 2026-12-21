@@ -99,7 +99,7 @@ const textoNumJuegos = n => (n === 1 ? '1 juego' : `${n} juegos`);
 
 export function vistaListado(datos, params) {
   const { juegos, sdas } = datos;
-  const cont = el('section', {}, el('h2', {}, 'Juegos'));
+  const cont = el('section', {}, el('div', { class: 'titulo-accion' }, el('h2', {}, 'Juegos'), el('a', { class: 'boton', href: '#/juegos/nuevo' }, '+ Nuevo juego')));
   if (juegos.length === 0) {
     cont.append(el('p', { class: 'aviso' }, 'Todavía no hay juegos.'));
     return cont;
@@ -214,5 +214,6 @@ export function vistaFicha({ juegos, sdas }, id) {
     qs.set('juego', j.id);
     proyectar = el('a', { class: 'boton', href: `#/proyectar/${encodeURIComponent(sda.id)}?${qs}` }, '▶ Proyectar');
   }
-  return el('section', {}, el('div', { class: 'ficha__arriba' }, volver, proyectar), ficha);
+  const editar = el('a', { class: 'boton boton--secundario', href: `#/juego/${encodeURIComponent(j.id)}/editar` }, 'Editar');
+  return el('section', {}, el('div', { class: 'ficha__arriba' }, volver, el('span', { class: 'ficha__acciones' }, editar, proyectar)), ficha);
 }

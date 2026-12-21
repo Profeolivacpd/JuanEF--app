@@ -265,7 +265,8 @@ export function vistaSesion(datos) {
         nota ? el('p', { class: 'hoja__nota' }, el('strong', {}, f === 'motivacion' ? '' : 'Notas: '), nota) : null);
     });
     return el('div', { class: 'hoja' },
-      el('h1', {}, `Sesión de EF · ${sda ? sda.titulo : 'Todas las SDA'}`),
+      el('img', { class: 'hoja__logo', src: 'img/logo-colegio.webp', alt: '' }),
+      el('h1', {},`Sesión de EF · ${sda ? sda.titulo : 'Todas las SDA'}`),
       el('p', { class: 'hoja__datos' }, [fechaES(sesion.fecha), `${sesion.duracion} min previstos`, `${total} min estimados`,
         sesion.objetivo ? `Objetivo: ${sesion.objetivo}` : null].filter(Boolean).join(' · ')),
       fases,

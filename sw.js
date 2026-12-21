@@ -1,4 +1,56 @@
-// Service worker: stub. Caché offline de la app y las fichas en la fase 7.
-// Todavía no se registra desde app.js.
-self.addEventListener('install', () => self.skipWaiting());
-self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
+// Service worker de la app. Al publicar cambios en la app (no en los datos), sube VERSION para que avise de la versión nueva.
+const VERSION = 'v1';
+const CACHE_APP = `eff-app-${VERSION}`;
+const CACHE_DATOS = 'eff-datos';
+
+// Todo con rutas relativas: la app se publica en /ef-app/.
+const SHELL = [
+  './', 'index.html', 'manifest.json', 'css/styles.css',
+  'js/app.js', 'js/cambios.js', 'js/datos.js', 'js/dom.js', 'js/filtros.js', 'js/formulario.js', 'js/herramientas.js',
+  'js/juegos.js', 'js/proyeccion.js', 'js/pwa.js', 'js/router.js', 'js/sda.js', 'js/sesiones.js', 'js/storage.js',
+  'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png',
+  'img/logo-colegio.webp',
+];
+
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE_APP).then(c => c.addAll(SHELL)));
+});
+
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys()
+    .then(claves => Promise.all(claves.filter(k => k.startsWith('eff-app-') && k !== CACHE_APP).map(k => caches.delete(k))))
+    .then(() => self.clients.claim()));
+});
+
+// «Recargar» en el aviso de versión nueva.
+self.addEventListener('message', event => { if (event.data === 'activar') self.skipWaiting(); });
+
+self.addEventListener('fetch', event => {
+  const req = event.request;
+  const url = new URL(req.url);
+  // Solo lo propio: vídeos, iframes y webs externas van directos a la red, sin caché.
+  if (req.method !== 'GET' || url.origin !== self.location.origin) return;
+
+  // Datos: red primero; sin conexión, la última copia guardada.
+  if (/\/data\/[^/]+\.json$/.test(url.pathname)) {
+    event.respondWith(fetch(req).then(resp => {
+      if (resp.ok) { const copia = resp.clone(); caches.open(CACHE_DATOS).then(c => c.put(url.pathname, copia)); }
+      return resp;
+    }).catch(() => caches.match(url.pathname, { cacheName: CACHE_DATOS }).then(r => r || Response.error())));
+    return;
+  }
+
+  // App: caché primero; una página sin caché y sin red abre index.html.
+  event.respondWith((async () => {
+    const cache = await caches.open(CACHE_APP);
+    const guardada = await cache.match(req, { ignoreSearch: true });
+    if (guardada) return guardada;
+    try {
+      return await fetch(req);
+    } catch (err) {
+      const inicio = req.mode === 'navigate' && await cache.match('index.html');
+      if (inicio) return inicio;
+      throw err;
+    }
+  })());
+});
