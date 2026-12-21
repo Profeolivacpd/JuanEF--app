@@ -461,4 +461,4 @@ textarea { resize: vertical; font-family: inherit; }
   .hoja__juego p, .hoja__nota { margin: 1pt 0; }
   .hoja__juego ul { margin: 1pt 0 0; padding-left: 13pt; }
   .hoja__nota { white-space: pre-wrap; }
-}
+}@media print { .hoja__material { margin: 0; padding-left: 13pt; columns: 2; } }

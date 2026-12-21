@@ -1,7 +1,7 @@
 // Generador de sesiones: motivación (5 min, sin juegos), activación, aplicación y conclusión.
 // Tiempos orientativos: 6 min por juego y 15 por deporte alternativo. La sesión en curso se guarda en este dispositivo.
 import { el } from './dom.js';
-import { normalizar } from './filtros.js';
+import { normalizar, GRUPOS_MATERIAL } from './filtros.js';
 
 const CLAVE = 'eff.sesionActual';
 const MIN_MOTIVACION = 5;
@@ -91,6 +91,28 @@ function leerSesion(datos) {
   } catch { return null; }
 }
 const guardarSesion = s => localStorage.setItem(CLAVE, JSON.stringify(s));
+
+// «Material de la sesión» agrupado como en el buscador: «Aros (tres aros, aros (aprox. 12))».
+// Lo que no encaja en ningún grupo va tal cual.
+export function materialAgrupado(materiales) {
+  const grupos = new Map();
+  const sueltos = [];
+  for (const m of materiales) {
+    const n = normalizar(m);
+    const de = GRUPOS_MATERIAL.filter(([, , re]) => re.test(n));
+    if (!de.length) { sueltos.push(m); continue; }
+    for (const [clave, nombre, re] of de) {
+      if (!grupos.has(clave)) grupos.set(clave, { nombre, variantes: [] });
+      // La palabra sola («aros», «cono») no se repite como variante.
+      if (!re.test(n) || n.replace(re, '').trim()) grupos.get(clave).variantes.push(m);
+    }
+  }
+  const lineas = GRUPOS_MATERIAL.filter(([c]) => grupos.has(c)).map(([c]) => {
+    const g = grupos.get(c);
+    return g.variantes.length ? `${g.nombre} (${g.variantes.join(', ')})` : g.nombre;
+  });
+  return [...lineas, ...sueltos];
+}
 
 const fechaES = iso => {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
@@ -248,7 +270,7 @@ export function vistaSesion(datos) {
         sesion.objetivo ? `Objetivo: ${sesion.objetivo}` : null].filter(Boolean).join(' · ')),
       fases,
       el('section', { class: 'hoja__fase' }, el('h2', {}, 'Material de la sesión'),
-        el('p', {}, material.size ? [...material.values()].join(', ') : '—')));
+        material.size ? el('ul', { class: 'hoja__material' }, materialAgrupado([...material.values()]).map(m => el('li', {}, m))) : el('p', {}, '—')));
   }
 
   function pintar() {
