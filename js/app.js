@@ -5,12 +5,10 @@ import { ruta, iniciarRouter } from './router.js';
 import { vistaListado, vistaFicha } from './juegos.js';
 import { vistaListaSda, vistaSda } from './sda.js';
 import { vistaProyeccion } from './proyeccion.js';
+import { vistaSesion } from './sesiones.js';
 import { vistaHerramientas, vistaTemporizador, vistaEquipos, vistaAzar } from './herramientas.js';
 
 const contenedor = document.getElementById('app');
-
-const pendiente = (titulo, fase) => () =>
-  el('section', {}, el('h2', {}, titulo), el('p', { class: 'aviso' }, `Disponible en la fase ${fase}.`));
 
 function vistaInicio(datos) {
   return el('section', {},
@@ -44,7 +42,7 @@ async function iniciar() {
   ruta(/^\/sda$/, 'sda', () => vistaListaSda(datos));
   ruta(/^\/sda\/([^/]+)$/, 'sda', (id, query) => vistaSda(datos, id, query));
   ruta(/^\/proyectar\/([^/]+)$/, 'proyectar', (id, query) => vistaProyeccion(datos, id, query));
-  ruta(/^\/sesion$/, 'sesion', pendiente('Sesión', 6));
+  ruta(/^\/sesion$/, 'sesion', () => vistaSesion(datos));
   ruta(/^\/herramientas$/, 'herramientas', () => vistaHerramientas());
   ruta(/^\/herramientas\/temporizador$/, 'herramientas', () => vistaTemporizador());
   ruta(/^\/herramientas\/equipos$/, 'herramientas', () => vistaEquipos());

@@ -100,6 +100,7 @@ Plan antes de cada fase y esperar OK. Commit al terminar cada fase.
 | imagen_ficha | string |
 | origen | `"propia"\|"ejemplo"` |
 | revisado | boolean |
+| etiquetas | string[] opcional (palabras clave; el generador de sesiones las prioriza al buscar por objetivo; se editarán con el formulario de la fase 7) |
 
 Sin `duracion_min`, sin competencias ni saberes.
 
