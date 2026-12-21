@@ -2,6 +2,7 @@
 // equipos mixtos y equilibrados y alumno/a al azar.
 // Todo se guarda solo en este dispositivo (localStorage) y nunca se envía a ningún sitio.
 import { el } from './dom.js';
+import { notasDeAlumno, borrarNotasDeAlumno, renombrarAlumno, renombrarLista, borrarNotas } from './notas.js';
 
 const CLAVE_LISTAS = 'eff.listasAlumnado';   // { "6ºA": [{nombre, nivel, genero}] }
 const CLAVE_HOY = 'eff.alumnadoHoy';         // { fecha, faltas: { "6ºA": [nombres] } }
@@ -82,6 +83,7 @@ const guardarIndumentaria = v => guardarJSON(CLAVE_INDUMENTARIA, v);
 
 export function borrarDatosAlumnado() {
   [CLAVE_LISTAS, CLAVE_HOY, CLAVE_INDUMENTARIA].forEach(c => localStorage.removeItem(c));
+  borrarNotas();
   memoria.filas = [];
   memoria.lista = SIN_LISTA;
   bolsasAzar.clear();
@@ -225,19 +227,40 @@ export function vistaEquipos(params) {
         }
         cambio();
       });
+      // Si se cambia el nombre de alguien con notas, las notas pasan al nombre nuevo.
+      let alEntrar = fila.nombre.trim();
+      nombre.addEventListener('focus', () => { alEntrar = fila.nombre.trim(); });
+      nombre.addEventListener('change', () => {
+        if (memoria.lista) renombrarAlumno(memoria.lista, alEntrar, fila.nombre.trim());
+        alEntrar = fila.nombre.trim();
+      });
       nombre.addEventListener('keydown', e => {
         if (e.key === 'Enter') { e.preventDefault(); document.getElementById(`al-n-${i + 1}`)?.focus(); }
       });
       const quitar = el('button', { type: 'button', class: 'alumnado__quitar', 'aria-label': `Quitar a ${fila.nombre || 'esta fila'}`, hidden: ultima }, '✕');
-      quitar.addEventListener('click', () => {
+      const quitarYa = () => {
+        if (memoria.lista) borrarNotasDeAlumno(memoria.lista, fila.nombre.trim());
         memoria.filas.splice(i, 1);
         pintarFilas();
         cambio();
+      };
+      const confirmarQuitar = el('div', { class: 'aviso aviso--error alumnado__confirmar', role: 'alertdialog', hidden: true });
+      quitar.addEventListener('click', () => {
+        const n = memoria.lista ? notasDeAlumno(memoria.lista, fila.nombre.trim()).length : 0;
+        if (!n) { quitarYa(); return; }
+        const si = el('button', { type: 'button', class: 'boton boton--peligro' }, 'Quitar y borrar sus notas');
+        const no = el('button', { type: 'button', class: 'boton boton--secundario' }, 'Cancelar');
+        si.addEventListener('click', quitarYa);
+        no.addEventListener('click', () => { confirmarQuitar.hidden = true; quitar.focus(); });
+        confirmarQuitar.replaceChildren(el('p', {}, `${fila.nombre.trim()} tiene ${n} ${n === 1 ? 'nota' : 'notas'} en Evaluación. Si lo quitas de la lista, sus notas también se borran.`), si, no);
+        confirmarQuitar.hidden = false;
+        no.focus();
       });
       return el('li', {}, el('span', { class: 'alumnado__num' }, String(i + 1)), nombre, quitar,
         el('div', { class: 'alumnado__opciones' },
           botonesOpcion(fila, 'nivel', NIVELES, 'Nivel motriz', 'opciones--nivel'),
-          botonesOpcion(fila, 'genero', GENEROS, 'Género', 'opciones--genero')));
+          botonesOpcion(fila, 'genero', GENEROS, 'Género', 'opciones--genero')),
+        confirmarQuitar);
     }));
     pintarContador();
   };
@@ -268,6 +291,7 @@ export function vistaEquipos(params) {
       delete listas[memoria.lista];
       const hoy = leerHoy();
       if (hoy.faltas[memoria.lista]) { hoy.faltas[n] = hoy.faltas[memoria.lista]; delete hoy.faltas[memoria.lista]; guardarJSON(CLAVE_HOY, hoy); }
+      renombrarLista(memoria.lista, n);
     }
     listas[n] = alumnos();
     guardarListas(listas);
@@ -466,7 +490,7 @@ export function vistaEquipos(params) {
   const confirmar = el('div', { class: 'aviso aviso--error', hidden: true, role: 'alertdialog', 'aria-labelledby': 'al-conf-t' });
   const si = el('button', { type: 'button', class: 'boton boton--peligro' }, 'Sí, borrar todo');
   const no = el('button', { type: 'button', class: 'boton boton--secundario' }, 'Cancelar');
-  confirmar.append(el('p', { id: 'al-conf-t' }, 'Se borrarán de este aparato todas las listas, las faltas de hoy y el registro de indumentaria. No se puede deshacer.'), si, no);
+  confirmar.append(el('p', { id: 'al-conf-t' }, 'Se borrarán de este aparato todas las listas, las faltas de hoy, el registro de indumentaria y las notas de Evaluación. No se puede deshacer.'), si, no);
   borrar.addEventListener('click', () => { confirmar.hidden = false; no.focus(); });
   no.addEventListener('click', () => { confirmar.hidden = true; borrar.focus(); });
   si.addEventListener('click', () => {

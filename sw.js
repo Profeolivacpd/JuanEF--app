@@ -1,19 +1,23 @@
 // Service worker de la app. Al publicar cambios en la app (no en los datos), sube VERSION para que avise de la versión nueva.
-const VERSION = 'v4';
+const VERSION = 'v5';
 const CACHE_APP = `eff-app-${VERSION}`;
 const CACHE_DATOS = 'eff-datos';
 
 // Todo con rutas relativas: la app se publica en /ef-app/.
 const SHELL = [
   './', 'index.html', 'manifest.json', 'css/styles.css',
-  'js/alumnado.js', 'js/app.js', 'js/cambios.js', 'js/datos.js', 'js/dom.js', 'js/filtros.js', 'js/formulario.js', 'js/herramientas.js', 'js/iconos.js',
-  'js/juegos.js', 'js/proyeccion.js', 'js/pwa.js', 'js/router.js', 'js/sda.js', 'js/sesiones.js', 'js/storage.js',
+  'js/alumnado.js', 'js/app.js', 'js/cambios.js', 'js/datos.js', 'js/dom.js', 'js/evaluacion.js', 'js/filtros.js', 'js/formulario.js', 'js/herramientas.js', 'js/iconos.js',
+  'js/juegos.js', 'js/notas.js', 'js/proyeccion.js', 'js/pwa.js', 'js/router.js', 'js/sda.js', 'js/sesiones.js', 'js/storage.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png',
   'img/logo-colegio.webp',
 ];
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE_APP).then(c => c.addAll(SHELL)));
+  event.waitUntil(Promise.all([
+    caches.open(CACHE_APP).then(c => c.addAll(SHELL)),
+    // Datos para usar sin conexión desde la primera vez (luego se actualizan con red primero).
+    caches.open(CACHE_DATOS).then(c => c.addAll(['data/juegos.json', 'data/sda.json', 'data/criterios.json'])),
+  ]));
 });
 
 self.addEventListener('activate', event => {

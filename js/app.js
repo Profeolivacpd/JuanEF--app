@@ -11,6 +11,7 @@ import { vistaFormulario } from './formulario.js';
 import { vistaDatos } from './datos.js';
 import { numCambios } from './cambios.js';
 import { registrarSW } from './pwa.js';
+import { vistaEvaluacion } from './evaluacion.js';
 import { icono, escenaPista } from './iconos.js';
 
 // Iconos dibujados en la barra inferior.
@@ -36,6 +37,7 @@ function vistaInicio(datos) {
       tarjeta('#/sda', 'montana', 'Ver las SDA', 'Sesiones y recursos'),
       tarjeta('#/herramientas/temporizador', 'cronometro', 'Temporizador', 'Cuenta atrás e intervalos'),
       tarjeta('#/herramientas/azar', 'dado', 'Juego al azar', 'Sin repetir'),
+      tarjeta('#/evaluacion', 'evaluacion', 'Evaluación', 'Notas por criterio (CE)'),
     ),
   );
 }
@@ -62,6 +64,7 @@ async function iniciar() {
   ruta(/^\/sda\/([^/]+)$/, 'sda', (id, query) => vistaSda(datos, id, query));
   ruta(/^\/proyectar\/([^/]+)$/, 'proyectar', (id, query) => vistaProyeccion(datos, id, query));
   ruta(/^\/sesion$/, 'sesion', () => vistaSesion(datos));
+  ruta(/^\/evaluacion$/, 'evaluacion', () => vistaEvaluacion(datos));
   ruta(/^\/herramientas$/, 'herramientas', () => vistaHerramientas());
   ruta(/^\/herramientas\/temporizador$/, 'herramientas', () => vistaTemporizador());
   ruta(/^\/herramientas\/equipos$/, 'herramientas', query => vistaEquipos(query));
