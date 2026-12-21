@@ -1,5 +1,5 @@
 // Service worker de la app. Al publicar cambios en la app (no en los datos), sube VERSION para que avise de la versión nueva.
-const VERSION = 'v7';
+const VERSION = 'v8';
 const CACHE_APP = `eff-app-${VERSION}`;
 const CACHE_DATOS = 'eff-datos';
 
@@ -14,9 +14,10 @@ const SHELL = [
 
 self.addEventListener('install', event => {
   event.waitUntil(Promise.all([
-    caches.open(CACHE_APP).then(c => c.addAll(SHELL)),
+    // cache: 'reload' salta la caché HTTP del navegador (GitHub Pages guarda 10 min) para no guardar archivos de la versión anterior.
+    caches.open(CACHE_APP).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))),
     // Datos para usar sin conexión desde la primera vez (luego se actualizan con red primero).
-    caches.open(CACHE_DATOS).then(c => c.addAll(['data/juegos.json', 'data/sda.json', 'data/criterios.json'])),
+    caches.open(CACHE_DATOS).then(c => c.addAll(['data/juegos.json', 'data/sda.json', 'data/criterios.json'].map(u => new Request(u, { cache: 'reload' })))),
   ]));
 });
 
