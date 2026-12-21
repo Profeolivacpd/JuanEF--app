@@ -3,6 +3,7 @@
 import { el } from './dom.js';
 import { leerListas, hoyISO } from './alumnado.js';
 import { leerNotas, guardarNotas, CLAVE_COPIA } from './notas.js';
+import { leerFavoritos, sumarFavoritos } from './favoritos.js';
 
 const memoria = { lista: '', sda: '' };
 const SIN_SDA = 'sin';
@@ -208,7 +209,7 @@ export function vistaEvaluacion({ criterios, sdas }) {
 
   const exportarCopia = el('button', { type: 'button', class: 'boton' }, 'Exportar copia de seguridad');
   exportarCopia.addEventListener('click', () => {
-    const copia = { tipo: 'eff-copia-evaluacion', fecha: hoyISO(), listas: leerListas(), notas: leerNotas() };
+    const copia = { tipo: 'eff-copia-evaluacion', fecha: hoyISO(), listas: leerListas(), notas: leerNotas(), favoritos: leerFavoritos() };
     descargar(`copia-evaluacion-${hoyISO()}.json`, JSON.stringify(copia, null, 2), 'application/json');
     localStorage.setItem(CLAVE_COPIA, hoyISO());
     aviso.textContent = 'Copia guardada en Descargas. Guárdala en tu Drive o en un pendrive.';
@@ -235,7 +236,8 @@ export function vistaEvaluacion({ criterios, sdas }) {
       });
       localStorage.setItem('eff.listasAlumnado', JSON.stringify(ls));
       listas = leerListas();
-      aviso.textContent = `Copia importada: ${nuevas.length} notas nuevas.`;
+      const favNuevos = sumarFavoritos(v.favoritos);
+      aviso.textContent = `Copia importada: ${nuevas.length} notas nuevas${favNuevos ? ` y ${favNuevos} ${favNuevos === 1 ? 'favorito nuevo' : 'favoritos nuevos'}` : ''}.`;
       pintar();
     } catch {
       aviso.textContent = 'Ese archivo no es una copia de evaluación de esta app.';

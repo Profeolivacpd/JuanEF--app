@@ -1,6 +1,7 @@
 // Buscador y filtros del banco de juegos. El estado vive en la URL (#/juegos?q=…&sda=…), nunca en localStorage.
 import { el } from './dom.js';
 import { icono, iconoDeGrupo } from './iconos.js';
+import { leerFavoritos } from './favoritos.js';
 
 // Minúsculas y sin tildes, para buscar «balon» y encontrar «balón».
 export const normalizar = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -56,6 +57,7 @@ export function leerEstado(params) {
     curso: p.get('curso') || '',
     mat: (p.get('mat') || '').split(',').filter(Boolean),
     video: p.get('video') === '1',
+    fav: p.get('fav') === '1',
   };
 }
 
@@ -65,17 +67,20 @@ export function estadoAParams(e) {
   for (const k of ['sda', 'tipo', 'espacio', 'curso']) if (e[k]) p.set(k, e[k]);
   if (e.mat.length) p.set('mat', e.mat.join(','));
   if (e.video) p.set('video', '1');
+  if (e.fav) p.set('fav', '1');
   return p;
 }
 
-export const hayFiltros = e => Boolean(e.q.trim() || e.sda || e.tipo || e.espacio || e.curso || e.mat.length || e.video);
-const numFiltrosPanel = e => [e.sda, e.tipo, e.espacio, e.curso, e.video].filter(Boolean).length + e.mat.length;
+export const hayFiltros = e => Boolean(e.q.trim() || e.sda || e.tipo || e.espacio || e.curso || e.mat.length || e.video || e.fav);
+const numFiltrosPanel = e => [e.sda, e.tipo, e.espacio, e.curso, e.video, e.fav].filter(Boolean).length + e.mat.length;
 
 // Filtros combinados con Y; los chips de material, con O entre ellos.
 export function filtrar(juegos, e, sdas) {
   const palabras = normalizar(e.q).split(/\s+/).filter(Boolean)
     .map(w => new RegExp('\\b' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
+  const favs = e.fav ? new Set(leerFavoritos()) : null;
   return juegos.filter(j => {
+    if (favs && !favs.has(j.id)) return false;
     if (e.sda && j.sda_id !== e.sda) return false;
     if (e.tipo && j.tipo !== e.tipo) return false;
     if (e.espacio && normalizar(j.espacio) !== normalizar(e.espacio)) return false;
@@ -145,6 +150,11 @@ export function panelFiltros({ juegos, sdas }, estado, onCambio) {
         const caja = el('input', { type: 'checkbox', id: 'f-video', checked: estado.video });
         caja.addEventListener('change', () => cambiar({ video: caja.checked }));
         return el('div', { class: 'campo campo--check' }, caja, el('label', { for: 'f-video' }, 'Con vídeo (Instagram o YouTube)'));
+      })(),
+      (() => {
+        const caja = el('input', { type: 'checkbox', id: 'f-fav', checked: estado.fav });
+        caja.addEventListener('change', () => cambiar({ fav: caja.checked }));
+        return el('div', { class: 'campo campo--check' }, caja, el('label', { for: 'f-fav' }, '★ Solo favoritos'));
       })(),
     ),
   );

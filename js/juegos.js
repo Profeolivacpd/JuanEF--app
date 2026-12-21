@@ -3,6 +3,7 @@ import { el } from './dom.js';
 import { leerEstado, estadoAParams, hayFiltros, filtrar, panelFiltros } from './filtros.js';
 import { hashAnterior } from './router.js';
 import { icono, ICONO_FASE, iconoDeMaterial, iconosSda } from './iconos.js';
+import { botonFavorito, leerFavoritos } from './favoritos.js';
 
 export const FASES = [
   ['motivacion', 'Motivación'],
@@ -45,11 +46,12 @@ function agruparPor(lista, clave) {
 }
 
 function enlaceJuego(j) {
-  return el('li', {},
+  return el('li', { class: 'lista__fila' },
     el('a', { href: `#/juego/${encodeURIComponent(j.id)}` },
       el('span', {}, j.nombre || '(sin nombre)'),
       tieneVideoReal(j) ? el('span', { class: 'icono-video', 'aria-label': 'Tiene vídeo', role: 'img' }, '▶') : null,
     ),
+    botonFavorito(j),
   );
 }
 
@@ -137,10 +139,21 @@ export function vistaListado(datos, params) {
     const resultado = activos ? filtrar(juegos, estado, sdas) : juegos;
     contador.textContent = textoNumJuegos(resultado.length);
     quitar.hidden = !activos;
+    const sinFavoritos = estado.fav && !juegos.some(j => leerFavoritos().includes(j.id));
     zonaResultados.replaceChildren(...(resultado.length
       ? listadoAgrupado(resultado, sdas, activos)
-      : [el('div', { class: 'vacio' }, icono('cono', { tam: 64, clase: 'icono vacio__cono' }), el('p', {}, 'No hay juegos con estos filtros.'))]));
+      : [sinFavoritos
+        ? el('div', { class: 'vacio' }, el('p', { class: 'vacio__estrella', 'aria-hidden': 'true' }, '☆'),
+          el('p', {}, 'Todavía no tienes juegos favoritos.'),
+          el('p', { class: 'nota-campo' }, 'Márcalos con la estrella ☆ que hay junto a cada juego en la lista o en su ficha.'))
+        : el('div', { class: 'vacio' }, icono('cono', { tam: 64, clase: 'icono vacio__cono' }), el('p', {}, 'No hay juegos con estos filtros.'))]));
   };
+  // Con «Solo favoritos», al quitar una estrella el juego sale de la lista.
+  const alCambiarFavoritos = () => {
+    if (!document.body.contains(cont)) { window.removeEventListener('eff-favoritos', alCambiarFavoritos); return; }
+    if (estado.fav) pintar();
+  };
+  window.addEventListener('eff-favoritos', alCambiarFavoritos);
 
   buscador.addEventListener('input', () => {
     estado = { ...estado, q: buscador.value };
@@ -219,5 +232,5 @@ export function vistaFicha({ juegos, sdas }, id) {
     proyectar = el('a', { class: 'boton', href: `#/proyectar/${encodeURIComponent(sda.id)}?${qs}` }, '▶ Proyectar');
   }
   const editar = el('a', { class: 'boton boton--secundario', href: `#/juego/${encodeURIComponent(j.id)}/editar` }, 'Editar');
-  return el('section', {}, el('div', { class: 'ficha__arriba' }, volver, el('span', { class: 'ficha__acciones' }, editar, proyectar)), ficha);
+  return el('section', {}, el('div', { class: 'ficha__arriba' }, volver, el('span', { class: 'ficha__acciones' }, botonFavorito(j, { clase: 'fav--ficha' }), editar, proyectar)), ficha);
 }

@@ -12,6 +12,7 @@ import { vistaDatos } from './datos.js';
 import { numCambios } from './cambios.js';
 import { registrarSW } from './pwa.js';
 import { vistaEvaluacion } from './evaluacion.js';
+import { numFavoritos } from './favoritos.js';
 import { icono, escenaPista } from './iconos.js';
 
 // Iconos dibujados en la barra inferior.
@@ -38,6 +39,7 @@ function vistaInicio(datos) {
       tarjeta('#/herramientas/temporizador', 'cronometro', 'Temporizador', 'Cuenta atrás e intervalos'),
       tarjeta('#/herramientas/azar', 'dado', 'Juego al azar', 'Sin repetir'),
       tarjeta('#/evaluacion', 'evaluacion', 'Evaluación', 'Notas por criterio (CE)'),
+      tarjeta('#/juegos?fav=1', 'estrella', '★ Mis favoritos', (f => `${f} ${f === 1 ? 'juego' : 'juegos'}`)(numFavoritos(datos.juegos))),
     ),
   );
 }
