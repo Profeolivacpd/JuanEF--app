@@ -2,6 +2,7 @@
 import { el } from './dom.js';
 import { leerEstado, estadoAParams, hayFiltros, filtrar, panelFiltros } from './filtros.js';
 import { hashAnterior } from './router.js';
+import { icono, ICONO_FASE, iconoDeMaterial, iconosSda } from './iconos.js';
 
 export const FASES = [
   ['motivacion', 'Motivación'],
@@ -59,8 +60,8 @@ export function juegosPorFase(deSesion) {
     const deFase = deSesion.filter(j => j.fase === clave)
       .sort((a, b) => (a.orden ?? 0) - (b.orden ?? 0));
     if (deFase.length === 0) continue;
-    bloques.push(el('div', { class: 'fase' },
-      el('h3', {}, nombre),
+    bloques.push(el('div', { class: `fase fase--${clave}` },
+      el('h3', {}, icono(ICONO_FASE[clave], { tam: 22 }), nombre),
       el('ul', { class: 'lista' }, deFase.map(enlaceJuego))));
   }
   const sinFase = deSesion.filter(j => !nombreFase[j.fase]);
@@ -86,8 +87,8 @@ function listadoAgrupado(juegos, sdas, abrirSesiones) {
     const titulo = sda ? sda.titulo : (sdaId ? `SDA ${sdaId}` : 'Sin SDA');
     const deSda = porSda.get(sdaId);
     const porSesion = agruparPor(deSda, j => j.sesion ?? null);
-    return el('details', { open: true },
-      el('summary', {}, `${titulo} (${deSda.length})`),
+    return el('details', { open: true, class: 'grupo-sda', 'data-sda': sdaId },
+      el('summary', {}, iconosSda(sdaId), el('span', {}, `${titulo} (${deSda.length})`)),
       ordenSesiones(porSesion.keys()).map(ses =>
         el('details', { open: abrirSesiones },
           el('summary', {}, tituloSesion(ses)),
@@ -138,7 +139,7 @@ export function vistaListado(datos, params) {
     quitar.hidden = !activos;
     zonaResultados.replaceChildren(...(resultado.length
       ? listadoAgrupado(resultado, sdas, activos)
-      : [el('p', { class: 'aviso' }, 'No hay juegos con estos filtros.')]));
+      : [el('div', { class: 'vacio' }, icono('cono', { tam: 64, clase: 'icono vacio__cono' }), el('p', {}, 'No hay juegos con estos filtros.'))]));
   };
 
   buscador.addEventListener('input', () => {
@@ -181,20 +182,23 @@ export function vistaFicha({ juegos, sdas }, id) {
   }
   const sda = sdas.find(s => s.id === j.sda_id);
   const meta = [
-    sda ? el('a', { href: `#/sda/${encodeURIComponent(sda.id)}` }, `SDA: ${sda.titulo}`) : null,
-    j.sesion != null ? `Sesión ${j.sesion}` : null,
-    nombreFase[j.fase] ? `Fase: ${nombreFase[j.fase]}` : null,
-    !vacio(j.tipo) ? j.tipo : null,
-    !vacio(j.espacio) ? `Espacio: ${j.espacio}` : null,
+    sda ? [el('a', { href: `#/sda/${encodeURIComponent(sda.id)}` }, `SDA: ${sda.titulo}`), 'meta__sda'] : null,
+    j.sesion != null ? [`Sesión ${j.sesion}`] : null,
+    nombreFase[j.fase] ? [[icono(ICONO_FASE[j.fase], { tam: 22 }), `Fase: ${nombreFase[j.fase]}`], `meta__fase fase--${j.fase}`] : null,
+    !vacio(j.tipo) ? [j.tipo, 'meta__tipo'] : null,
+    !vacio(j.espacio) ? [`Espacio: ${j.espacio}`] : null,
   ].filter(Boolean);
 
   const alumnos = (j.alumnos_min != null || j.alumnos_max != null)
     ? [j.alumnos_min, j.alumnos_max].filter(v => v != null).join('–') : '';
 
-  const ficha = el('article', { class: 'ficha' },
+  const ficha = el('article', { class: 'ficha', 'data-sda': j.sda_id || '' },
     el('h2', {}, j.nombre || '(sin nombre)'),
-    meta.length ? el('ul', { class: 'meta' }, meta.map(m => el('li', {}, m))) : null,
-    lista(j.material).length ? apartado('Material', el('p', {}, lista(j.material).join(', '))) : null,
+    meta.length ? el('ul', { class: 'meta' }, meta.map(([m, clase]) => el('li', { class: clase || null, 'data-tipo': clase === 'meta__tipo' ? j.tipo : null }, m))) : null,
+    lista(j.material).length ? apartado('Material', el('ul', { class: 'materiales' }, lista(j.material).map(m => {
+      const d = iconoDeMaterial(m);
+      return el('li', {}, d ? icono(d, { tam: 30 }) : el('span', { class: 'materiales__punto', 'aria-hidden': 'true' }), m);
+    }))) : null,
     alumnos ? apartado('Alumnado', el('p', {}, alumnos)) : null,
     !vacio(j.organizacion) ? apartado('Organización', el('p', {}, j.organizacion)) : null,
     !vacio(j.desarrollo) ? apartado('Desarrollo', el('p', {}, j.desarrollo)) : null,

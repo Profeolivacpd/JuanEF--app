@@ -506,3 +506,113 @@ body[data-vista="proyectar"] .aviso-version { bottom: .75rem; }
   .hoja__logo { display: block; float: right; width: 17mm; height: auto; margin: 0 0 2mm 4mm; filter: grayscale(1); }
   .aviso-version { display: none !important; }
 }
+
+/* ===== Diseño con color y dibujos de material ===== */
+:root {
+  --fase-motivacion: #6a1b9a; --fase-motivacion-claro: #f4e8f8;
+  --fase-activacion: #b83c00; --fase-activacion-claro: #fff0e3;
+  --fase-aplicacion: #0d4fa3; --fase-aplicacion-claro: #e5effc;
+  --fase-conclusion: #1b6b2a; --fase-conclusion-claro: #e5f4e7;
+  --sda1: #66751c; --sda1-claro: #f1f5dc;
+  --sda4: #1f6f9a; --sda4-claro: #e0f1fa;
+  --sda5: #e3b400; --sda5-texto: #5a4500; --sda5-claro: #fff6cf;
+  --azul-cielo: #2f7fc1;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fase-motivacion: #d7a6ea; --fase-motivacion-claro: #2a1932;
+    --fase-activacion: #ffad73; --fase-activacion-claro: #33200f;
+    --fase-aplicacion: #8fbdfa; --fase-aplicacion-claro: #14233a;
+    --fase-conclusion: #8fd49c; --fase-conclusion-claro: #142b18;
+    --sda1: #c3d36b; --sda1-claro: #23280f;
+    --sda4: #86c8ec; --sda4-claro: #102631;
+    --sda5: #ffd84d; --sda5-texto: #ffd84d; --sda5-claro: #2e2706;
+  }
+}
+
+/* Cabecera con degradado y barra con iconos */
+.cabecera { background: linear-gradient(100deg, #0b3d91 0%, #1560b8 60%, #2f7fc1 100%); color: #fff; }
+@media (prefers-color-scheme: dark) { .cabecera { background: linear-gradient(100deg, #0a2a5e, #164a85); } }
+.barra a svg { display: block; }
+.barra a[aria-current="page"] { background: #0b3d91; color: #fff; box-shadow: inset 0 4px 0 #f26b1d; }
+@media (prefers-color-scheme: dark) { .barra a[aria-current="page"] { background: #8ab4ff; color: #000; } }
+.icono { flex: none; vertical-align: middle; }
+
+/* Inicio */
+.inicio__portada { position: relative; margin: -1rem -1rem 1rem; overflow: hidden; }
+.escena { display: block; width: 100%; height: 120px; }
+.inicio__cabecera { display: flex; align-items: center; gap: .75rem; padding: .75rem 1rem; margin: 0;
+  background: var(--fondo); border-bottom: 4px solid #f26b1d; }
+.inicio__cabecera h2 { margin: 0; font-size: 1.35rem; }
+.inicio__cabecera p { margin: 0; color: var(--texto-suave); font-weight: 600; }
+.inicio__logo { width: 64px; height: auto; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px #fff, 0 0 0 5px #3a9a4b; }
+.inicio__tarjetas { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+.inicio__tarjeta { display: flex; flex-direction: column; align-items: flex-start; gap: .4rem; min-height: 48px; padding: .9rem;
+  border: 2px solid var(--borde); border-left-width: 8px; border-radius: 10px; background: var(--fondo); color: var(--texto); text-decoration: none; }
+.inicio__tarjeta strong { display: block; font-size: 1.05rem; }
+.inicio__tarjeta small { display: block; color: var(--texto-suave); font-size: .85rem; }
+.inicio__tarjeta:nth-child(1) { border-left-color: #f2b705; }
+.inicio__tarjeta:nth-child(2) { border-left-color: var(--sda4); }
+.inicio__tarjeta:nth-child(3) { border-left-color: #e53935; }
+.inicio__tarjeta:nth-child(4) { border-left-color: var(--fase-motivacion); }
+@media (max-width: 340px) { .inicio__tarjetas { grid-template-columns: 1fr; } }
+
+/* Fases: color en el borde, la etiqueta y el dibujo; el texto de los juegos sigue oscuro sobre claro */
+.fase h3 { display: inline-flex; align-items: center; gap: .4rem; padding: .25rem .7rem .25rem .4rem; border-radius: 999px;
+  font-size: .85rem; color: #fff; }
+.fase--motivacion h3 { background: var(--fase-motivacion); }
+.fase--activacion h3 { background: var(--fase-activacion); }
+.fase--aplicacion h3 { background: var(--fase-aplicacion); }
+.fase--conclusion h3 { background: var(--fase-conclusion); }
+@media (prefers-color-scheme: dark) { .fase h3 { color: #000; } }
+.fase h3 .icono { background: #fff; border-radius: 50%; padding: 2px; }
+.fase--motivacion .lista a { border-left: 6px solid var(--fase-motivacion); }
+.fase--activacion .lista a { border-left: 6px solid var(--fase-activacion); }
+.fase--aplicacion .lista a { border-left: 6px solid var(--fase-aplicacion); }
+.fase--conclusion .lista a { border-left: 6px solid var(--fase-conclusion); }
+
+/* SDA: color de acento por situación de aprendizaje */
+[data-sda="sda1"] { --acento: var(--sda1); --acento-claro: var(--sda1-claro); --acento-texto: var(--sda1); }
+[data-sda="sda4"] { --acento: var(--sda4); --acento-claro: var(--sda4-claro); --acento-texto: var(--sda4); }
+[data-sda="sda5"] { --acento: var(--sda5); --acento-claro: var(--sda5-claro); --acento-texto: var(--sda5-texto); }
+.grupo-sda { border-left: 8px solid var(--acento, var(--borde)); }
+.grupo-sda > summary { background: var(--acento-claro, var(--superficie)); border-radius: 6px 6px 0 0; }
+
+/* Ficha */
+.ficha { border-top: 8px solid var(--acento, var(--primario)); border-radius: 10px; padding: .25rem 1rem 1rem; background: var(--fondo);
+  box-shadow: 0 0 0 1px var(--borde); }
+.ficha h2 { margin-top: .75rem; }
+.meta li { display: inline-flex; align-items: center; gap: .35rem; }
+.meta__sda { background: var(--acento-claro, var(--superficie)) !important; border: 2px solid var(--acento, var(--borde)) !important; }
+.meta__sda a { color: var(--acento-texto, var(--texto)); }
+.meta__fase { color: #fff; border: 0 !important; font-weight: 700; padding-left: .3rem !important; }
+.meta__fase.fase--motivacion { background: var(--fase-motivacion); }
+.meta__fase.fase--activacion { background: var(--fase-activacion); }
+.meta__fase.fase--aplicacion { background: var(--fase-aplicacion); }
+.meta__fase.fase--conclusion { background: var(--fase-conclusion); }
+@media (prefers-color-scheme: dark) { .meta__fase { color: #000; } }
+.meta__fase .icono { background: #fff; border-radius: 50%; padding: 2px; }
+.meta__tipo { font-weight: 700; border-width: 2px !important; }
+.meta__tipo[data-tipo="deporte alternativo"] { border-color: #ad1457 !important; color: #ad1457; background: #fde7ef !important; }
+.meta__tipo[data-tipo="cooperativo"] { border-color: #00695c !important; color: #00695c; background: #e0f2ef !important; }
+.meta__tipo[data-tipo="motor"] { border-color: #37474f !important; color: #37474f; background: #eceff1 !important; }
+.meta__tipo[data-tipo="pausa activa"] { border-color: #6d4c41 !important; color: #6d4c41; background: #f3ebe7 !important; }
+.meta__tipo[data-tipo="popular/autóctono andaluz"] { border-color: #b71c1c !important; color: #b71c1c; background: #fdeaea !important; }
+.meta__tipo[data-tipo="vuelta a la calma"] { border-color: #1565c0 !important; color: #1565c0; background: #e6f0fb !important; }
+@media (prefers-color-scheme: dark) { .meta li.meta__tipo[data-tipo] { background: var(--superficie) !important; color: var(--texto) !important; } }
+.ficha section h3 { color: var(--acento-texto, var(--texto)); border-bottom: 2px solid var(--acento-claro, var(--superficie)); padding-bottom: .15rem; }
+.materiales { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.materiales li { display: inline-flex; align-items: center; gap: .4rem; padding: .25rem .75rem .25rem .3rem; border: 2px solid var(--borde);
+  border-radius: 999px; background: var(--fondo); font-weight: 600; }
+.materiales__punto { width: 12px; height: 12px; margin: 0 .3rem; border-radius: 50%; background: var(--texto-suave); }
+
+/* Chips de material con dibujo */
+.chip { display: inline-flex; align-items: center; gap: .35rem; }
+.chip[aria-pressed="true"] .icono { background: #fff; border-radius: 50%; }
+.chip[aria-pressed="true"]::before { content: "✓"; }
+
+/* Estado vacío: cono tumbado */
+.vacio { text-align: center; padding: 1.5rem 1rem; border: 2px dashed var(--borde); border-radius: 10px; background: var(--superficie); }
+.vacio p { margin: .5rem 0 0; font-weight: 700; }
+.vacio__cono { transform: rotate(-80deg); }
+.grupo-sda > summary { gap: .4rem; }

@@ -1,5 +1,6 @@
 // Buscador y filtros del banco de juegos. El estado vive en la URL (#/juegos?q=…&sda=…), nunca en localStorage.
 import { el } from './dom.js';
+import { icono, iconoDeGrupo } from './iconos.js';
 
 // Minúsculas y sin tildes, para buscar «balon» y encontrar «balón».
 export const normalizar = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -132,8 +133,9 @@ export function panelFiltros({ juegos, sdas }, estado, onCambio) {
         el('legend', {}, 'Material'),
         el('div', { class: 'chips' }, chips.map(([clave, texto]) => {
           const activo = estado.mat.includes(clave);
+          const dibujo = iconoDeGrupo(clave);
           const b = el('button', { type: 'button', id: `f-mat-${clave}`, class: 'chip', 'aria-pressed': activo ? 'true' : 'false' },
-            `${texto} (${recuento.get(clave)})`);
+            dibujo ? icono(dibujo, { tam: 24 }) : null, `${texto} (${recuento.get(clave)})`);
           b.addEventListener('click', () => cambiar({
             mat: activo ? estado.mat.filter(m => m !== clave) : [...estado.mat, clave],
           }));

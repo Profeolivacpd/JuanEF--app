@@ -11,22 +11,31 @@ import { vistaFormulario } from './formulario.js';
 import { vistaDatos } from './datos.js';
 import { numCambios } from './cambios.js';
 import { registrarSW } from './pwa.js';
+import { icono, escenaPista } from './iconos.js';
+
+// Iconos dibujados en la barra inferior.
+document.querySelectorAll('.barra a').forEach(a => a.querySelector('span')?.replaceWith(icono(a.dataset.ruta, { tam: 26 })));
 
 const contenedor = document.getElementById('app');
 
 function vistaInicio(datos) {
   const n = numCambios();
-  return el('section', {},
-    el('div', { class: 'inicio__cabecera' },
-      el('img', { class: 'inicio__logo', src: 'img/logo-colegio.webp', alt: 'Logotipo del CEIP Nuestra Señora de la Oliva', width: 72, height: 71 }),
-      el('h2', {}, 'Inicio')),
+  const tarjeta = (href, dibujo, texto, detalle) => el('a', { href, class: 'inicio__tarjeta' },
+    icono(dibujo, { tam: 48 }), el('span', {}, el('strong', {}, texto), detalle ? el('small', {}, detalle) : null));
+  return el('section', { class: 'inicio' },
+    el('div', { class: 'inicio__portada' },
+      escenaPista(),
+      el('div', { class: 'inicio__cabecera' },
+        el('img', { class: 'inicio__logo', src: 'img/logo-colegio.webp', alt: 'Logotipo del CEIP Nuestra Señora de la Oliva', width: 72, height: 71 }),
+        el('div', {},
+          el('h2', {}, 'Educación Física'),
+          el('p', {}, `${datos.juegos.length} juegos en ${datos.sdas.length} SDA`)))),
     n ? el('p', { class: 'aviso aviso--cambios' }, `Tienes ${n} ${n === 1 ? 'cambio' : 'cambios'} sin publicar · `, el('a', { href: '#/herramientas/datos' }, 'Exportar')) : null,
-    el('p', {}, `${datos.juegos.length} juegos en ${datos.sdas.length} SDA.`),
-    el('div', { class: 'tarjetas' },
-      el('a', { href: '#/juegos' }, 'Buscar juegos'),
-      el('a', { href: '#/sda' }, 'Ver las SDA'),
-      el('a', { href: '#/herramientas/temporizador' }, '⏱ Temporizador'),
-      el('a', { href: '#/herramientas/azar' }, '🎲 Juego al azar'),
+    el('div', { class: 'inicio__tarjetas' },
+      tarjeta('#/juegos', 'pelota', 'Buscar juegos', 'Por material, tipo o SDA'),
+      tarjeta('#/sda', 'montana', 'Ver las SDA', 'Sesiones y recursos'),
+      tarjeta('#/herramientas/temporizador', 'cronometro', 'Temporizador', 'Cuenta atrás e intervalos'),
+      tarjeta('#/herramientas/azar', 'dado', 'Juego al azar', 'Sin repetir'),
     ),
   );
 }
