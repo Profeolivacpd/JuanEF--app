@@ -174,6 +174,7 @@ export function vistaFicha({ juegos, sdas }, id) {
   const ant = hashAnterior();
   const volver = /^#\/sda\//.test(ant)
     ? el('a', { class: 'volver', href: ant }, '← Volver a la SDA')
+    : /^#\/herramientas\//.test(ant) ? el('a', { class: 'volver', href: ant }, '← Volver')
     : el('a', { class: 'volver', href: /^#\/juegos(\?|$)/.test(ant) ? ant : '#/juegos' }, '← Volver a juegos');
   if (!j) {
     return el('section', {}, volver, el('p', { class: 'aviso aviso--error' }, 'No se encuentra ese juego.'));

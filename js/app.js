@@ -5,6 +5,7 @@ import { ruta, iniciarRouter } from './router.js';
 import { vistaListado, vistaFicha } from './juegos.js';
 import { vistaListaSda, vistaSda } from './sda.js';
 import { vistaProyeccion } from './proyeccion.js';
+import { vistaHerramientas, vistaTemporizador, vistaEquipos, vistaAzar } from './herramientas.js';
 
 const contenedor = document.getElementById('app');
 
@@ -18,6 +19,8 @@ function vistaInicio(datos) {
     el('div', { class: 'tarjetas' },
       el('a', { href: '#/juegos' }, 'Buscar juegos'),
       el('a', { href: '#/sda' }, 'Ver las SDA'),
+      el('a', { href: '#/herramientas/temporizador' }, '⏱ Temporizador'),
+      el('a', { href: '#/herramientas/azar' }, '🎲 Juego al azar'),
     ),
   );
 }
@@ -42,7 +45,10 @@ async function iniciar() {
   ruta(/^\/sda\/([^/]+)$/, 'sda', (id, query) => vistaSda(datos, id, query));
   ruta(/^\/proyectar\/([^/]+)$/, 'proyectar', (id, query) => vistaProyeccion(datos, id, query));
   ruta(/^\/sesion$/, 'sesion', pendiente('Sesión', 6));
-  ruta(/^\/herramientas$/, 'herramientas', pendiente('Herramientas', 5));
+  ruta(/^\/herramientas$/, 'herramientas', () => vistaHerramientas());
+  ruta(/^\/herramientas\/temporizador$/, 'herramientas', () => vistaTemporizador());
+  ruta(/^\/herramientas\/equipos$/, 'herramientas', () => vistaEquipos());
+  ruta(/^\/herramientas\/azar$/, 'herramientas', query => vistaAzar(datos, query));
 
   iniciarRouter(contenedor, () =>
     el('section', {}, el('p', { class: 'aviso' }, 'Página no encontrada.'), el('a', { href: '#/' }, 'Ir a Inicio')));

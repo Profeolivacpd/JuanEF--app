@@ -355,3 +355,57 @@ body[data-vista="proyectar"] main { padding: 0; max-width: none; }
   .proy__cuerpo { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1.1fr) minmax(0, 1fr); }
   .proy__cuerpo--sinvideo { grid-template-rows: minmax(0, 1fr); }
 }
+/* Herramientas (fase 5) */
+.solo-lector { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.nota-campo { color: var(--texto-suave); font-size: .9rem; margin: .25rem 0 .75rem; }
+input[type="number"], input[type="text"], textarea {
+  width: 100%; min-height: 48px; padding: .5rem .75rem; font: inherit; color: var(--texto);
+  background: var(--fondo); border: 2px solid var(--borde); border-radius: 8px;
+}
+textarea { resize: vertical; font-family: inherit; }
+.temp__fila { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; align-items: end; }
+.temp__fila--3 { grid-template-columns: 1fr 1fr 1fr; }
+.campo--boton .boton { width: 100%; margin: 0; }
+.temp__modos { margin-bottom: .75rem; }
+.temp__etiqueta { font-weight: 700; margin: .75rem 0 .25rem; }
+.temp__caja {
+  text-align: center; border: 3px solid var(--borde); border-radius: 16px; padding: .75rem .5rem 1rem;
+  background: var(--superficie);
+}
+.temp__caja[data-estado="trabajo"] { background: #0a7a2f; color: #fff; border-color: #0a7a2f; }
+.temp__caja[data-estado="descanso"] { background: #0b3d91; color: #fff; border-color: #0b3d91; }
+.temp__caja[data-estado="fin"] { background: #b00020; color: #fff; border-color: #b00020; }
+.temp__fase { margin: 0; font-size: clamp(1.6rem, 8vw, 3.5rem); font-weight: 800; text-transform: uppercase; letter-spacing: .05em; min-height: 1.2em; }
+.temp__cifras { margin: 0; font-size: clamp(5rem, 28vw, 14rem); font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.temp__ronda { margin: .25rem 0 0; font-size: clamp(1.2rem, 5vw, 2.2rem); font-weight: 700; min-height: 1.3em; }
+.temp__botones { display: grid; grid-template-columns: 2fr 1fr; gap: .5rem; margin: .75rem 0; }
+.temp__botones .boton { margin: 0; min-height: 64px; font-size: 1.2rem; }
+.temp--fin .temp__caja { animation: parpadeo .5s 6; }
+@keyframes parpadeo { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .temp--fin .temp__caja { animation: none; } }
+.boton--peligro { background: #b00020; color: #fff; }
+.zona-borrar { margin-top: 2rem; border-top: 2px solid var(--borde); padding-top: 1rem; }
+.zona-borrar .aviso { margin-top: .75rem; }
+.zona-borrar .aviso .boton { margin: .5rem .5rem 0 0; }
+.asistencia { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .35rem; }
+.asistencia li { display: flex; align-items: center; gap: .6rem; min-height: 48px; padding: .25rem .75rem; border: 1px solid var(--borde); border-radius: 8px; background: var(--fondo); }
+.asistencia input { width: 28px; height: 28px; margin: 0; flex: none; accent-color: #b00020; }
+.asistencia label { flex: 1; display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .6rem; min-height: 40px; align-content: center; cursor: pointer; }
+.asistencia__nombre { font-weight: 700; }
+.asistencia__nivel { color: var(--texto-suave); font-size: .85rem; }
+.asistencia__falta { margin-left: auto; font-size: .85rem; color: var(--texto-suave); }
+.asistencia li.ausente { background: var(--superficie); border-style: dashed; }
+.asistencia li.ausente .asistencia__nombre { text-decoration: line-through; color: var(--texto-suave); }
+.asistencia li.ausente .asistencia__falta { color: #b00020; font-weight: 700; }
+@media (prefers-color-scheme: dark) { .asistencia li.ausente .asistencia__falta { color: #ff8a8a; } }
+.equipos__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: .6rem; margin-bottom: .75rem; }
+.equipo { border: 2px solid var(--borde); border-radius: 10px; padding: .5rem .75rem; background: var(--superficie); }
+.equipo h4 { margin: 0; font-size: 1.15rem; }
+.equipo__datos { margin: 0 0 .25rem; color: var(--texto-suave); font-size: .85rem; }
+.equipo ul { margin: 0; padding-left: 1.1rem; font-size: 1.05rem; }
+.azar__boton { margin: 0; min-height: 56px; font-size: 1.1rem; }
+.azar__tarjeta { border: 3px solid var(--borde); border-radius: 12px; padding: 1rem; background: var(--superficie); }
+.azar__nombre { margin: 0; font-size: 1.6rem; }
+.azar__meta { margin: .25rem 0 .5rem; color: var(--texto-suave); }
+.azar__desarrollo { margin: 0; }
+.azar__acciones .boton { margin: .75rem .5rem 0 0; }
