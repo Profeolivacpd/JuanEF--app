@@ -10,7 +10,7 @@ PWA para el maestro de EF (6º de Primaria).
 ## Stack
 - HTML + CSS + JS sin frameworks, módulos ES. Sin npm, sin compilación, sin dependencias externas.
 - Datos en `/data` (`juegos.json`, `sda.json`).
-- Favoritos, ajustes y listas de alumnado en `localStorage`.
+- Favoritos, ajustes y listas de alumnado en `localStorage` (`eff.listasAlumnado` con nombre, nivel 1–3 y género M/F; `eff.alumnadoHoy` faltas del día; `eff.indumentaria` registro {fecha, lista, alumno}). "Borrar datos del alumnado" borra las tres.
 - Service worker: app y fichas offline; vídeos solo con conexión.
 - Despliegue: GitHub Pages.
 

@@ -667,3 +667,61 @@ body[data-vista="proyectar"] .aviso-version { bottom: .75rem; }
 }
 .sesion__fase > h3 { color: #fff; padding: .3rem .8rem .3rem .35rem; border-radius: 999px; width: fit-content; max-width: 100%; }
 @media (prefers-color-scheme: dark) { .sesion__fase > h3 { color: #000; } }
+
+/* Alumnado: lista por filas, hoy, registro y alumno al azar */
+.oculto-visual { position: absolute; left: 0; width: 1px; height: 1px; opacity: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.herr--naranja { border-left-color: var(--fase-activacion) !important; }
+.botones-fila { position: relative; display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0; }
+.botones-fila .boton { margin: 0; }
+.alumnado { list-style: none; margin: 0 0 .5rem; padding: 0; display: grid; gap: .4rem; }
+.alumnado li { display: grid; grid-template-columns: 1.6rem 1fr auto; gap: .3rem .5rem; align-items: center; padding: .4rem .5rem;
+  border: 1px solid var(--borde); border-radius: 8px; background: var(--fondo); }
+.alumnado__num { color: var(--texto-suave); font-weight: 700; text-align: right; }
+.alumnado__nombre { min-height: 48px; font: inherit; font-weight: 600; padding: .3rem .6rem; border: 2px solid var(--borde); border-radius: 8px;
+  background: var(--fondo); color: var(--texto); width: 100%; box-sizing: border-box; }
+.alumnado li:last-child .alumnado__nombre { border-style: dashed; }
+.alumnado__opciones { grid-column: 2 / 4; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.opciones { display: inline-flex; border: 2px solid var(--borde); border-radius: 10px; overflow: hidden; }
+.opcion { min-width: 48px; min-height: 48px; border: 0; border-right: 1px solid var(--borde); background: var(--fondo); color: var(--texto);
+  font: inherit; font-weight: 800; font-size: 1.05rem; cursor: pointer; }
+.opcion:last-child { border-right: 0; }
+.opcion[aria-pressed="true"] { outline: 3px solid var(--texto); outline-offset: -3px; }
+.opcion--nivel-1[aria-pressed="true"], .marca-nivel--1 { background: #f8c9c4; color: #5c0f08; }
+.opcion--nivel-2[aria-pressed="true"], .marca-nivel--2 { background: #ffe38a; color: #4a3800; }
+.opcion--nivel-3[aria-pressed="true"], .marca-nivel--3 { background: #a9e2b4; color: #0d3d17; }
+.opcion--genero-M[aria-pressed="true"], .opcion--genero-F[aria-pressed="true"] { background: var(--primario); color: #fff; }
+@media (prefers-color-scheme: dark) { .opcion--genero-M[aria-pressed="true"], .opcion--genero-F[aria-pressed="true"] { background: #8ab4ff; color: #000; } }
+.alumnado__quitar { min-width: 48px; min-height: 48px; border: 2px solid var(--borde); border-radius: 8px; background: var(--fondo);
+  color: var(--texto); font: inherit; font-size: 1.1rem; cursor: pointer; }
+.alumnado__quitar[hidden] { display: none; }
+.marca-nivel, .marca-genero { display: inline-flex; align-items: center; justify-content: center; min-width: 1.5em; height: 1.5em; padding: 0 .3em;
+  border-radius: 999px; font-size: .8rem; font-weight: 800; vertical-align: middle; margin-left: .2rem; }
+.marca-genero { border: 2px solid var(--borde); color: var(--texto); }
+.leyenda-niveles { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem; font-size: .9rem; color: var(--texto-suave); }
+.pegar { margin: .75rem 0; }
+.pegar > :not(summary) { margin: 0 .9rem .75rem; }
+.pegar textarea { width: 100%; box-sizing: border-box; }
+.hoy__fecha { font-size: 1.15rem; font-weight: 800; margin: 0 0 .25rem; }
+.hoy { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+.hoy li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .6rem; padding: .4rem .6rem;
+  border: 1px solid var(--borde); border-radius: 8px; background: var(--fondo); }
+.hoy__nombre { font-weight: 700; }
+.hoy li.falta { background: var(--superficie); border-style: dashed; }
+.hoy li.falta .hoy__nombre { text-decoration: line-through; color: var(--texto-suave); }
+.hoy__botones { display: flex; flex-wrap: wrap; gap: .4rem; }
+.conmutador { min-height: 48px; padding: .25rem .8rem; border: 2px solid var(--borde); border-radius: 999px; background: var(--fondo);
+  color: var(--texto); font: inherit; font-weight: 700; cursor: pointer; }
+.conmutador--falta[aria-pressed="true"] { background: #b00020; border-color: #b00020; color: #fff; }
+.conmutador--ropa[aria-pressed="true"] { background: #fff0e3; border-color: #b83c00; color: #6b2200; }
+@media (prefers-color-scheme: dark) { .conmutador--ropa[aria-pressed="true"] { background: #33200f; color: #ffcfa8; border-color: #ffad73; } }
+.recuento, .registro__dia ul { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: .3rem; }
+.recuento li, .registro__dia li { display: flex; align-items: center; justify-content: space-between; gap: .5rem; min-height: 48px; padding: 0 .4rem 0 .75rem;
+  border: 1px solid var(--borde); border-radius: 8px; background: var(--fondo); }
+.recuento small, .registro__dia small { color: var(--texto-suave); }
+.recuento strong { font-size: 1.2rem; padding-right: .5rem; }
+.registro__dia h4 { margin: .5rem 0 .3rem; }
+.equipo li .marca-nivel, .equipo li .marca-genero { font-size: .7rem; }
+.alumno-azar__nombre { margin: 1rem 0 .5rem; padding: 1.5rem 1rem; border: 3px solid var(--fase-motivacion); border-radius: 14px; background: var(--fase-motivacion-claro);
+  text-align: center; font-size: clamp(2rem, 9vw, 4.5rem); font-weight: 800; line-height: 1.1; overflow-wrap: anywhere; }
+.alumno-azar__boton { font-size: 1.2rem; }
+.registro__dia .alumnado__quitar, .alumnado li > .alumnado__quitar { align-self: center; }

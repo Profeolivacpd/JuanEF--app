@@ -6,7 +6,7 @@ import { vistaListado, vistaFicha } from './juegos.js';
 import { vistaListaSda, vistaSda } from './sda.js';
 import { vistaProyeccion } from './proyeccion.js';
 import { vistaSesion } from './sesiones.js';
-import { vistaHerramientas, vistaTemporizador, vistaEquipos, vistaAzar } from './herramientas.js';
+import { vistaHerramientas, vistaTemporizador, vistaEquipos, vistaAlumnoAzar, vistaAzar } from './herramientas.js';
 import { vistaFormulario } from './formulario.js';
 import { vistaDatos } from './datos.js';
 import { numCambios } from './cambios.js';
@@ -64,7 +64,8 @@ async function iniciar() {
   ruta(/^\/sesion$/, 'sesion', () => vistaSesion(datos));
   ruta(/^\/herramientas$/, 'herramientas', () => vistaHerramientas());
   ruta(/^\/herramientas\/temporizador$/, 'herramientas', () => vistaTemporizador());
-  ruta(/^\/herramientas\/equipos$/, 'herramientas', () => vistaEquipos());
+  ruta(/^\/herramientas\/equipos$/, 'herramientas', query => vistaEquipos(query));
+  ruta(/^\/herramientas\/alumno-azar$/, 'herramientas', () => vistaAlumnoAzar());
   ruta(/^\/herramientas\/azar$/, 'herramientas', query => vistaAzar(datos, query));
   ruta(/^\/herramientas\/datos$/, 'herramientas', () => vistaDatos(datos));
 

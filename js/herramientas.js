@@ -2,9 +2,18 @@
 // Los nombres del alumnado solo se guardan en este dispositivo (localStorage) y nunca se envían a ningún sitio.
 import { el } from './dom.js';
 import { icono } from './iconos.js';
+export { vistaEquipos, vistaAlumnoAzar } from './alumnado.js';
 import { leerEstado, estadoAParams, filtrar, panelFiltros } from './filtros.js';
 
 const enPagina = nodo => document.body.contains(nodo);
+const barajar = lista => {
+  const a = [...lista];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
 
 // ---------- Portada ----------
 export function vistaHerramientas() {
@@ -12,7 +21,8 @@ export function vistaHerramientas() {
     el('h2', {}, 'Herramientas'),
     el('div', { class: 'tarjetas tarjetas--dibujo' },
       el('a', { href: '#/herramientas/temporizador', class: 'herr--rojo' }, icono('cronometro', { tam: 44 }), 'Temporizador e intervalos'),
-      el('a', { href: '#/herramientas/equipos', class: 'herr--verde' }, icono('peto', { tam: 44 }), 'Equipos equilibrados'),
+      el('a', { href: '#/herramientas/equipos', class: 'herr--verde' }, icono('peto', { tam: 44 }), 'Equipos, faltas e indumentaria'),
+      el('a', { href: '#/herramientas/alumno-azar', class: 'herr--naranja' }, icono('silbato', { tam: 44 }), 'Alumno/a al azar'),
       el('a', { href: '#/herramientas/azar', class: 'herr--morado' }, icono('dado', { tam: 44 }), 'Juego al azar'),
       el('a', { href: '#/herramientas/datos', class: 'herr--azul' }, el('span', { class: 'tarjetas__emoji', 'aria-hidden': 'true' }, '💾'), 'Datos: exportar e importar juegos'),
     ));
@@ -253,198 +263,6 @@ export function vistaTemporizador() {
     configCuenta,
     configIntervalos,
     anuncio,
-  );
-  return raiz;
-}
-
-// ---------- Equipos ----------
-const CLAVE_LISTAS = 'eff.listasAlumnado';
-
-function leerListas() {
-  try {
-    const v = JSON.parse(localStorage.getItem(CLAVE_LISTAS) || '{}');
-    return v && typeof v === 'object' && !Array.isArray(v) ? v : {};
-  } catch { return {}; }
-}
-function guardarListas(listas) {
-  localStorage.setItem(CLAVE_LISTAS, JSON.stringify(listas));
-}
-
-// «A1 3» → { nombre: 'A1', nivel: 3 }. Sin número final, nivel null.
-export function leerAlumnado(texto) {
-  return String(texto || '').split(/\r?\n/).map(l => l.trim()).filter(Boolean).map(l => {
-    const m = l.match(/^(.*\S)\s+([123])$/);
-    return m ? { nombre: m[1], nivel: Number(m[2]) } : { nombre: l, nivel: null };
-  });
-}
-
-const barajar = lista => {
-  const a = [...lista];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-};
-
-// Reparto en serpentina: primero nivel 3, luego 2, luego 1 (barajados dentro de cada nivel), y los sin nivel al final.
-// Así los tamaños quedan iguales ±1 y la suma de niveles, equilibrada.
-export function hacerEquipos(alumnos, numEquipos) {
-  const k = Math.max(1, Math.min(numEquipos, alumnos.length || 1));
-  const orden = [3, 2, 1].flatMap(n => barajar(alumnos.filter(a => a.nivel === n)))
-    .concat(barajar(alumnos.filter(a => !a.nivel)));
-  const equipos = Array.from({ length: k }, () => []);
-  const turno = barajar([...Array(k).keys()]); // orden de equipos al azar, para que el 1 no sea siempre el más fuerte
-  orden.forEach((a, i) => {
-    const vuelta = Math.floor(i / k);
-    const pos = i % k;
-    equipos[turno[vuelta % 2 === 0 ? pos : k - 1 - pos]].push(a);
-  });
-  return equipos;
-}
-
-export function vistaEquipos() {
-  const raiz = el('section', { class: 'equipos' }, volverHerramientas(), el('h2', {}, 'Equipos equilibrados'));
-  let listas = leerListas();
-  const ausentes = new Set(); // solo de hoy: no se guarda
-
-  const texto = el('textarea', { id: 'eq-lista', rows: '8', spellcheck: 'false', autocomplete: 'off',
-    placeholder: 'Un alumno por línea. Nivel opcional al final:\nA.B. 3\nC.D. 2\nE.F. 1' });
-  const ayuda = el('p', { class: 'nota-campo' },
-    'Escribe iniciales, una por línea. Para equilibrar, añade al final el nivel: 1 (bajo), 2 (medio) o 3 (alto). Los nombres solo se guardan en este dispositivo.');
-
-  // Listas guardadas
-  const selector = el('select', { id: 'eq-guardadas' });
-  const nombreLista = el('input', { type: 'text', id: 'eq-nombre', placeholder: '6ºA', autocomplete: 'off' });
-  const guardar = el('button', { type: 'button', class: 'boton boton--secundario' }, 'Guardar lista');
-  const aviso = el('p', { class: 'nota-campo', 'aria-live': 'polite' });
-  const pintarSelector = () => {
-    const nombres = Object.keys(listas).sort((a, b) => a.localeCompare(b, 'es'));
-    selector.replaceChildren(el('option', { value: '' }, nombres.length ? 'Elige una lista…' : 'No hay listas guardadas'),
-      ...nombres.map(n => el('option', { value: n }, n)));
-    selector.disabled = !nombres.length;
-  };
-  selector.addEventListener('change', () => {
-    if (!selector.value) return;
-    texto.value = listas[selector.value] || '';
-    nombreLista.value = selector.value;
-    ausentes.clear();
-    pintarAlumnado();
-    resultado.replaceChildren();
-  });
-  guardar.addEventListener('click', () => {
-    const n = nombreLista.value.trim();
-    if (!n) { aviso.textContent = 'Pon un nombre a la lista (por ejemplo, 6ºA).'; nombreLista.focus(); return; }
-    if (!texto.value.trim()) { aviso.textContent = 'La lista está vacía.'; return; }
-    listas = { ...leerListas(), [n]: texto.value.trim() };
-    guardarListas(listas);
-    pintarSelector();
-    selector.value = n;
-    aviso.textContent = `Lista «${n}» guardada en este dispositivo.`;
-  });
-
-  // Asistencia de hoy
-  const listaAsistencia = el('ul', { class: 'asistencia' });
-  const resumenAsistencia = el('p', { class: 'contador' });
-  const todos = el('button', { type: 'button', class: 'boton boton--secundario' }, 'Todos presentes');
-  todos.addEventListener('click', () => { ausentes.clear(); pintarAlumnado(); });
-  const pintarAlumnado = () => {
-    const alumnos = leerAlumnado(texto.value);
-    const nombres = new Set(alumnos.map(a => a.nombre));
-    [...ausentes].forEach(n => { if (!nombres.has(n)) ausentes.delete(n); });
-    listaAsistencia.replaceChildren(...alumnos.map((a, i) => {
-      const id = `eq-falta-${i}`;
-      const caja = el('input', { type: 'checkbox', id, checked: ausentes.has(a.nombre) });
-      caja.addEventListener('change', () => {
-        if (caja.checked) ausentes.add(a.nombre); else ausentes.delete(a.nombre);
-        fila.classList.toggle('ausente', caja.checked);
-        pintarResumen(alumnos);
-      });
-      const fila = el('li', { class: ausentes.has(a.nombre) ? 'ausente' : '' },
-        caja,
-        el('label', { for: id },
-          el('span', { class: 'asistencia__nombre' }, a.nombre),
-          a.nivel ? el('span', { class: 'asistencia__nivel' }, `Nivel ${a.nivel}`) : null,
-          el('span', { class: 'asistencia__falta' }, 'Ha faltado')));
-      return fila;
-    }));
-    pintarResumen(alumnos);
-  };
-  const pintarResumen = alumnos => {
-    const presentes = alumnos.filter(a => !ausentes.has(a.nombre)).length;
-    resumenAsistencia.textContent = alumnos.length
-      ? `${presentes} presentes de ${alumnos.length}` : 'Pega la lista para marcar quién ha faltado.';
-    todos.hidden = ausentes.size === 0;
-  };
-  texto.addEventListener('input', pintarAlumnado);
-
-  // Hacer equipos
-  const numEquipos = el('select', { id: 'eq-num' }, [2, 3, 4, 5, 6, 7, 8].map(n => el('option', { value: String(n), selected: n === 4 }, `${n} equipos`)));
-  const hacer = el('button', { type: 'button', class: 'boton' }, 'Hacer equipos');
-  const resultado = el('div', { class: 'equipos__resultado', 'aria-live': 'polite' });
-  const generar = () => {
-    const presentes = leerAlumnado(texto.value).filter(a => !ausentes.has(a.nombre));
-    const k = Number(numEquipos.value);
-    if (presentes.length < 2) {
-      resultado.replaceChildren(el('p', { class: 'aviso' }, 'Hacen falta al menos 2 alumnos presentes.'));
-      return;
-    }
-    const equipos = hacerEquipos(presentes, k);
-    const conNivel = presentes.some(a => a.nivel);
-    const repetir = el('button', { type: 'button', class: 'boton' }, '↺ Repetir');
-    repetir.addEventListener('click', generar);
-    resultado.replaceChildren(
-      el('h3', {}, `${equipos.length} equipos · ${presentes.length} alumnos`),
-      el('div', { class: 'equipos__grid' }, equipos.map((eq, i) => el('section', { class: 'equipo' },
-        el('h4', {}, `Equipo ${i + 1}`),
-        el('p', { class: 'equipo__datos' }, [`${eq.length} alumnos`,
-          conNivel ? `nivel ${eq.reduce((s, a) => s + (a.nivel || 0), 0)}` : null].filter(Boolean).join(' · ')),
-        el('ul', {}, eq.map(a => el('li', {}, a.nombre)))))),
-      repetir,
-    );
-  };
-  hacer.addEventListener('click', generar);
-
-  // Borrar datos del alumnado, con confirmación dentro de la app
-  const borrar = el('button', { type: 'button', class: 'boton boton--peligro' }, 'Borrar datos del alumnado');
-  const confirmar = el('div', { class: 'aviso aviso--error', hidden: true, role: 'alertdialog', 'aria-labelledby': 'eq-conf-t' });
-  const si = el('button', { type: 'button', class: 'boton boton--peligro' }, 'Sí, borrar todo');
-  const no = el('button', { type: 'button', class: 'boton boton--secundario' }, 'Cancelar');
-  confirmar.append(el('p', { id: 'eq-conf-t' }, 'Se borrarán todas las listas guardadas en este dispositivo y la lista de pantalla. No se puede deshacer.'), si, no);
-  borrar.addEventListener('click', () => { confirmar.hidden = false; no.focus(); });
-  no.addEventListener('click', () => { confirmar.hidden = true; borrar.focus(); });
-  si.addEventListener('click', () => {
-    localStorage.removeItem(CLAVE_LISTAS);
-    listas = {};
-    texto.value = '';
-    nombreLista.value = '';
-    ausentes.clear();
-    pintarSelector();
-    pintarAlumnado();
-    resultado.replaceChildren();
-    confirmar.hidden = true;
-    aviso.textContent = 'Datos del alumnado borrados.';
-    borrar.focus();
-  });
-
-  pintarSelector();
-  pintarAlumnado();
-  raiz.append(
-    el('div', { class: 'campo' }, el('label', { for: 'eq-guardadas' }, 'Listas guardadas'), selector),
-    el('div', { class: 'campo' }, el('label', { for: 'eq-lista' }, 'Alumnado'), texto, ayuda),
-    el('div', { class: 'temp__fila' },
-      el('div', { class: 'campo' }, el('label', { for: 'eq-nombre' }, 'Nombre de la lista'), nombreLista),
-      el('div', { class: 'campo campo--boton' }, guardar)),
-    aviso,
-    el('h3', {}, 'Asistencia de hoy'),
-    el('p', { class: 'nota-campo' }, 'Marca «Ha faltado» para dejar a ese alumno fuera de los equipos. Las faltas no se guardan.'),
-    el('div', { class: 'resumen' }, resumenAsistencia, todos),
-    listaAsistencia,
-    el('div', { class: 'temp__fila' },
-      el('div', { class: 'campo' }, el('label', { for: 'eq-num' }, 'Número de equipos'), numEquipos),
-      el('div', { class: 'campo campo--boton' }, hacer)),
-    resultado,
-    el('div', { class: 'zona-borrar' }, borrar, confirmar),
   );
   return raiz;
 }
