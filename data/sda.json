@@ -37,6 +37,53 @@
     "archivo_origen": "SDA 1. El arte del equilibrio (2).pdf"
   },
   {
+    "id": "sda-navidad",
+    "titulo": "Operación Trineo",
+    "cursos": [
+      6
+    ],
+    "trimestre": 1,
+    "temporalizacion": "3 sesiones en diciembre",
+    "num_sesiones": 3,
+    "criterios_evaluacion": [
+      {
+        "codigo": "6.3.1",
+        "texto": "Participar con esfuerzo y autorregulación, gestionando sus emociones con asertividad."
+      },
+      {
+        "codigo": "6.4.1",
+        "texto": "Participar en juegos motores de diversas culturas, reconociendo su valor cultural y su potencial para relacionarnos con personas de orígenes diferentes."
+      }
+    ],
+    "metodologia": "Gamificación navideña. Aprendizaje cooperativo y por descubrimiento.",
+    "producto_final": "",
+    "recursos": [
+      {
+        "tipo": "plan_lector",
+        "titulo": "Mensaje del Polo Norte",
+        "url": "",
+        "sesion": 1,
+        "descripcion": "Carta de Papá Noel: el Grinch ha congelado el taller y el trineo necesita 3 llaves para despegar. Pactamos el «Código Elfo»: esfuerzo, calma y ánimo."
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "El robo del Grinch",
+        "url": "",
+        "sesion": 2,
+        "descripcion": "El Grinch ha escondido los regalos por la pista. Cada equipo de elfos recibe su saco (aro). Reto del día en el Código Elfo: saber perder sin protestar."
+      },
+      {
+        "tipo": "plan_lector",
+        "titulo": "La pista a oscuras",
+        "url": "",
+        "sesion": 3,
+        "descripcion": "El Grinch ha apagado las luces de la pista de despegue. Para que el trineo salga, los elfos deben encenderlas y superar las pruebas de los Reyes Magos."
+      }
+    ],
+    "descripcion": "Temática: la Navidad · Saberes: juegos navideños y del mundo, gestión emocional. Misiones: sesión 1 «Despertar a los renos», sesión 2 «Rescatar los regalos», sesión 3 «¡Despegue!».",
+    "archivo_origen": "SDA Navidad · Operación Trineo 6.o EF 1.pdf"
+  },
+  {
     "id": "sda4",
     "titulo": "¡Conquistando el Monte Everest!",
     "cursos": [

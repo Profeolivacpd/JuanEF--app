@@ -1,3 +1,35 @@
+# Informe de importación – SDA Navidad «Operación Trineo»
+
+Fuente: «SDA Navidad · Operación Trineo 6.o EF 1.pdf» (3 páginas, una por sesión). Fecha: 22/12/2026.
+Mismos criterios que en las SDA 1, 4 y 5. Todos los juegos: `origen: "propia"`, `revisado: false`, tipo `motor`, curso 6º.
+Los informes anteriores siguen más abajo.
+
+## Resultado
+- 3 sesiones, 19 juegos: activación 3 · aplicación 12 · conclusión 4. Los 19 tienen vídeo de Instagram (enlaces de la ficha). 16 tienen reglas.
+- Recursos: 3 de plan lector (las motivaciones). Criterios: 6.3.1 y 6.4.1, con el texto resumido de la ficha.
+- Id provisional: `sda-navidad` (juegos `sda-navidad-01` a `-19`).
+
+## Lo que tienes que decidir
+1. **Id y número de la SDA.** La ficha no dice qué número de SDA es. He usado `sda-navidad`.
+2. **Motivaciones** (Mensaje del Polo Norte, El robo del Grinch, La pista a oscuras): son relatos, no juegos motores. Están como recursos de plan lector de su sesión.
+3. **Mismo vídeo en dos juegos:** Estatuas navideñas y Luz roja de Rodolfo (sesión 1) enlazan al mismo Instagram (Dgid3V9ETa6). Uno de los dos puede ser un error.
+4. **Sesión 1, El árbol de Navidad:** la tarjeta añade «Termómetro de emociones y, si se cumplió el Código Elfo, Llave de la Energía», que parece del cierre. Lo he dejado fuera del juego, igual que «Ronda de ánimos… Llave de los Regalos» (sesión 2) y «Coevaluación y Llave de la Estrella» (sesión 3): son reflexión sin enlace.
+5. **Sesión 3, conclusión:** hay dos actividades, ¡Jo, jo, jo! y el reto final de baile en fila con aros. Están como dos juegos. Los gestos de ¡Jo, jo, jo! (de Notas) están en sus reglas.
+6. **Trimestre:** diciembre → 1.er trimestre.
+7. **No importado** (no hay campo en el modelo): instrumentos de evaluación (lista de control de autorregulación, observación directa, termómetro de emociones, ronda de ánimos, coevaluación, rúbrica y pasaporte navideño). Las misiones de cada sesión están en la descripción de la SDA.
+
+## Campos vacíos
+- Espacio (19), variantes (19), alumnos_min/max, adaptaciones NEAE e imagen_ficha.
+- Organización vacía en 2 (Estatuas navideñas y El Rey Mago). Material vacío en 3 (Papá Noel busca renos, Luz roja de Rodolfo, ¡Jo, jo, jo!).
+- La organización y el material se han sacado del propio texto del juego y de los Recursos de cada sesión.
+
+## Juegos detectados (todos con ▶ Instagram)
+**Sesión 1** (Misión «Despertar a los renos»): Pilla-regalos · Act. — Papá Noel busca renos · Apl. — El árbol de Navidad · Apl. — Estatuas navideñas · Apl. — Encender las luces · Apl. — Luz roja de Rodolfo · Concl.
+**Sesión 2** (Misión «Rescatar los regalos»): Protege el árbol del Grinch · Act. — Guerra de bolas de nieve · Apl. — Muñeco de nieve exprés · Apl. — Esquí alpino · Apl. — Carrera de trineos · Apl. — Construir el iglú · Concl.
+**Sesión 3** (Misión «¡Despegue!»): Completar las luces · Act. — Derriba la estrella · Apl. — El Rey Mago · Apl. — Abetos locos · Apl. — La gran bola de nieve · Apl. — ¡Jo, jo, jo! · Concl. — Reto final: baile en fila con aros · Concl.
+
+---
+
 # Informe de importación – SDA 4 y SDA 5
 
 Fuente: hoja «Catálogo de juegos de las SDA de EF» y su pestaña «Resolución de dudas». Fecha: 18/12/2026.

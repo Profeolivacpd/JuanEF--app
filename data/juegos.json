@@ -4476,5 +4476,694 @@
     "imagen_ficha": "",
     "origen": "propia",
     "revisado": false
+  },
+  {
+    "id": "sda-navidad-01",
+    "nombre": "Pilla-regalos",
+    "sda_id": "sda-navidad",
+    "sesion": 1,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "churros"
+    ],
+    "organizacion": "2-3 Grinch con churro pillan",
+    "desarrollo": "2-3 Grinch con churro pillan. El pillado se convierte en regalo: sentado, piernas cruzadas y manos de lazo sobre la cabeza. Un compañero lo «abre» y queda libre.",
+    "reglas": [
+      "El pillado se convierte en regalo: sentado, piernas cruzadas y manos de lazo sobre la cabeza.",
+      "Un compañero lo «abre» y queda libre."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DSQMfy7iNjr/",
+        "titulo": "Pilla-regalos",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-02",
+    "nombre": "Papá Noel busca renos",
+    "sda_id": "sda-navidad",
+    "sesion": 1,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "1-2 Papá Noel pillan",
+    "desarrollo": "1-2 Papá Noel pillan. El reno pillado se engancha detrás con las manos en los hombros y el trineo crece. Con 5 renos se suelta y salen nuevos Papá Noel.",
+    "reglas": [
+      "El reno pillado se engancha detrás con las manos en los hombros y el trineo crece.",
+      "Con 5 renos se suelta y salen nuevos Papá Noel."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/Dg2jp_qo21s/",
+        "titulo": "Papá Noel busca renos",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-03",
+    "nombre": "El árbol de Navidad",
+    "sda_id": "sda-navidad",
+    "sesion": 1,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "conos",
+      "saquitos"
+    ],
+    "organizacion": "Relevos",
+    "desarrollo": "Decorar el árbol: relevos para adornar a un compañero-árbol con aros, conos y saquitos.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DRxT7BiCMwc/",
+        "titulo": "El árbol de Navidad",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-04",
+    "nombre": "Estatuas navideñas",
+    "sda_id": "sda-navidad",
+    "sesion": 1,
+    "fase": "aplicacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "villancicos (música)"
+    ],
+    "organizacion": "",
+    "desarrollo": "Suena un villancico y todos bailan. Al parar, el profe dice una figura (árbol, reno, muñeco de nieve, estrella) y todos quedan en estatua. ¿Quién aguanta sin moverse?",
+    "reglas": [
+      "Suena un villancico y todos bailan.",
+      "Al parar, el profe dice una figura (árbol, reno, muñeco de nieve, estrella) y todos quedan en estatua."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/Dgid3V9ETa6/",
+        "titulo": "Estatuas navideñas",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-05",
+    "nombre": "Encender las luces",
+    "sda_id": "sda-navidad",
+    "sesion": 1,
+    "fase": "aplicacion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "saquitos",
+      "conos"
+    ],
+    "organizacion": "Parejas con un saquito y 6 conos tumbados",
+    "desarrollo": "Parejas con un saquito y 6 conos tumbados. Por turnos, deslizar el saquito hasta meterlo en un cono; si entra, la luz se enciende (cono de pie). ¿Encendéis las 6 a tiempo?",
+    "reglas": [
+      "Por turnos, deslizar el saquito hasta meterlo en un cono; si entra, la luz se enciende (cono de pie)."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DRsJ3PJCF8W/",
+        "titulo": "Encender las luces",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-06",
+    "nombre": "Luz roja de Rodolfo",
+    "sda_id": "sda-navidad",
+    "sesion": 1,
+    "fase": "conclusion",
+    "orden": 6,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "Rodolfo, de espaldas al fondo; el resto avanza desde la salida",
+    "desarrollo": "Rodolfo, de espaldas al fondo; el resto avanza desde la salida. Al girarse grita «¡Nariz roja!» y todos estatuas. Quien se mueve vuelve a la salida; quien le toca, es el nuevo Rodolfo.",
+    "reglas": [
+      "Al girarse grita «¡Nariz roja!» y todos estatuas.",
+      "Quien se mueve vuelve a la salida.",
+      "Quien le toca, es el nuevo Rodolfo."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/Dgid3V9ETa6/",
+        "titulo": "Luz roja de Rodolfo",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-07",
+    "nombre": "Protege el árbol del Grinch",
+    "sda_id": "sda-navidad",
+    "sesion": 2,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "conos"
+    ],
+    "organizacion": "Parejas",
+    "desarrollo": "Parejas. Uno es el árbol, dentro de su aro con conos-regalo alrededor; el otro es Grinch y roba regalos de otros árboles de uno en uno. Si un árbol te pilla, devuelves el regalo.",
+    "reglas": [
+      "El otro es Grinch y roba regalos de otros árboles de uno en uno.",
+      "Si un árbol te pilla, devuelves el regalo."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DgsiFlRvPXV/",
+        "titulo": "Protege el árbol del Grinch",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-08",
+    "nombre": "Guerra de bolas de nieve",
+    "sda_id": "sda-navidad",
+    "sesion": 2,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "pelotas blandas"
+    ],
+    "organizacion": "4 equipos en 4 cuadrantes con 4 pelotas blandas",
+    "desarrollo": "4 equipos en 4 cuadrantes con 4 pelotas blandas. Se lanza bajo a cualquier campo rival. Si te dan, te sientas fuera; si atrapas al vuelo, vuelve todo tu equipo. Gana el último en pie.",
+    "reglas": [
+      "Se lanza bajo a cualquier campo rival.",
+      "Si te dan, te sientas fuera.",
+      "Si atrapas al vuelo, vuelve todo tu equipo.",
+      "Gana el último en pie."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DgvM3YAolO9/",
+        "titulo": "Guerra de bolas de nieve",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-09",
+    "nombre": "Muñeco de nieve exprés",
+    "sda_id": "sda-navidad",
+    "sesion": 2,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "churros",
+      "saquitos",
+      "cono naranja"
+    ],
+    "organizacion": "Relevos por equipos",
+    "desarrollo": "Relevos por equipos: cada corredor trae una pieza y montan el muñeco por orden: base, brazos (churros), ojos (saquitos), botones, nariz (cono naranja) y gorro. ¿Quién lo acaba antes y mejor?",
+    "reglas": [
+      "Cada corredor trae una pieza y montan el muñeco por orden: base, brazos (churros), ojos (saquitos), botones, nariz (cono naranja) y gorro."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DR-Q9owiOAb/",
+        "titulo": "Muñeco de nieve exprés",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-10",
+    "nombre": "Esquí alpino",
+    "sda_id": "sda-navidad",
+    "sesion": 2,
+    "fase": "aplicacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "churros"
+    ],
+    "organizacion": "Relevos por equipos",
+    "desarrollo": "Prueba de baches: recorrer un circuito de aros saltando a pies juntos en zigzag, con churros como bastones. Relevos por equipos; gana quien termine antes sin pisar fuera.",
+    "reglas": [
+      "Recorrer un circuito de aros saltando a pies juntos en zigzag, con churros como bastones.",
+      "Gana quien termine antes sin pisar fuera."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DUtAXHFkYG-/",
+        "titulo": "Esquí alpino",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-11",
+    "nombre": "Carrera de trineos",
+    "sda_id": "sda-navidad",
+    "sesion": 2,
+    "fase": "aplicacion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "colchonetas",
+      "conos"
+    ],
+    "organizacion": "Tríos",
+    "desarrollo": "Por tríos: uno va sentado o de rodillas en la colchoneta (trineo) y dos renos la empujan hasta el cono y vuelta. Rotan los papeles. Nunca tirarse en plancha; calles separadas.",
+    "reglas": [
+      "Uno va sentado o de rodillas en la colchoneta (trineo) y dos renos la empujan hasta el cono y vuelta.",
+      "Rotan los papeles.",
+      "Nunca tirarse en plancha; calles separadas."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DUA4HvsE2ew/",
+        "titulo": "Carrera de trineos",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-12",
+    "nombre": "Construir el iglú",
+    "sda_id": "sda-navidad",
+    "sesion": 2,
+    "fase": "conclusion",
+    "orden": 6,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "conos"
+    ],
+    "organizacion": "Cada equipo",
+    "desarrollo": "Cada equipo monta un iglú con 6 aros y lo lleva sin que se caiga hasta el cono.",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DRfUxKaCKxF/",
+        "titulo": "Construir el iglú",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-13",
+    "nombre": "Completar las luces",
+    "sda_id": "sda-navidad",
+    "sesion": 3,
+    "fase": "activacion",
+    "orden": 1,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "conos"
+    ],
+    "organizacion": "Relevos por equipos",
+    "desarrollo": "Relevos. Cada equipo tiene una fila de aros con conos tumbados. Por turnos, corre y, solo con el pie, pone de pie un cono (enciende una luz) y vuelve. Gana quien las encienda todas.",
+    "reglas": [
+      "Por turnos, corre y, solo con el pie, pone de pie un cono (enciende una luz) y vuelve.",
+      "Gana quien las encienda todas."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DT8G3kCjDZd/",
+        "titulo": "Completar las luces",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-14",
+    "nombre": "Derriba la estrella",
+    "sda_id": "sda-navidad",
+    "sesion": 3,
+    "fase": "aplicacion",
+    "orden": 2,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "bolo",
+      "discos de espuma"
+    ],
+    "organizacion": "Grupos de 4",
+    "desarrollo": "Un bolo (la estrella) en el centro de un círculo. Grupos de 4 lanzan discos de espuma desde fuera, recogen el suyo y repiten. Quien la derriba suma. Nadie entra mientras otro lanza.",
+    "reglas": [
+      "Grupos de 4 lanzan discos de espuma desde fuera, recogen el suyo y repiten.",
+      "Quien la derriba suma.",
+      "Nadie entra mientras otro lanza."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DXhCHrcAjfE/",
+        "titulo": "Derriba la estrella",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-15",
+    "nombre": "El Rey Mago",
+    "sda_id": "sda-navidad",
+    "sesion": 3,
+    "fase": "aplicacion",
+    "orden": 3,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "balones",
+      "neumático"
+    ],
+    "organizacion": "",
+    "desarrollo": "Los lanzadores pillan con balón a los pajes. Solo el Rey Mago puede salvarlos saltando sobre sus pies, pero fuera de su trono (neumático) puede ser cazado. Acaba si cae el Rey o todos los pajes.",
+    "reglas": [
+      "Los lanzadores pillan con balón a los pajes.",
+      "Solo el Rey Mago puede salvarlos saltando sobre sus pies, pero fuera de su trono (neumático) puede ser cazado.",
+      "Acaba si cae el Rey o todos los pajes."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DgYOHHUt2EM/",
+        "titulo": "El Rey Mago",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-16",
+    "nombre": "Abetos locos",
+    "sda_id": "sda-navidad",
+    "sesion": 3,
+    "fase": "aplicacion",
+    "orden": 4,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos"
+    ],
+    "organizacion": "Tríos",
+    "desarrollo": "Por tríos. Uno lanza el cono (abeto) rodando a la altura de las rodillas: si cae de pie, el trío avanza hasta él; si no, lanza el siguiente. Gana el primer trío que cruza la meta.",
+    "reglas": [
+      "Si cae de pie, el trío avanza hasta él; si no, lanza el siguiente.",
+      "Gana el primer trío que cruza la meta."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DWZvlrBDUzb/",
+        "titulo": "Abetos locos",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-17",
+    "nombre": "La gran bola de nieve",
+    "sda_id": "sda-navidad",
+    "sesion": 3,
+    "fase": "aplicacion",
+    "orden": 5,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "conos",
+      "banco",
+      "balón gigante"
+    ],
+    "organizacion": "Dos filas en zigzag a lo largo de un pasillo",
+    "desarrollo": "Dos filas en zigzag a lo largo de un pasillo con conos y un banco. Se pasan el balón gigante de un lado a otro; quien pasa corre al final de su fila para seguir la cadena hasta la meta.",
+    "reglas": [
+      "Se pasan el balón gigante de un lado a otro.",
+      "Quien pasa corre al final de su fila para seguir la cadena hasta la meta."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DO-tEOSiGOi/",
+        "titulo": "La gran bola de nieve",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-18",
+    "nombre": "¡Jo, jo, jo!",
+    "sda_id": "sda-navidad",
+    "sesion": 3,
+    "fase": "conclusion",
+    "orden": 6,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [],
+    "organizacion": "Parejas",
+    "desarrollo": "Por parejas, al tercer «jo» los dos hacen un gesto: estrella, regalo, reno o trineo. Si coinciden, punto para quien lidera.",
+    "reglas": [
+      "Gestos: estrella (brazos arriba), regalo (caja abajo), reno (cuernos), trineo (riendas).",
+      "Al tercer «jo» los dos hacen un gesto.",
+      "Si coinciden, punto para quien lidera."
+    ],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/Df9gdipSbPX/",
+        "titulo": "¡Jo, jo, jo!",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
+  },
+  {
+    "id": "sda-navidad-19",
+    "nombre": "Reto final: baile en fila con aros",
+    "sda_id": "sda-navidad",
+    "sesion": 3,
+    "fase": "conclusion",
+    "orden": 7,
+    "cursos": [
+      6
+    ],
+    "tipo": "motor",
+    "espacio": "",
+    "alumnos_min": null,
+    "alumnos_max": null,
+    "material": [
+      "aros",
+      "audio («Jingle Bell Rock»)"
+    ],
+    "organizacion": "Baile en fila",
+    "desarrollo": "Reto final: baile en fila con aros al ritmo de «Jingle Bell Rock».",
+    "reglas": [],
+    "variantes": [],
+    "adaptaciones_neae": "",
+    "videos": [
+      {
+        "url": "https://www.instagram.com/p/DgiQE1MtW-T/",
+        "titulo": "Reto final: baile en fila con aros",
+        "plataforma": "instagram"
+      }
+    ],
+    "imagen_ficha": "",
+    "origen": "propia",
+    "revisado": false
   }
 ]
