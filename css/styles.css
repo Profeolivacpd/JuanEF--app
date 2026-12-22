@@ -292,6 +292,7 @@ body[data-vista="proyectar"] main { padding: 0; max-width: none; }
   padding: max(.5rem, env(safe-area-inset-top)) clamp(.75rem, 2vw, 2rem) max(.5rem, env(safe-area-inset-bottom));
 }
 .proy a { color: var(--p-acento); }
+.proy a.boton:not(.boton--secundario) { color: var(--primario-texto); }
 .proy__barra { display: flex; align-items: center; justify-content: space-between; gap: .5rem; flex-wrap: wrap; }
 .proy__contexto { margin: 0; font-weight: 700; color: var(--p-acento); font-size: clamp(.9rem, 1.6vw, 1.4rem); }
 .proy__acciones { display: flex; gap: .5rem; }
@@ -795,4 +796,61 @@ th.ce--marcado { background: var(--fase-activacion-claro) !important; box-shadow
 @media (prefers-color-scheme: dark) {
   .barra a { color: var(--c-osc); }
   .barra a[aria-current="page"] { background: var(--c); color: #fff; }
+}
+
+/* PIN de Evaluación */
+.pin { max-width: 22rem; margin: 0 auto; text-align: center; outline: none; }
+.pin h3 { margin: .5rem 0; }
+.pin__puntos { font-size: 2rem; letter-spacing: .5rem; min-height: 2.6rem; margin: .5rem 0; font-weight: 700; }
+.pin__error { color: #b00020; font-weight: 700; min-height: 1.4em; margin: .25rem 0; }
+.pin__teclado { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin: .5rem 0 1rem; }
+.pin__tecla { min-height: 64px; font: inherit; font-size: 1.6rem; font-weight: 700; border: 2px solid var(--borde); border-radius: 12px;
+  background: var(--superficie); color: var(--texto); cursor: pointer; }
+.pin__tecla--ok { background: var(--primario); color: var(--primario-texto); border-color: var(--primario); }
+.pin__tecla:disabled { opacity: .45; cursor: not-allowed; }
+.pin .campo { text-align: left; }
+.pin .botones-fila { justify-content: center; }
+.pin + .boton, .pin > .boton { margin-top: .5rem; }
+.pin__gestion { margin: 0 0 1rem; }
+.pin__panel .pin { max-width: none; }
+@media (prefers-color-scheme: dark) { .pin__error { color: #ff8a80; } }
+
+/* Evaluar un criterio a toda la clase */
+.eval-rapida__tarjeta { border: 2px solid var(--borde); border-radius: 14px; padding: 1rem; background: var(--superficie); text-align: center; }
+.eval-rapida__contador { margin: 0; font-weight: 700; color: var(--texto-suave); }
+.eval-rapida__alumno { margin: .25rem 0; font-size: clamp(2rem, 9vw, 3rem); font-weight: 800; line-height: 1.1; overflow-wrap: anywhere; }
+.eval-rapida__media { margin: .25rem 0 .75rem; font-weight: 700; }
+.eval-rapida__teclas { display: grid; grid-template-columns: repeat(5, 1fr); gap: .5rem; margin: .5rem 0; }
+.eval-rapida__nota { min-height: 64px; font: inherit; font-size: 1.5rem; font-weight: 800; border: 2px solid var(--borde); border-radius: 12px;
+  background: var(--fondo); color: var(--texto); cursor: pointer; }
+.eval-rapida__nota:disabled { opacity: .35; cursor: not-allowed; }
+.eval-rapida__fila { display: flex; align-items: center; justify-content: center; gap: .75rem; margin: .5rem 0 1rem; }
+.eval-rapida__medio { min-width: 64px; min-height: 48px; font: inherit; font-size: 1.3rem; font-weight: 800; border: 2px solid var(--borde); border-radius: 10px;
+  background: var(--fondo); color: var(--texto); cursor: pointer; }
+.eval-rapida__medio[aria-pressed="true"] { background: var(--primario); color: var(--primario-texto); border-color: var(--primario); }
+.eval-rapida .botones-fila { justify-content: center; }
+.eval-rapida__fin .botones-fila { justify-content: flex-start; }
+
+/* Valoración de juegos */
+.valoracion { margin-top: 1.5rem; padding-top: 1rem; border-top: 2px solid var(--borde); }
+.valor { min-height: 48px; padding: .3rem 1rem; font: inherit; font-weight: 700; border: 2px solid var(--borde); border-radius: 10px;
+  background: var(--fondo); color: var(--texto); cursor: pointer; }
+.valor--si[aria-pressed="true"] { background: #a9e2b4; color: #0d3d17; border-color: #1b6b2a; }
+.valor--no[aria-pressed="true"] { background: #f8c9c4; color: #5c0f08; border-color: #8f1c10; }
+.valor__historial { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .3rem; }
+.valor__historial li { display: flex; align-items: center; gap: .6rem; min-height: 48px; padding: 0 .3rem; border: 1px solid var(--borde); border-radius: 8px; }
+.valor__historial li.nota-campo { border: 0; }
+.valor__datos { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.valor__icono { font-size: 1.4rem; }
+.valor__historial .alumnado__quitar.boton--peligro { background: #b00020; color: #fff; padding: 0 .6rem; }
+.icono-valor { flex: none; font-size: 1.05rem; margin-left: .35rem; }
+.proy__centro { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+.proy__valorar { display: flex; gap: .5rem; }
+.proy__valor { min-width: 48px; min-height: 48px; font-size: 1.4rem; border: 2px solid var(--p-suave); border-radius: 10px; background: var(--p-sup); color: var(--p-texto); cursor: pointer; }
+.proy__valor[aria-pressed="true"] { background: var(--p-acento); color: #000; border-color: var(--p-acento); }
+.proy__final { display: flex; justify-content: center; padding-top: .5rem; }
+.proy__final .boton { margin: 0; min-height: 48px; }
+@media (prefers-color-scheme: dark) {
+  .valor--si[aria-pressed="true"] { background: #1d4a26; color: #fff; border-color: #8fd49c; }
+  .valor--no[aria-pressed="true"] { background: #5c1a12; color: #fff; border-color: #ff8a80; }
 }

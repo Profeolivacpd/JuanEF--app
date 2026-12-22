@@ -4,12 +4,14 @@ import { el } from './dom.js';
 import { leerListas, hoyISO } from './alumnado.js';
 import { leerNotas, guardarNotas, CLAVE_COPIA } from './notas.js';
 import { leerFavoritos, sumarFavoritos } from './favoritos.js';
+import { leerValoraciones, sumarValoraciones } from './valoraciones.js';
+import { gestionPin } from './pin.js';
 
 const memoria = { lista: '', sda: '' };
 const SIN_SDA = 'sin';
 
-const formato = n => n.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-const media = notas => (notas.length ? Math.round((notas.reduce((s, n) => s + Number(n.nota), 0) / notas.length) * 10) / 10 : null);
+export const formato = n => n.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+export const media = notas => (notas.length ? Math.round((notas.reduce((s, n) => s + Number(n.nota), 0) / notas.length) * 10) / 10 : null);
 // Tramos de color (el número se ve siempre): <5 rojo, 5–<7 amarillo, 7–<9 azul, ≥9 verde.
 // El color sale del valor ya redondeado que se ve (4,96 se ve «5,0» → amarillo).
 export const tramo = valor => { if (valor === null) return 'pendiente'; const v = Math.round(valor * 10) / 10; return v < 5 ? 'rojo' : v < 7 ? 'amarillo' : v < 9 ? 'azul' : 'verde'; };
@@ -40,8 +42,8 @@ export function cePorSda(sdas) {
 
 const diasDesde = iso => Math.floor((new Date(`${hoyISO()}T12:00:00`) - new Date(`${iso}T12:00:00`)) / 86400000);
 
-export function vistaEvaluacion({ criterios, sdas }) {
-  const raiz = el('section', { class: 'evaluacion' }, el('h2', {}, 'Evaluación'));
+export function vistaEvaluacion({ criterios, sdas }, repintar = () => {}) {
+  const raiz = el('section', { class: 'evaluacion' }, el('h2', {}, 'Evaluación'), gestionPin(repintar));
   const competencias = Array.isArray(criterios?.competencias) ? criterios.competencias : [];
   const ces = competencias.flatMap(c => (c.criterios || []).map(ce => ({ ...ce, competencia: c.codigo })));
   if (!ces.length) {
@@ -209,7 +211,7 @@ export function vistaEvaluacion({ criterios, sdas }) {
 
   const exportarCopia = el('button', { type: 'button', class: 'boton' }, 'Exportar copia de seguridad');
   exportarCopia.addEventListener('click', () => {
-    const copia = { tipo: 'eff-copia-evaluacion', fecha: hoyISO(), listas: leerListas(), notas: leerNotas(), favoritos: leerFavoritos() };
+    const copia = { tipo: 'eff-copia-evaluacion', fecha: hoyISO(), listas: leerListas(), notas: leerNotas(), favoritos: leerFavoritos(), valoraciones: leerValoraciones() };
     descargar(`copia-evaluacion-${hoyISO()}.json`, JSON.stringify(copia, null, 2), 'application/json');
     localStorage.setItem(CLAVE_COPIA, hoyISO());
     aviso.textContent = 'Copia guardada en Descargas. Guárdala en tu Drive o en un pendrive.';
@@ -237,7 +239,10 @@ export function vistaEvaluacion({ criterios, sdas }) {
       localStorage.setItem('eff.listasAlumnado', JSON.stringify(ls));
       listas = leerListas();
       const favNuevos = sumarFavoritos(v.favoritos);
-      aviso.textContent = `Copia importada: ${nuevas.length} notas nuevas${favNuevos ? ` y ${favNuevos} ${favNuevos === 1 ? 'favorito nuevo' : 'favoritos nuevos'}` : ''}.`;
+      const valNuevas = sumarValoraciones(v.valoraciones);
+      const extras = [favNuevos ? `${favNuevos} ${favNuevos === 1 ? 'favorito nuevo' : 'favoritos nuevos'}` : null,
+        valNuevas ? `${valNuevas} ${valNuevas === 1 ? 'valoración nueva' : 'valoraciones nuevas'}` : null].filter(Boolean);
+      aviso.textContent = `Copia importada: ${nuevas.length} notas nuevas${extras.length ? `, ${extras.join(' y ')}` : ''}.`;
       pintar();
     } catch {
       aviso.textContent = 'Ese archivo no es una copia de evaluación de esta app.';
@@ -273,6 +278,7 @@ export function vistaEvaluacion({ criterios, sdas }) {
       el('div', { class: 'campo' }, el('label', { for: 'ev-lista' }, 'Clase'), selLista),
       el('div', { class: 'campo' }, el('label', { for: 'ev-sda' }, 'Marcar CE de'), selSda)),
     resumen,
+    el('div', { class: 'botones-fila' }, el('a', { class: 'boton', href: `#/evaluacion/rapida?lista=${encodeURIComponent(memoria.lista)}` }, '⚡ Evaluar un criterio a toda la clase')),
     el('p', { class: 'nota-campo' }, 'Toca una casilla para añadir o ver notas. Toca el código para leer el criterio. Cada casilla es la media aritmética de sus notas.'),
     leyenda, detalleCe, zonaTabla, aviso,
     el('div', { class: 'botones-fila' }, exportarCsv, exportarCopia,

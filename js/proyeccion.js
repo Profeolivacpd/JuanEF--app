@@ -4,6 +4,8 @@ import { el } from './dom.js';
 import { FASES } from './juegos.js';
 import { hashAnterior } from './router.js';
 import { icono, ICONO_FASE } from './iconos.js';
+import { botonesProyeccion } from './valoraciones.js';
+import { enlaceEvaluar } from './sda.js';
 
 // Etiqueta de fase con su color y su dibujo.
 const etiquetaFase = f => (nombreFase[f] ? el('span', { class: `proy__fase fase--${f}` }, icono(ICONO_FASE[f], { tam: 26 }), nombreFase[f]) : null);
@@ -214,6 +216,9 @@ export function vistaProyeccion({ juegos, sdas }, id, params) {
   const siguiente = el('button', { type: 'button', class: 'proy__nav', 'aria-label': 'Siguiente' }, '›');
   const pantalla = el('button', { type: 'button', class: 'proy__btn' }, '⛶ Pantalla completa');
   const salir = el('a', { class: 'proy__btn', href: salirA }, '✕ Salir');
+  const zonaValorar = el('div', { class: 'proy__zona-valorar' });
+  // En la última diapositiva: evaluar la sesión (o la SDA) sin salir a buscarla.
+  const evaluar = el('a', { class: 'boton proy__evaluar', href: enlaceEvaluar(sda.id, sesionSola) }, '✓ Evaluar esta sesión');
 
   const pintar = () => {
     const d = diapos[actual];
@@ -221,8 +226,10 @@ export function vistaProyeccion({ juegos, sdas }, id, params) {
     contexto.replaceChildren(...(d.tipo === 'juego'
       ? [`${tituloSesion(d.ses)} · `, etiquetaFase(d.j.fase), ` · ${d.n}/${d.total}`].filter(Boolean)
       : [d.tipo === 'recursos' ? `${tituloSesion(d.ses)} · Recursos` : (sda.titulo || '')]));
-    escenario.replaceChildren(d.tipo === 'portada' ? diapoPortada(d, sda)
-      : d.tipo === 'recursos' ? diapoRecursos(d) : diapoJuego(d, f => pendientes.push(f)));
+    escenario.replaceChildren(...[d.tipo === 'portada' ? diapoPortada(d, sda)
+      : d.tipo === 'recursos' ? diapoRecursos(d) : diapoJuego(d, f => pendientes.push(f)),
+    actual === diapos.length - 1 ? el('div', { class: 'proy__final' }, evaluar) : null].filter(Boolean));
+    zonaValorar.replaceChildren(...(d.tipo === 'juego' ? [botonesProyeccion(d.j)] : []));
     contador.textContent = `${actual + 1} / ${diapos.length}`;
     anterior.disabled = actual === 0;
     siguiente.disabled = actual === diapos.length - 1;
@@ -288,7 +295,7 @@ export function vistaProyeccion({ juegos, sdas }, id, params) {
   raiz.append(
     el('div', { class: 'proy__barra' }, contexto, el('div', { class: 'proy__acciones' }, pantalla, salir)),
     escenario,
-    el('div', { class: 'proy__pie' }, anterior, contador, siguiente),
+    el('div', { class: 'proy__pie' }, anterior, el('div', { class: 'proy__centro' }, contador, zonaValorar), siguiente),
   );
   pintar();
   return raiz;

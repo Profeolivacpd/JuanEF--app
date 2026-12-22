@@ -4,6 +4,7 @@ import { leerEstado, estadoAParams, hayFiltros, filtrar, panelFiltros } from './
 import { hashAnterior } from './router.js';
 import { icono, ICONO_FASE, iconoDeMaterial, iconosSda } from './iconos.js';
 import { botonFavorito, leerFavoritos } from './favoritos.js';
+import { apartadoValoracion, ultimas, ICONO_VALOR, TEXTO_VALOR } from './valoraciones.js';
 
 export const FASES = [
   ['motivacion', 'Motivación'],
@@ -46,10 +47,12 @@ function agruparPor(lista, clave) {
 }
 
 function enlaceJuego(j) {
+  const v = ultimas().get(j.id);
   return el('li', { class: 'lista__fila' },
     el('a', { href: `#/juego/${encodeURIComponent(j.id)}` },
       el('span', {}, j.nombre || '(sin nombre)'),
       tieneVideoReal(j) ? el('span', { class: 'icono-video', 'aria-label': 'Tiene vídeo', role: 'img' }, '▶') : null,
+      v ? el('span', { class: `icono-valor icono-valor--${v}`, role: 'img', 'aria-label': `Última valoración: ${TEXTO_VALOR[v].toLowerCase()}` }, ICONO_VALOR[v]) : null,
     ),
     botonFavorito(j),
   );
@@ -222,6 +225,7 @@ export function vistaFicha({ juegos, sdas }, id) {
       j.videos.filter(v => urlSegura(v.url)).map(v =>
         el('a', { class: 'boton', href: v.url, target: '_blank', rel: 'noopener noreferrer' },
           textoBoton(v, j))))) : null,
+    apartadoValoracion(j),
   );
   // Proyectar la sesión del juego, empezando en él.
   let proyectar = null;

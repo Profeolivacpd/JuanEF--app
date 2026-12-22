@@ -1,13 +1,13 @@
 // Service worker de la app. Al publicar cambios en la app (no en los datos), sube VERSION para que avise de la versión nueva.
-const VERSION = 'v8';
+const VERSION = 'v9';
 const CACHE_APP = `eff-app-${VERSION}`;
 const CACHE_DATOS = 'eff-datos';
 
 // Todo con rutas relativas: la app se publica en /ef-app/.
 const SHELL = [
   './', 'index.html', 'manifest.json', 'css/styles.css',
-  'js/alumnado.js', 'js/app.js', 'js/cambios.js', 'js/datos.js', 'js/dom.js', 'js/evaluacion.js', 'js/favoritos.js', 'js/filtros.js', 'js/formulario.js', 'js/herramientas.js', 'js/iconos.js',
-  'js/juegos.js', 'js/notas.js', 'js/proyeccion.js', 'js/pwa.js', 'js/router.js', 'js/sda.js', 'js/sesiones.js', 'js/storage.js',
+  'js/alumnado.js', 'js/app.js', 'js/cambios.js', 'js/datos.js', 'js/dom.js', 'js/evaluacion.js', 'js/evaluacion-rapida.js', 'js/favoritos.js', 'js/filtros.js', 'js/formulario.js', 'js/herramientas.js', 'js/iconos.js',
+  'js/juegos.js', 'js/notas.js', 'js/pin.js', 'js/proyeccion.js', 'js/pwa.js', 'js/router.js', 'js/sda.js', 'js/sesiones.js', 'js/storage.js', 'js/valoraciones.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png',
   'img/logo-colegio.webp',
 ];

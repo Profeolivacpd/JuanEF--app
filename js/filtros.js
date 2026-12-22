@@ -2,6 +2,7 @@
 import { el } from './dom.js';
 import { icono, iconoDeGrupo } from './iconos.js';
 import { leerFavoritos } from './favoritos.js';
+import { ultimas } from './valoraciones.js';
 
 // Minúsculas y sin tildes, para buscar «balon» y encontrar «balón».
 export const normalizar = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -58,6 +59,7 @@ export function leerEstado(params) {
     mat: (p.get('mat') || '').split(',').filter(Boolean),
     video: p.get('video') === '1',
     fav: p.get('fav') === '1',
+    val: ['cambiar', 'funcionan'].includes(p.get('val')) ? p.get('val') : '',
   };
 }
 
@@ -68,19 +70,22 @@ export function estadoAParams(e) {
   if (e.mat.length) p.set('mat', e.mat.join(','));
   if (e.video) p.set('video', '1');
   if (e.fav) p.set('fav', '1');
+  if (e.val) p.set('val', e.val);
   return p;
 }
 
-export const hayFiltros = e => Boolean(e.q.trim() || e.sda || e.tipo || e.espacio || e.curso || e.mat.length || e.video || e.fav);
-const numFiltrosPanel = e => [e.sda, e.tipo, e.espacio, e.curso, e.video, e.fav].filter(Boolean).length + e.mat.length;
+export const hayFiltros = e => Boolean(e.q.trim() || e.sda || e.tipo || e.espacio || e.curso || e.mat.length || e.video || e.fav || e.val);
+const numFiltrosPanel = e => [e.sda, e.tipo, e.espacio, e.curso, e.video, e.fav, e.val].filter(Boolean).length + e.mat.length;
 
 // Filtros combinados con Y; los chips de material, con O entre ellos.
 export function filtrar(juegos, e, sdas) {
   const palabras = normalizar(e.q).split(/\s+/).filter(Boolean)
     .map(w => new RegExp('\\b' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
   const favs = e.fav ? new Set(leerFavoritos()) : null;
+  const vals = e.val ? ultimas() : null;
   return juegos.filter(j => {
     if (favs && !favs.has(j.id)) return false;
+    if (vals && vals.get(j.id) !== (e.val === 'cambiar' ? 'no' : 'si')) return false;
     if (e.sda && j.sda_id !== e.sda) return false;
     if (e.tipo && j.tipo !== e.tipo) return false;
     if (e.espacio && normalizar(j.espacio) !== normalizar(e.espacio)) return false;
@@ -134,6 +139,7 @@ export function panelFiltros({ juegos, sdas }, estado, onCambio) {
         : null,
       campoSelect('f-tipo', 'Tipo', estado.tipo, tipos.map(t => [t, t]), v => cambiar({ tipo: v })),
       campoSelect('f-espacio', 'Espacio', estado.espacio, listaEspacios.map(t => [t, t]), v => cambiar({ espacio: v })),
+      campoSelect('f-val', 'Valoración en clase', estado.val, [['cambiar', '👎 Para cambiar'], ['funcionan', '👍 Funcionan']], v => cambiar({ val: v })),
       el('fieldset', { class: 'campo' },
         el('legend', {}, 'Material'),
         el('div', { class: 'chips' }, chips.map(([clave, texto]) => {

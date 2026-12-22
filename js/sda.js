@@ -13,6 +13,12 @@ export const enlaceProyectar = (sdaId, ses, juegoId) => {
   const s = qs.toString();
   return `#/proyectar/${encodeURIComponent(sdaId)}${s ? `?${s}` : ''}`;
 };
+// Evaluar un criterio a toda la clase con la SDA (y la sesión) ya puestas.
+export const enlaceEvaluar = (sdaId, ses) => {
+  const qs = new URLSearchParams({ sda: sdaId });
+  if (ses !== undefined && ses !== null) qs.set('sesion', String(ses));
+  return `#/evaluacion/rapida?${qs}`;
+};
 const texto = v => (v === null || v === undefined ? '' : String(v).trim());
 
 const PESTANAS = [
@@ -64,8 +70,9 @@ function panelJuegos(sda, deSda) {
     return el('details', {},
       el('summary', {}, `${ses === null ? 'Sin sesión' : `Sesión ${ses}`} (${deSes.length})`),
       deSes.length || tieneRecursos
-        ? el('div', { class: 'acciones-sesion' }, el('a', { class: 'boton', href: enlaceProyectar(sda.id, ses) }, '▶ Proyectar sesión'))
-        : null,
+        ? el('div', { class: 'acciones-sesion' }, el('a', { class: 'boton', href: enlaceProyectar(sda.id, ses) }, '▶ Proyectar sesión'),
+          el('a', { class: 'boton boton--secundario', href: enlaceEvaluar(sda.id, ses) }, '✓ Evaluar esta sesión'))
+        : el('div', { class: 'acciones-sesion' }, el('a', { class: 'boton boton--secundario', href: enlaceEvaluar(sda.id, ses) }, '✓ Evaluar esta sesión')),
       deSes.length ? juegosPorFase(deSes)
         : el('p', { class: 'nota' }, 'Esta sesión no tiene juegos. Mira los recursos.'));
   });

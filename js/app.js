@@ -12,6 +12,8 @@ import { vistaDatos } from './datos.js';
 import { numCambios } from './cambios.js';
 import { registrarSW } from './pwa.js';
 import { vistaEvaluacion } from './evaluacion.js';
+import { vistaEvaluacionRapida } from './evaluacion-rapida.js';
+import { conPin } from './pin.js';
 import { numFavoritos } from './favoritos.js';
 import { icono, escenaPista } from './iconos.js';
 
@@ -66,7 +68,8 @@ async function iniciar() {
   ruta(/^\/sda\/([^/]+)$/, 'sda', (id, query) => vistaSda(datos, id, query));
   ruta(/^\/proyectar\/([^/]+)$/, 'proyectar', (id, query) => vistaProyeccion(datos, id, query));
   ruta(/^\/sesion$/, 'sesion', () => vistaSesion(datos));
-  ruta(/^\/evaluacion$/, 'evaluacion', () => vistaEvaluacion(datos));
+  ruta(/^\/evaluacion$/, 'evaluacion', () => conPin(repintar => vistaEvaluacion(datos, repintar)));
+  ruta(/^\/evaluacion\/rapida$/, 'evaluacion', query => conPin(repintar => vistaEvaluacionRapida(datos, query, repintar)));
   ruta(/^\/herramientas$/, 'herramientas', () => vistaHerramientas());
   ruta(/^\/herramientas\/temporizador$/, 'herramientas', () => vistaTemporizador());
   ruta(/^\/herramientas\/equipos$/, 'herramientas', query => vistaEquipos(query));
