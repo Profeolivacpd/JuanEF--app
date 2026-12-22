@@ -12,3 +12,11 @@ export function el(tag, attrs = {}, ...hijos) {
   }
   return nodo;
 }
+
+// Enlace de un recurso de SDA: web externa en pestaña nueva, o ruta propia de la app (p. ej. #/bingo) en la misma.
+export function enlaceRecurso(r) {
+  const url = typeof r?.url === 'string' ? r.url : '';
+  if (/^https?:\/\//i.test(url)) return el('a', { class: 'boton', href: url, target: '_blank', rel: 'noopener noreferrer' }, 'Abrir enlace');
+  if (/^#\/[\w/-]+$/.test(url)) return el('a', { class: 'boton', href: url }, 'Abrir en la app');
+  return null;
+}

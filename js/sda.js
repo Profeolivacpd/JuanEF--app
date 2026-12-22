@@ -1,9 +1,8 @@
 // Vista por SDA: tarjetas (#/sda) y página de una SDA con pestañas (#/sda/<id>?pestana=…).
-import { el } from './dom.js';
+import { el, enlaceRecurso } from './dom.js';
 import { juegosPorFase, ordenSesiones } from './juegos.js';
 import { iconosSda } from './iconos.js';
 
-const urlSegura = u => /^https?:\/\//i.test(u || '');
 
 // Enlace a la proyección de una sesión (o de la SDA entera si ses es undefined).
 export const enlaceProyectar = (sdaId, ses, juegoId) => {
@@ -95,9 +94,7 @@ function panelRecursos(sda, tipo) {
     el('ul', { class: 'lista-recursos' }, porSesion.get(ses).map(r => el('li', {},
       el('p', { class: 'recurso__titulo' }, texto(r.titulo) || '(sin título)'),
       texto(r.descripcion) ? el('p', {}, texto(r.descripcion)) : null,
-      urlSegura(r.url)
-        ? el('a', { class: 'boton', href: r.url, target: '_blank', rel: 'noopener noreferrer' }, 'Abrir enlace')
-        : null)))));
+      enlaceRecurso(r))))));
 }
 
 // Pestañas accesibles: role=tablist, flechas, Inicio y Fin; la activa se guarda en la URL.

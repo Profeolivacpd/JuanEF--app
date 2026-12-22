@@ -1,12 +1,12 @@
 // Service worker de la app. Al publicar cambios en la app (no en los datos), sube VERSION para que avise de la versión nueva.
-const VERSION = 'v11';
+const VERSION = 'v12';
 const CACHE_APP = `eff-app-${VERSION}`;
 const CACHE_DATOS = 'eff-datos';
 
 // Todo con rutas relativas: la app se publica en /ef-app/.
 const SHELL = [
   './', 'index.html', 'manifest.json', 'css/styles.css',
-  'js/alumnado.js', 'js/app.js', 'js/cambios.js', 'js/datos.js', 'js/dom.js', 'js/evaluacion.js', 'js/evaluacion-rapida.js', 'js/favoritos.js', 'js/filtros.js', 'js/formulario.js', 'js/herramientas.js', 'js/iconos.js',
+  'js/alumnado.js', 'js/app.js', 'js/bingo.js', 'js/cambios.js', 'js/datos.js', 'js/dom.js', 'js/evaluacion.js', 'js/evaluacion-rapida.js', 'js/favoritos.js', 'js/filtros.js', 'js/formulario.js', 'js/herramientas.js', 'js/iconos.js',
   'js/juegos.js', 'js/notas.js', 'js/pin.js', 'js/proyeccion.js', 'js/pwa.js', 'js/router.js', 'js/sda.js', 'js/sesiones.js', 'js/storage.js', 'js/valoraciones.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png',
   'img/logo-colegio.webp',
@@ -18,7 +18,7 @@ self.addEventListener('install', event => {
     // cache: 'reload' salta la caché HTTP del navegador (GitHub Pages guarda 10 min) para no guardar archivos de la versión anterior.
     caches.open(CACHE_APP).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))),
     // Datos para usar sin conexión desde la primera vez (luego se actualizan con red primero).
-    caches.open(CACHE_DATOS).then(c => c.addAll(['data/juegos.json', 'data/sda.json', 'data/criterios.json'].map(u => new Request(u, { cache: 'reload' })))),
+    caches.open(CACHE_DATOS).then(c => c.addAll(['data/juegos.json', 'data/sda.json', 'data/criterios.json', 'data/bingo.json'].map(u => new Request(u, { cache: 'reload' })))),
   ]));
 });
 

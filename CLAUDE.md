@@ -10,7 +10,7 @@ PWA para el maestro de EF (6º de Primaria).
 ## Stack
 - HTML + CSS + JS sin frameworks, módulos ES. Sin npm, sin compilación, sin dependencias externas.
 - Datos en `/data` (`juegos.json`, `sda.json`, `criterios.json` con los 14 CE oficiales, sin modificar).
-- Favoritos, ajustes y listas de alumnado en `localStorage` (`eff.listasAlumnado` con nombre, nivel 1–3 y género M/F; `eff.alumnadoHoy` faltas del día; `eff.indumentaria` registro {fecha, lista, alumno}; `eff.evaluacion` notas por CE {lista, alumno, ce, nota 1–10, fecha, sda, instrumento}; `eff.copiaEvaluacion` fecha de la última copia). "Borrar datos del alumnado" borra todo eso. Favoritos en `eff.favoritos` (ids) y valoraciones de juegos en `eff.valoraciones` ({id, juego, valor si|no, nota, fecha}): no se borran con eso y van en la copia de seguridad de Evaluación. PIN de Evaluación en `eff.pin` (solo hash SHA-256 con sal; no cifra los datos) y `eff.pinBloqueo`; «He olvidado el PIN» borra notas y PIN.
+- Favoritos, ajustes y listas de alumnado en `localStorage` (`eff.listasAlumnado` con nombre, nivel 1–3 y género M/F; `eff.alumnadoHoy` faltas del día; `eff.indumentaria` registro {fecha, lista, alumno}; `eff.evaluacion` notas por CE {lista, alumno, ce, nota 1–10, fecha, sda, instrumento}; `eff.copiaEvaluacion` fecha de la última copia). "Borrar datos del alumnado" borra todo eso. Favoritos en `eff.favoritos` (ids) y valoraciones de juegos en `eff.valoraciones` ({id, juego, valor si|no, nota, fecha}): no se borran con eso y van en la copia de seguridad de Evaluación. PIN de Evaluación en `eff.pin` (solo hash SHA-256 con sal; no cifra los datos) y `eff.pinBloqueo`; «He olvidado el PIN» borra notas y PIN. Bingo navideño (`#/bingo`, cartones en `#/bingo/cartones`): bolas y retos en `data/bingo.json` (para cambiar un reto basta con editarlo); la partida en curso en `eff.bingo` ({salidas: [ids]}).
 - Service worker: app y fichas offline; vídeos solo con conexión.
 - Despliegue: GitHub Pages.
 
@@ -83,7 +83,7 @@ Plan antes de cada fase y esperar OK. Commit al terminar cada fase.
 | metodologia | string |
 | producto_final | string |
 | producto_final_url | string opcional (archivo propio en `recursos/`, p. ej. el PDF del pasaporte; la vista de la SDA muestra "Abrir pasaporte (PDF para imprimir)") |
-| recursos | `[{tipo: "tecnologico"\|"plan_lector", titulo, url, sesion, descripcion}]` |
+| recursos | `[{tipo: "tecnologico"\|"plan_lector", titulo, url, sesion, descripcion}]` (`url`: web `https://…` o ruta propia de la app como `#/bingo`) |
 | descripcion | string |
 | archivo_origen | string |
 

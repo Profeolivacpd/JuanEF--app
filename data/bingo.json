@@ -1,0 +1,31 @@
+{
+  "titulo": "Bingo navideño en movimiento",
+  "estado": "Propuesta pendiente de revisión de Juan",
+  "duracion_reto_s": 20,
+  "bolas": [
+    {"id": 1, "icono": "🦌", "nombre": "Reno", "reto": "10 saltos con los pies juntos."},
+    {"id": 2, "icono": "🎅", "nombre": "Papá Noel", "reto": "5 sentadillas diciendo «¡jo, jo, jo!»."},
+    {"id": 3, "icono": "⛄", "nombre": "Muñeco de nieve", "reto": "Equilibrio a la pata coja; a la mitad, cambia de pierna."},
+    {"id": 4, "icono": "🎄", "nombre": "Árbol", "reto": "Estatua de puntillas con los brazos en V."},
+    {"id": 5, "icono": "⭐", "nombre": "Estrella", "reto": "10 saltos de estrella (abrir y cerrar brazos y piernas)."},
+    {"id": 6, "icono": "🛷", "nombre": "Trineo", "reto": "Skipping en el sitio hasta que acabe el tiempo."},
+    {"id": 7, "icono": "🎁", "nombre": "Regalo", "reto": "5 burpees suaves (sin flexión)."},
+    {"id": 8, "icono": "🔔", "nombre": "Campana", "reto": "10 giros de tronco con los brazos en cruz."},
+    {"id": 9, "icono": "🕯️", "nombre": "Vela", "reto": "Tumbado boca arriba, sube las piernas estiradas y aguanta."},
+    {"id": 10, "icono": "🍪", "nombre": "Galleta", "reto": "10 toques de mano a rodilla contraria."},
+    {"id": 11, "icono": "❄️", "nombre": "Copo de nieve", "reto": "8 saltos girando un cuarto de vuelta cada vez."},
+    {"id": 12, "icono": "🧦", "nombre": "Calcetín", "reto": "10 talones al culo."},
+    {"id": 13, "icono": "🍬", "nombre": "Caramelo", "reto": "5 zancadas con cada pierna, en el sitio."},
+    {"id": 14, "icono": "🐧", "nombre": "Pingüino", "reto": "10 pasos de pingüino: talones juntos y brazos pegados al cuerpo."},
+    {"id": 15, "icono": "🎶", "nombre": "Villancico", "reto": "Baile libre hasta que acabe el tiempo."},
+    {"id": 16, "icono": "👑", "nombre": "Rey Mago", "reto": "Plancha apoyando los antebrazos (rodillas en el suelo si cuesta)."},
+    {"id": 17, "icono": "🐫", "nombre": "Camello", "reto": "A cuatro patas: avanza 3 pasos y retrocede 3, dos veces."},
+    {"id": 18, "icono": "🧝", "nombre": "Elfo", "reto": "Saltitos cortos y rápidos de puntillas."},
+    {"id": 19, "icono": "🎆", "nombre": "Fuegos artificiales", "reto": "5 saltos lo más alto posible, desde agachado y con los brazos arriba."},
+    {"id": 20, "icono": "🍫", "nombre": "Turrón", "reto": "10 abdominales cortos."},
+    {"id": 21, "icono": "🧤", "nombre": "Guantes", "reto": "Boxeo al aire, puñetazos rápidos."},
+    {"id": 22, "icono": "🏔️", "nombre": "Polo Norte", "reto": "Media sentadilla aguantando quieto, como sentado en una silla imaginaria."},
+    {"id": 23, "icono": "🎿", "nombre": "Esquí", "reto": "10 saltos laterales con los pies juntos."},
+    {"id": 24, "icono": "🍇", "nombre": "Uvas", "reto": "12 saltos contando las campanadas en voz alta."}
+  ]
+}

@@ -60,6 +60,13 @@
     "producto_final_url": "recursos/pasaporte-navideno.pdf",
     "recursos": [
       {
+        "tipo": "tecnologico",
+        "titulo": "Bingo navideño en movimiento: bombo y cartones",
+        "url": "#/bingo",
+        "sesion": null,
+        "descripcion": "Bombo para proyectar y cartones para imprimir."
+      },
+      {
         "tipo": "plan_lector",
         "titulo": "Mensaje del Polo Norte",
         "url": "",

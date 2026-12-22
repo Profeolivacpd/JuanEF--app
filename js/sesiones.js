@@ -1,6 +1,6 @@
 // Generador de sesiones: motivación (5 min, sin juegos), activación, aplicación y conclusión.
 // Tiempos orientativos: 6 min por juego y 15 por deporte alternativo. La sesión en curso se guarda en este dispositivo.
-import { el } from './dom.js';
+import { el, enlaceRecurso } from './dom.js';
 import { normalizar, GRUPOS_MATERIAL } from './filtros.js';
 import { icono, ICONO_FASE } from './iconos.js';
 
@@ -10,7 +10,6 @@ const FASES_JUEGOS = [['activacion', 'Activación'], ['aplicacion', 'Aplicación
 const DURACIONES = [45, 50, 55, 60];
 
 export const minutosJuego = j => (j && j.tipo === 'deporte alternativo' ? 15 : 6);
-const urlSegura = u => /^https?:\/\//i.test(u || '');
 const texto = v => (v === null || v === undefined ? '' : String(v).trim());
 const lista = v => (Array.isArray(v) ? v.map(texto).filter(Boolean) : []);
 
@@ -229,7 +228,7 @@ export function vistaSesion(datos) {
         el('ul', { class: 'lista-recursos' }, recursos.map(r => el('li', {},
           el('p', { class: 'recurso__titulo' }, [r.sesion != null ? `Sesión ${r.sesion}` : null, nombreTipo[r.tipo], texto(r.titulo)].filter(Boolean).join(' · ')),
           texto(r.descripcion) ? el('p', {}, texto(r.descripcion)) : null,
-          urlSegura(r.url) ? el('a', { class: 'boton', href: r.url, target: '_blank', rel: 'noopener noreferrer' }, 'Abrir enlace') : null)))) : null,
+          enlaceRecurso(r))))) : null,
       notas('motivacion'));
   }
 

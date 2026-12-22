@@ -16,6 +16,7 @@ import { vistaEvaluacionRapida } from './evaluacion-rapida.js';
 import { conPin } from './pin.js';
 import { numFavoritos } from './favoritos.js';
 import { icono, escenaPista } from './iconos.js';
+import { vistaBingo, vistaCartones } from './bingo.js';
 
 // Iconos dibujados en la barra inferior.
 document.querySelectorAll('.barra a').forEach(a => a.querySelector('span')?.replaceWith(icono(a.dataset.ruta, { tam: 26 })));
@@ -76,6 +77,8 @@ async function iniciar() {
   ruta(/^\/herramientas\/alumno-azar$/, 'herramientas', () => vistaAlumnoAzar());
   ruta(/^\/herramientas\/azar$/, 'herramientas', query => vistaAzar(datos, query));
   ruta(/^\/herramientas\/datos$/, 'herramientas', () => vistaDatos(datos));
+  ruta(/^\/bingo$/, 'herramientas', () => vistaBingo(datos));
+  ruta(/^\/bingo\/cartones$/, 'herramientas', () => vistaCartones(datos));
 
   iniciarRouter(contenedor, () =>
     el('section', {}, el('p', { class: 'aviso' }, 'Página no encontrada.'), el('a', { href: '#/' }, 'Ir a Inicio')));

@@ -1,6 +1,6 @@
 // Modo proyección: #/proyectar/<sda>?sesion=N&juego=<id>&d=<diapositiva>.
 // Una diapositiva por juego (sesión → fase → orden), portada por sesión y recursos al final de la sesión si los hay.
-import { el } from './dom.js';
+import { el, enlaceRecurso } from './dom.js';
 import { FASES } from './juegos.js';
 import { hashAnterior } from './router.js';
 import { icono, ICONO_FASE } from './iconos.js';
@@ -158,7 +158,7 @@ function diapoRecursos(d) {
       el('span', { class: 'proy__etiqueta' }, nombreTipo[r.tipo] || 'Recurso'),
       el('p', { class: 'proy__rtitulo' }, texto(r.titulo) || '(sin título)'),
       texto(r.descripcion) ? el('p', {}, texto(r.descripcion)) : null,
-      urlSegura(r.url) ? el('a', { class: 'boton', href: r.url, target: '_blank', rel: 'noopener noreferrer' }, 'Abrir enlace') : null))));
+      enlaceRecurso(r)))));
 }
 
 function diapoJuego(d, alMontar) {

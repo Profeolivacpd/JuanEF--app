@@ -13,16 +13,17 @@ async function cargarJSON(ruta) {
 }
 
 export async function cargarDatos() {
-  const [juegos, sdas, criterios] = await Promise.all([
+  const [juegos, sdas, criterios, bingo] = await Promise.all([
     cargarJSON('data/juegos.json'),
     cargarJSON('data/sda.json'),
     cargarJSON('data/criterios.json').catch(() => null),
+    cargarJSON('data/bingo.json').catch(() => null),
   ]);
   if (!Array.isArray(juegos) || !Array.isArray(sdas)) {
     throw new Error('Los datos no tienen el formato esperado (deben ser listas).');
   }
   // juegos.json tal cual en «base»; «juegos» lleva además los cambios locales (js/cambios.js).
-  const datos = { base: juegos, juegos, sdas, criterios };
+  const datos = { base: juegos, juegos, sdas, criterios, bingo };
   aplicarCapa(datos);
   return datos;
 }

@@ -24,6 +24,7 @@ export function vistaHerramientas() {
       el('a', { href: '#/herramientas/equipos', class: 'herr--verde' }, icono('peto', { tam: 44 }), 'Equipos, faltas e indumentaria'),
       el('a', { href: '#/herramientas/alumno-azar', class: 'herr--naranja' }, icono('silbato', { tam: 44 }), 'Alumno/a al azar'),
       el('a', { href: '#/herramientas/azar', class: 'herr--morado' }, icono('dado', { tam: 44 }), 'Juego al azar'),
+      el('a', { href: '#/bingo', class: 'herr--rojo' }, el('span', { class: 'tarjetas__emoji', 'aria-hidden': 'true' }, '🎄'), 'Bingo navideño en movimiento'),
       el('a', { href: '#/herramientas/datos', class: 'herr--azul' }, el('span', { class: 'tarjetas__emoji', 'aria-hidden': 'true' }, '💾'), 'Datos: exportar e importar juegos'),
     ));
 }
@@ -33,7 +34,7 @@ const volverHerramientas = () => el('a', { class: 'volver', href: '#/herramienta
 // ---------- Sonido y vibración ----------
 let audio = null;
 // El AudioContext se crea en el primer toque (los navegadores no dejan sonar antes).
-function prepararAudio() {
+export function prepararAudio() {
   if (!audio) {
     const AC = window.AudioContext || window.webkitAudioContext;
     if (AC) audio = new AC();
@@ -56,14 +57,14 @@ function pitido(frecuencia, duracion, inicio = 0) {
   osc.stop(t0 + duracion + 0.02);
 }
 const vibrar = patron => { if (navigator.vibrate) navigator.vibrate(patron); };
-const SONIDOS = {
+export const SONIDOS = {
   trabajo: () => { pitido(880, 0.15); pitido(880, 0.15, 0.22); vibrar([150, 80, 150]); },        // dos pitidos agudos
   descanso: () => { pitido(440, 0.45); vibrar(400); },                                           // uno grave y largo
   fin: () => { [0, 0.35, 0.7].forEach(t => pitido(1040, 0.28, t)); pitido(1320, 0.7, 1.05); vibrar([300, 120, 300, 120, 600]); },
 };
 
 // ---------- Pantalla siempre encendida mientras cuenta ----------
-function bloqueoPantalla() {
+export function bloqueoPantalla() {
   let bloqueo = null;
   let activo = false;
   const pedir = async () => {
