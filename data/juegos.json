@@ -4987,7 +4987,7 @@
   },
   {
     "id": "sda-navidad-15",
-    "nombre": "El Rey Mago",
+    "nombre": "Sorteo de Navidad",
     "sda_id": "sda-navidad",
     "sesion": 3,
     "fase": "aplicacion",
@@ -4999,23 +4999,16 @@
     "espacio": "",
     "alumnos_min": null,
     "alumnos_max": null,
-    "material": [
-      "balones",
-      "neumático"
-    ],
+    "material": [],
     "organizacion": "",
-    "desarrollo": "Los lanzadores pillan con balón a los pajes. Solo el Rey Mago puede salvarlos saltando sobre sus pies, pero fuera de su trono (neumático) puede ser cazado. Acaba si cae el Rey o todos los pajes.",
-    "reglas": [
-      "Los lanzadores pillan con balón a los pajes.",
-      "Solo el Rey Mago puede salvarlos saltando sobre sus pies, pero fuera de su trono (neumático) puede ser cazado.",
-      "Acaba si cae el Rey o todos los pajes."
-    ],
+    "desarrollo": "",
+    "reglas": [],
     "variantes": [],
     "adaptaciones_neae": "",
     "videos": [
       {
-        "url": "https://www.instagram.com/p/DgYOHHUt2EM/",
-        "titulo": "El Rey Mago",
+        "url": "https://www.instagram.com/p/DhKcpzcANzJ/",
+        "titulo": "Sorteo de Navidad",
         "plataforma": "instagram"
       }
     ],
