@@ -758,8 +758,25 @@ thead .eval__fija { z-index: 3; }
   text-decoration: underline dotted; cursor: pointer; }
 .eval__celda { width: 52px; min-height: 48px; border: 0; border-radius: 6px; font: inherit; font-weight: 800; font-size: 1rem; cursor: pointer; }
 .eval__total { font-weight: 800; white-space: nowrap; padding: 0 .5rem !important; }
-td.ce--marcado { background: var(--fase-activacion-claro); }
-th.ce--marcado { background: var(--fase-activacion-claro) !important; box-shadow: inset 0 -5px 0 var(--fase-activacion); }
+/* CE de la SDA elegida: fondo suave y borde del color de la SDA, etiqueta «SDA»; el resto, atenuado. */
+.eval__tabla td.ce--marcado { background: var(--acento-claro, var(--fase-activacion-claro)); box-shadow: inset 3px 0 0 var(--acento, var(--fase-activacion)), inset -3px 0 0 var(--acento, var(--fase-activacion)); }
+.eval__tabla th.ce--marcado { background: var(--acento-claro, var(--fase-activacion-claro)) !important;
+  box-shadow: inset 3px 0 0 var(--acento, var(--fase-activacion)), inset -3px 0 0 var(--acento, var(--fase-activacion)), inset 0 3px 0 var(--acento, var(--fase-activacion)); }
+.eval__tabla td.ce--atenuado .eval__celda, .eval__tabla th.ce--atenuado .eval__ce { opacity: .8; }
+.eval__tabla th.ce--atenuado .eval__ce { font-weight: 600; }
+.eval__etq { display: inline-block; margin: 0 .3em; padding: 0 .35em; border-radius: 4px; font-size: .7rem; font-weight: 800; line-height: 1.4;
+  background: var(--acento-texto, var(--fase-activacion)); color: var(--fondo); text-decoration: none; vertical-align: middle; }
+.eval__ce .eval__etq { display: block; width: max-content; margin: .15em auto 0; }
+.er-ces__titulo { margin: 0 0 .35rem; font-weight: 800; }
+.er-ces__lista { display: grid; gap: .4rem; }
+.campo .er-ce { display: flex; align-items: flex-start; gap: .6rem; min-height: 48px; padding: .55rem .6rem; border: 2px solid var(--borde); border-radius: 10px;
+  background: var(--fondo); font-weight: 400; cursor: pointer; }
+.er-ce input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--acento-texto, var(--primario)); }
+.campo .er-ce--sda { background: var(--acento-claro); border-color: var(--acento); }
+.er-ce:has(input:checked) { outline: 3px solid var(--acento-texto, var(--primario)); outline-offset: 1px; }
+.er-ces__otros { margin-top: .6rem; }
+.er-ces__otros > summary { min-height: 48px; display: flex; align-items: center; font-weight: 700; cursor: pointer; }
+.er-ces__otros .er-ce { color: var(--texto-suave); }
 .eval__ce-detalle .aviso { margin-bottom: .75rem; }
 .eval__dialogo { width: min(34rem, calc(100vw - 1.5rem)); max-height: calc(100dvh - 2rem); border: 2px solid var(--borde); border-radius: 12px;
   background: var(--fondo); color: var(--texto); padding: 1rem; }

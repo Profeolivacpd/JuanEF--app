@@ -13,7 +13,8 @@ export function vistaEvaluacionRapida({ criterios, sdas }, params, repintar) {
   const raiz = el('section', { class: 'evaluacion eval-rapida' });
   const ant = hashAnterior();
   const volverA = /^#\/(sda|proyectar)\//.test(ant) ? ant : '#/evaluacion';
-  const volver = el('a', { class: 'volver', href: volverA }, volverA === '#/evaluacion' ? '← Volver a Evaluación' : '← Volver');
+  const sdaVolver = params?.get('sda') ? `?sda=${encodeURIComponent(params.get('sda'))}` : '';
+  const volver = el('a', { class: 'volver', href: volverA === '#/evaluacion' ? volverA + sdaVolver : volverA }, volverA === '#/evaluacion' ? '← Volver a Evaluación' : '← Volver');
   const competencias = Array.isArray(criterios?.competencias) ? criterios.competencias : [];
   const ces = competencias.flatMap(c => c.criterios || []);
   const listas = leerListas();
@@ -29,23 +30,42 @@ export function vistaEvaluacionRapida({ criterios, sdas }, params, repintar) {
   const sesionParam = params?.get('sesion') || '';
   const sdaDe = cePorSda(sdas);
   const sda = sdas.find(s => s.id === sdaParam);
-  const cesSda = sda ? ces.filter(c => (sdaDe.get(c.codigo) || []).includes(sda.id)) : [];
+  const cesDe = id => (id ? ces.filter(c => (sdaDe.get(c.codigo) || []).includes(id)) : []);
 
   // ---- Preparación ----
   const selLista = el('select', { id: 'er-lista' }, nombres.map(n => el('option', { value: n }, n)));
   if (listas[params?.get('lista')]) selLista.value = params.get('lista');
-  const opcionCe = c => el('option', { value: c.codigo }, `${c.codigo.replace(/^EFI\./, '')} · ${c.texto.length > 70 ? `${c.texto.slice(0, 70)}…` : c.texto}`);
-  const selCe = el('select', { id: 'er-ce' }, el('option', { value: '' }, '— Elige un criterio —'),
-    ...(cesSda.length
-      ? [el('optgroup', { label: `CE de ${sda.titulo || sda.id}` }, cesSda.map(opcionCe)),
-        el('optgroup', { label: 'Otros CE' }, ces.filter(c => !cesSda.includes(c)).map(opcionCe))]
-      : competencias.map(comp => el('optgroup', { label: comp.codigo }, (comp.criterios || []).map(opcionCe)))));
-  if (cesSda.length === 1) selCe.value = cesSda[0].codigo;
-  const textoCe = el('p', { class: 'nota-campo' });
-  selCe.addEventListener('change', () => { textoCe.textContent = ces.find(c => c.codigo === selCe.value)?.texto || ''; });
+  // Criterio: los CE de la SDA elegida arriba y resaltados; el resto, plegado en «Otros criterios».
+  let ceElegido = '';
+  const zonaCe = el('div', { class: 'er-ces' });
+  const opcionCe = (c, enSda) => {
+    const r = el('input', { type: 'radio', name: 'er-ce', id: `er-ce-${c.codigo}`, value: c.codigo, checked: c.codigo === ceElegido });
+    r.addEventListener('change', () => { ceElegido = c.codigo; });
+    return el('label', { class: `er-ce${enSda ? ' er-ce--sda' : ''}`, for: `er-ce-${c.codigo}` }, r,
+      el('span', { class: 'er-ce__texto' }, el('strong', {}, c.codigo.replace(/^EFI\./, '')),
+        enSda ? el('span', { class: 'eval__etq' }, 'SDA') : null, ` ${c.texto}`));
+  };
+  const pintarCes = () => {
+    const id = selSda.value;
+    const s = sdas.find(x => x.id === id);
+    const propios = cesDe(id);
+    const otros = ces.filter(c => !propios.includes(c));
+    zonaCe.dataset.sda = id;
+    if (!propios.length) { zonaCe.replaceChildren(el('div', { class: 'er-ces__lista' }, ...ces.map(c => opcionCe(c, false)))); return; }
+    const otrosAbierto = otros.some(c => c.codigo === ceElegido);
+    zonaCe.replaceChildren(
+      el('p', { class: 'er-ces__titulo' }, `CE de ${s.titulo || s.id}`),
+      el('div', { class: 'er-ces__lista' }, ...propios.map(c => opcionCe(c, true))),
+      el('details', { class: 'er-ces__otros', open: otrosAbierto || null },
+        el('summary', {}, `Otros criterios (${otros.length})`),
+        el('div', { class: 'er-ces__lista' }, ...otros.map(c => opcionCe(c, false)))));
+  };
   const fecha = el('input', { type: 'date', id: 'er-fecha', value: hoyISO() });
-  const selSda = el('select', { id: 'er-sda' }, el('option', { value: '' }, '— Sin indicar —'), ...sdas.map(s => el('option', { value: s.id }, s.titulo || s.id)));
+  const selSda = el('select', { id: 'er-sda' }, el('option', { value: '' }, 'Todas (sin indicar SDA)'), ...sdas.map(s => el('option', { value: s.id }, s.titulo || s.id)));
   selSda.value = sda ? sda.id : '';
+  if (cesDe(selSda.value).length === 1) ceElegido = cesDe(selSda.value)[0].codigo;
+  selSda.addEventListener('change', pintarCes);
+  pintarCes();
   const instrumento = el('input', { type: 'text', id: 'er-instrumento', autocomplete: 'off', placeholder: 'Ej. rúbrica, observación…' });
   const ausentes = el('input', { type: 'checkbox', id: 'er-ausentes' });
   const error = el('p', { class: 'eval__error', role: 'alert' });
@@ -53,8 +73,8 @@ export function vistaEvaluacionRapida({ criterios, sdas }, params, repintar) {
   const zona = el('div');
 
   empezar.addEventListener('click', () => {
-    const ce = ces.find(c => c.codigo === selCe.value);
-    if (!ce) { error.textContent = 'Elige un criterio.'; selCe.focus(); return; }
+    const ce = ces.find(c => c.codigo === ceElegido);
+    if (!ce) { error.textContent = 'Elige un criterio.'; zonaCe.querySelector('input')?.focus(); return; }
     if (!/^\d{4}-\d{2}-\d{2}$/.test(fecha.value)) { error.textContent = 'Elige una fecha.'; fecha.focus(); return; }
     const lista = selLista.value;
     const todos = (listas[lista] || []).map(a => a.nombre).filter(Boolean);
@@ -69,10 +89,10 @@ export function vistaEvaluacionRapida({ criterios, sdas }, params, repintar) {
   const preparacion = el('div', { class: 'eval-rapida__prep' },
     sda ? el('p', { class: 'aviso' }, `${sda.titulo || sda.id}${sesionParam ? ` · Sesión ${sesionParam}` : ''}`) : null,
     el('div', { class: 'campo' }, el('label', { for: 'er-lista' }, 'Clase'), selLista),
-    el('div', { class: 'campo' }, el('label', { for: 'er-ce' }, 'Criterio (CE)'), selCe), textoCe,
     el('div', { class: 'temp__fila' },
       el('div', { class: 'campo' }, el('label', { for: 'er-fecha' }, 'Fecha'), fecha),
-      el('div', { class: 'campo' }, el('label', { for: 'er-sda' }, 'SDA (opcional)'), selSda)),
+      el('div', { class: 'campo' }, el('label', { for: 'er-sda' }, 'SDA (resalta sus CE)'), selSda)),
+    el('fieldset', { class: 'campo' }, el('legend', {}, 'Criterio (CE)'), zonaCe),
     el('div', { class: 'campo' }, el('label', { for: 'er-instrumento' }, 'Instrumento (opcional)'), instrumento),
     el('div', { class: 'campo campo--check' }, ausentes, el('label', { for: 'er-ausentes' }, 'Incluir a quien falta hoy')),
     error, el('div', { class: 'botones-fila' }, empezar));
@@ -137,14 +157,14 @@ export function vistaEvaluacionRapida({ criterios, sdas }, params, repintar) {
       const completar = el('button', { type: 'button', class: 'boton' }, 'Completar los saltados');
       completar.addEventListener('click', () => ronda(conf, sinNota, []));
       const otro = el('button', { type: 'button', class: 'boton boton--secundario' }, 'Evaluar otro criterio');
-      otro.addEventListener('click', () => { zona.replaceChildren(preparacion); selCe.value = ''; textoCe.textContent = ''; selCe.focus(); });
+      otro.addEventListener('click', () => { ceElegido = ''; pintarCes(); zona.replaceChildren(preparacion); zonaCe.querySelector('input')?.focus(); });
       zona.replaceChildren(el('div', { class: 'aviso eval-rapida__fin', role: 'status' },
         el('h3', {}, 'Ronda terminada'),
         el('p', {}, `${conf.ce.codigo}: ${puestas.size} ${puestas.size === 1 ? 'evaluado' : 'evaluados'} · ${sinNota.length} ${sinNota.length === 1 ? 'saltado' : 'saltados'}`),
         sinNota.length ? el('p', {}, `Saltados: ${sinNota.join(', ')}`) : null,
         ausentesHoy.length ? el('p', {}, `Faltan hoy (no evaluados): ${ausentesHoy.join(', ')}`) : null));
       zona.querySelector('.eval-rapida__fin').append(el('div', { class: 'botones-fila' },
-        ...[sinNota.length ? completar : null, otro, el('a', { class: 'boton boton--secundario', href: '#/evaluacion' }, 'Ver la tabla')].filter(Boolean)));
+        ...[sinNota.length ? completar : null, otro, el('a', { class: 'boton boton--secundario', href: conf.sda ? `#/evaluacion?sda=${encodeURIComponent(conf.sda)}` : '#/evaluacion' }, 'Ver la tabla')].filter(Boolean)));
     };
 
     if (!alumnos.length) { fin(); return; }

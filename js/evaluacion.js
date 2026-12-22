@@ -6,6 +6,7 @@ import { leerNotas, guardarNotas, CLAVE_COPIA } from './notas.js';
 import { leerFavoritos, sumarFavoritos } from './favoritos.js';
 import { leerValoraciones, sumarValoraciones } from './valoraciones.js';
 import { gestionPin } from './pin.js';
+import { hashAnterior } from './router.js';
 
 const memoria = { lista: '', sda: '' };
 const SIN_SDA = 'sin';
@@ -42,7 +43,7 @@ export function cePorSda(sdas) {
 
 const diasDesde = iso => Math.floor((new Date(`${hoyISO()}T12:00:00`) - new Date(`${iso}T12:00:00`)) / 86400000);
 
-export function vistaEvaluacion({ criterios, sdas }, repintar = () => {}) {
+export function vistaEvaluacion({ criterios, sdas }, repintar = () => {}, params = null) {
   const raiz = el('section', { class: 'evaluacion' }, el('h2', {}, 'Evaluación'), gestionPin(repintar));
   const competencias = Array.isArray(criterios?.competencias) ? criterios.competencias : [];
   const ces = competencias.flatMap(c => (c.criterios || []).map(ce => ({ ...ce, competencia: c.codigo })));
@@ -60,6 +61,11 @@ export function vistaEvaluacion({ criterios, sdas }, repintar = () => {}) {
     return raiz;
   }
   if (!listas[memoria.lista]) memoria.lista = nombres[0];
+  // Si se llega desde una SDA (enlace ?sda= o venías de su página o su proyección), se resaltan sus CE.
+  const desde = params?.get('sda') || (hashAnterior().match(/^#\/(?:sda|proyectar)\/([^?\/]+)/) || [])[1];
+  const desdeId = desde ? decodeURIComponent(desde) : '';
+  if (sdas.some(s => s.id === desdeId)) memoria.sda = desdeId;
+  if (memoria.sda && memoria.sda !== SIN_SDA && !sdas.some(s => s.id === memoria.sda)) memoria.sda = '';
 
   const aviso = el('p', { class: 'nota-campo', 'aria-live': 'polite' });
   const avisoCopia = el('div');
@@ -71,7 +77,7 @@ export function vistaEvaluacion({ criterios, sdas }, repintar = () => {}) {
   selLista.value = memoria.lista;
   selLista.addEventListener('change', () => { memoria.lista = selLista.value; pintar(); });
   const selSda = el('select', { id: 'ev-sda' },
-    el('option', { value: '' }, 'Todos los CE'),
+    el('option', { value: '' }, 'Todas (sin resaltar)'),
     ...sdas.map(s => el('option', { value: s.id }, s.titulo || s.id)),
     el('option', { value: SIN_SDA }, 'Sin SDA asignada'));
   selSda.value = memoria.sda;
@@ -160,6 +166,7 @@ export function vistaEvaluacion({ criterios, sdas }, repintar = () => {}) {
   };
 
   // ---- Tabla ----
+  let desplazadoA = null;
   const pintarTabla = () => {
     const alumnos = (listas[memoria.lista] || []).map(a => a.nombre).filter(Boolean);
     const notas = leerNotas().filter(n => n.lista === memoria.lista);
@@ -168,7 +175,9 @@ export function vistaEvaluacion({ criterios, sdas }, repintar = () => {}) {
     resumen.textContent = `${memoria.lista}: ${alumnos.length} alumnos/as · CE evaluados en la clase: ${ces.filter(c => ceEvaluadoClase.has(c.codigo)).length} de ${ces.length}`;
     const claseCol = ce => { const m = marcado(ce); return m === null ? '' : m ? ' ce--marcado' : ' ce--atenuado'; };
     const cabeceraCe = ce => {
-      const b = el('button', { type: 'button', class: 'eval__ce', title: ce.texto, 'aria-label': `${ce.codigo}: ver el criterio` }, corto(ce.codigo));
+      const enSda = marcado(ce) === true;
+      const b = el('button', { type: 'button', class: 'eval__ce', title: ce.texto, 'aria-label': `${ce.codigo}${enSda ? ', de la SDA' : ''}: ver el criterio` },
+        corto(ce.codigo), enSda ? el('span', { class: 'eval__etq', 'aria-hidden': 'true' }, 'SDA') : null);
       b.addEventListener('click', () => mostrarCe(ce));
       return el('th', { scope: 'col', class: `eval__th${claseCol(ce)}` }, b);
     };
@@ -191,7 +200,15 @@ export function vistaEvaluacion({ criterios, sdas }, repintar = () => {}) {
         return el('tr', {}, el('th', { scope: 'row', class: 'eval__fija' }, al), ...celdas,
           el('td', { class: 'eval__total' }, `${evaluados}/${ces.length}`));
       })));
+    if (memoria.sda && memoria.sda !== SIN_SDA) zonaTabla.dataset.sda = memoria.sda; else delete zonaTabla.dataset.sda;
     zonaTabla.replaceChildren(alumnos.length ? tabla : el('p', { class: 'aviso' }, 'Esta lista no tiene alumnado.'));
+    // En el móvil, la tabla se desplaza hasta el primer CE resaltado (solo al cambiar de SDA, no al poner notas).
+    if (desplazadoA !== memoria.sda) setTimeout(() => {
+      desplazadoA = memoria.sda;
+      const th = zonaTabla.querySelector('th.ce--marcado');
+      const fija = zonaTabla.querySelector('thead .eval__fija');
+      zonaTabla.scrollLeft = th ? Math.max(0, th.offsetLeft - (fija ? fija.offsetWidth : 0) - 8) : 0;
+    });
   };
 
   // ---- Exportar / importar ----

@@ -4999,10 +4999,16 @@
     "espacio": "",
     "alumnos_min": null,
     "alumnos_max": null,
-    "material": [],
-    "organizacion": "",
-    "desarrollo": "PENDIENTE",
-    "reglas": [],
+    "material": [
+      "tarjetas con cifras del 0 al 9",
+      "décimo (número de 5 cifras) por equipo"
+    ],
+    "organizacion": "Por equipos, en relevos",
+    "desarrollo": "Completa tu décimo. Cada equipo tiene su décimo: un número de 5 cifras. Al otro lado de la pista, tarjetas boca abajo con cifras del 0 al 9. Por relevos: sales y levantas UNA tarjeta. ¿No es de tu número? Boca abajo otra vez… y que tu equipo recuerde dónde estaba. ¿Sí lo es? Te la llevas. El primer equipo que completa su décimo se lleva el Gordo.",
+    "reglas": [
+      "Se levanta una sola tarjeta por turno.",
+      "Si no es de tu número, se vuelve a dejar boca abajo en su sitio."
+    ],
     "variantes": [],
     "adaptaciones_neae": "",
     "videos": [
@@ -5014,7 +5020,7 @@
     ],
     "imagen_ficha": "",
     "origen": "propia",
-    "revisado": false
+    "revisado": true
   },
   {
     "id": "sda-navidad-16",

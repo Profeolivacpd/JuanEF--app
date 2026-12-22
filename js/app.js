@@ -68,7 +68,7 @@ async function iniciar() {
   ruta(/^\/sda\/([^/]+)$/, 'sda', (id, query) => vistaSda(datos, id, query));
   ruta(/^\/proyectar\/([^/]+)$/, 'proyectar', (id, query) => vistaProyeccion(datos, id, query));
   ruta(/^\/sesion$/, 'sesion', () => vistaSesion(datos));
-  ruta(/^\/evaluacion$/, 'evaluacion', () => conPin(repintar => vistaEvaluacion(datos, repintar)));
+  ruta(/^\/evaluacion$/, 'evaluacion', query => conPin(repintar => vistaEvaluacion(datos, repintar, query)));
   ruta(/^\/evaluacion\/rapida$/, 'evaluacion', query => conPin(repintar => vistaEvaluacionRapida(datos, query, repintar)));
   ruta(/^\/herramientas$/, 'herramientas', () => vistaHerramientas());
   ruta(/^\/herramientas\/temporizador$/, 'herramientas', () => vistaTemporizador());
