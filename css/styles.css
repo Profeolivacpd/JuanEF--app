@@ -517,6 +517,7 @@ body[data-vista="proyectar"] .aviso-version { bottom: .75rem; }
   --sda1: #66751c; --sda1-claro: #f1f5dc;
   --sda4: #1f6f9a; --sda4-claro: #e0f1fa;
   --sda5: #e3b400; --sda5-texto: #5a4500; --sda5-claro: #fff6cf;
+  --sdanav: #7a1f3d; --sdanav-claro: #f9e6ec;
   --azul-cielo: #2f7fc1;
 }
 @media (prefers-color-scheme: dark) {
@@ -528,6 +529,7 @@ body[data-vista="proyectar"] .aviso-version { bottom: .75rem; }
     --sda1: #c3d36b; --sda1-claro: #23280f;
     --sda4: #86c8ec; --sda4-claro: #102631;
     --sda5: #ffd84d; --sda5-texto: #ffd84d; --sda5-claro: #2e2706;
+    --sdanav: #f2a3b8; --sdanav-claro: #2e1219;
   }
 }
 
@@ -576,6 +578,7 @@ body[data-vista="proyectar"] .aviso-version { bottom: .75rem; }
 [data-sda="sda1"] { --acento: var(--sda1); --acento-claro: var(--sda1-claro); --acento-texto: var(--sda1); }
 [data-sda="sda4"] { --acento: var(--sda4); --acento-claro: var(--sda4-claro); --acento-texto: var(--sda4); }
 [data-sda="sda5"] { --acento: var(--sda5); --acento-claro: var(--sda5-claro); --acento-texto: var(--sda5-texto); }
+[data-sda="sda-navidad"] { --acento: var(--sdanav); --acento-claro: var(--sdanav-claro); --acento-texto: var(--sdanav); }
 .grupo-sda { border-left: 8px solid var(--acento, var(--borde)); }
 .grupo-sda > summary { background: var(--acento-claro, var(--superficie)); border-radius: 6px 6px 0 0; }
 
@@ -642,7 +645,7 @@ body[data-vista="proyectar"] .aviso-version { bottom: .75rem; }
 .proy__fase.fase--conclusion { background: #2e7d32; }
 .proy__indice .proy__fase { font-size: .6em; color: #fff; }
 .proy[data-sda] .proy__barra { border-bottom: 4px solid var(--acento, transparent); padding-bottom: .3rem; }
-.proy[data-sda="sda1"] { --acento: #a8bd3a; } .proy[data-sda="sda4"] { --acento: #6fb6de; } .proy[data-sda="sda5"] { --acento: #ffd21f; }
+.proy[data-sda="sda1"] { --acento: #a8bd3a; } .proy[data-sda="sda4"] { --acento: #6fb6de; } .proy[data-sda="sda5"] { --acento: #ffd21f; } .proy[data-sda="sda-navidad"] { --acento: #e88aa6; }
 
 /* Sesión */
 .sesion__fase { border-left: 8px solid var(--borde); padding-left: .75rem; }

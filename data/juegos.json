@@ -4986,7 +4986,7 @@
     "revisado": false
   },
   {
-    "id": "sda-navidad-15",
+    "id": "sda-navidad-20",
     "nombre": "Sorteo de Navidad",
     "sda_id": "sda-navidad",
     "sesion": 3,
@@ -5001,7 +5001,7 @@
     "alumnos_max": null,
     "material": [],
     "organizacion": "",
-    "desarrollo": "",
+    "desarrollo": "PENDIENTE",
     "reglas": [],
     "variantes": [],
     "adaptaciones_neae": "",

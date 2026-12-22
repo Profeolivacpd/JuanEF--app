@@ -38,7 +38,7 @@
   },
   {
     "id": "sda-navidad",
-    "titulo": "Operación Trineo",
+    "titulo": "SDA Navidad · Operación Trineo",
     "cursos": [
       6
     ],
@@ -57,6 +57,7 @@
     ],
     "metodologia": "Gamificación navideña. Aprendizaje cooperativo y por descubrimiento.",
     "producto_final": "Pasaporte navideño",
+    "producto_final_url": "recursos/pasaporte-navideno.pdf",
     "recursos": [
       {
         "tipo": "plan_lector",

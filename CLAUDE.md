@@ -82,6 +82,7 @@ Plan antes de cada fase y esperar OK. Commit al terminar cada fase.
 | criterios_evaluacion | `[{codigo, texto}]` (todos los de la ficha) |
 | metodologia | string |
 | producto_final | string |
+| producto_final_url | string opcional (archivo propio en `recursos/`, p. ej. el PDF del pasaporte; la vista de la SDA muestra "Abrir pasaporte (PDF para imprimir)") |
 | recursos | `[{tipo: "tecnologico"\|"plan_lector", titulo, url, sesion, descripcion}]` |
 | descripcion | string |
 | archivo_origen | string |

@@ -1,5 +1,5 @@
 // Service worker de la app. Al publicar cambios en la app (no en los datos), sube VERSION para que avise de la versión nueva.
-const VERSION = 'v9';
+const VERSION = 'v10';
 const CACHE_APP = `eff-app-${VERSION}`;
 const CACHE_DATOS = 'eff-datos';
 
@@ -10,6 +10,7 @@ const SHELL = [
   'js/juegos.js', 'js/notas.js', 'js/pin.js', 'js/proyeccion.js', 'js/pwa.js', 'js/router.js', 'js/sda.js', 'js/sesiones.js', 'js/storage.js', 'js/valoraciones.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png',
   'img/logo-colegio.webp',
+  'recursos/pasaporte-navideno.html', 'recursos/pasaporte-navideno.pdf',
 ];
 
 self.addEventListener('install', event => {

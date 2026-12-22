@@ -48,9 +48,11 @@ export function vistaListaSda({ juegos, sdas }) {
   return cont;
 }
 
-function bloque(titulo, contenido) {
-  return el('section', { class: 'bloque' }, el('h3', {}, titulo), contenido);
+function bloque(titulo, ...contenido) {
+  return el('section', { class: 'bloque' }, el('h3', {}, titulo), ...contenido);
 }
+// Archivo propio de la app (recursos/…), nunca una URL externa ni javascript:.
+const urlLocal = u => typeof u === 'string' && /^recursos\/[\w.-]+$/.test(u);
 
 // Pestaña «Juegos»: todas las sesiones de la SDA; las que no tienen juegos lo dicen.
 function panelJuegos(sda, deSda) {
@@ -157,7 +159,8 @@ export function vistaSda({ juegos, sdas }, id, params) {
     texto(sda.metodologia) ? bloque('Metodología', el('p', {}, texto(sda.metodologia))) : null,
     criterios.length ? bloque('Criterios de evaluación', el('ul', { class: 'criterios' }, criterios.map(c =>
       el('li', {}, el('strong', {}, texto(c.codigo)), texto(c.texto) ? ` ${texto(c.texto)}` : '')))) : null,
-    texto(sda.producto_final) ? bloque('Producto final', el('p', {}, texto(sda.producto_final))) : null,
+    texto(sda.producto_final) ? bloque('Producto final', el('p', {}, texto(sda.producto_final)),
+      urlLocal(sda.producto_final_url) ? el('a', { class: 'boton boton--secundario', href: sda.producto_final_url, target: '_blank', rel: 'noopener' }, 'Abrir pasaporte (PDF para imprimir)') : null) : null,
     texto(sda.descripcion) ? bloque('Descripción', el('p', {}, texto(sda.descripcion))) : null,
     el('div', { class: 'acciones-sda' },
       el('a', { class: 'boton boton--secundario', href: enlaceProyectar(sda.id) }, 'Proyectar SDA entera')),

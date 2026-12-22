@@ -7,29 +7,31 @@ Los informes anteriores siguen más abajo.
 ## Resultado
 - 3 sesiones, 19 juegos: activación 3 · aplicación 12 · conclusión 4. Los 19 tienen vídeo de Instagram (enlaces de la ficha). 15 tienen reglas.
 - Recursos: 3 de plan lector (las motivaciones). Criterios: 6.3.1 y 6.4.1, con el texto resumido de la ficha.
-- Id: `sda-navidad` (juegos `sda-navidad-01` a `-19`). Producto final: «Pasaporte navideño».
+- Id: `sda-navidad`, título «SDA Navidad · Operación Trineo». Juegos `sda-navidad-01` a `-20` (no existe `-15`: era El Rey Mago). Producto final: «Pasaporte navideño».
+- Pasaporte: `recursos/pasaporte-navideno.pdf` y `.html` (A4, una página, B/N), sin modificar; la SDA enlaza el PDF («Abrir pasaporte (PDF para imprimir)») y quedan en la caché sin conexión.
+- Color de la SDA: granate (#7a1f3d en claro, #f2a3b8 en oscuro, #e88aa6 en proyección), sin dibujo propio.
 
 ## Respuestas de Juan (22/12/2026)
-1. **Nombre e id:** «SDA Navidad», id `sda-navidad`.
+1. **Nombre e id:** «SDA Navidad · Operación Trineo», id `sda-navidad`.
 2. **Motivaciones** (Mensaje del Polo Norte, El robo del Grinch, La pista a oscuras): van como recursos de plan lector de su sesión.
 3. **Mismo vídeo en dos juegos:** es correcto; Estatuas navideñas y Luz roja de Rodolfo salen en el mismo reel (Dgid3V9ETa6).
-4. **El Rey Mago se sustituye por «Sorteo de Navidad»** (reel DhKcpzcANzJ). La ficha no trae su descripción, así que va solo con nombre y vídeo.
+4. **El Rey Mago se quita y en su lugar va «Sorteo de Navidad»** (`sda-navidad-20`, sesión 3, aplicación, orden 3; reel DhKcpzcANzJ). Desarrollo «PENDIENTE»: Juan no lo ha descrito y no se saca del reel.
 
 ## Otras decisiones
-4. **Sesión 1, El árbol de Navidad:** la tarjeta añade «Termómetro de emociones y, si se cumplió el Código Elfo, Llave de la Energía», que parece del cierre. Lo he dejado fuera del juego, igual que «Ronda de ánimos… Llave de los Regalos» (sesión 2) y «Coevaluación y Llave de la Estrella» (sesión 3): son reflexión sin enlace.
-5. **Sesión 3, conclusión:** hay dos actividades, ¡Jo, jo, jo! y el reto final de baile en fila con aros. Están como dos juegos. Los gestos de ¡Jo, jo, jo! (de Notas) están en sus reglas.
-6. **Trimestre:** diciembre → 1.er trimestre.
-7. **No importado** (no hay campo en el modelo): instrumentos de evaluación (lista de control de autorregulación, observación directa, termómetro de emociones, ronda de ánimos, coevaluación y rúbrica); el pasaporte navideño está como producto final. Las misiones de cada sesión están en la descripción de la SDA.
+1. **Sesión 1, El árbol de Navidad:** la tarjeta añade «Termómetro de emociones y, si se cumplió el Código Elfo, Llave de la Energía», que parece del cierre. Lo he dejado fuera del juego, igual que «Ronda de ánimos… Llave de los Regalos» (sesión 2) y «Coevaluación y Llave de la Estrella» (sesión 3): son reflexión sin enlace.
+2. **Sesión 3, conclusión:** hay dos actividades, ¡Jo, jo, jo! y el reto final de baile en fila con aros. Están como dos juegos. Los gestos de ¡Jo, jo, jo! (de Notas) están en sus reglas.
+3. **Trimestre:** diciembre → 1.er trimestre.
+4. **No importado** (no hay campo en el modelo): instrumentos de evaluación (lista de control de autorregulación, observación directa, termómetro de emociones, ronda de ánimos, coevaluación y rúbrica); el pasaporte navideño está como producto final. Las misiones de cada sesión están en la descripción de la SDA.
 
 ## Campos vacíos
 - Espacio (19), variantes (19), alumnos_min/max, adaptaciones NEAE e imagen_ficha.
-- Organización vacía en 2 (Estatuas navideñas y Sorteo de Navidad). Material vacío en 4 (Papá Noel busca renos, Luz roja de Rodolfo, Sorteo de Navidad, ¡Jo, jo, jo!). Sorteo de Navidad tampoco tiene desarrollo ni reglas.
+- Organización vacía en 2 (Estatuas navideñas y Sorteo de Navidad). Material vacío en 4 (Papá Noel busca renos, Luz roja de Rodolfo, Sorteo de Navidad, ¡Jo, jo, jo!). Sorteo de Navidad tiene el desarrollo «PENDIENTE» y no tiene reglas.
 - La organización y el material se han sacado del propio texto del juego y de los Recursos de cada sesión.
 
 ## Juegos detectados (todos con ▶ Instagram)
 **Sesión 1** (Misión «Despertar a los renos»): Pilla-regalos · Act. — Papá Noel busca renos · Apl. — El árbol de Navidad · Apl. — Estatuas navideñas · Apl. — Encender las luces · Apl. — Luz roja de Rodolfo · Concl.
 **Sesión 2** (Misión «Rescatar los regalos»): Protege el árbol del Grinch · Act. — Guerra de bolas de nieve · Apl. — Muñeco de nieve exprés · Apl. — Esquí alpino · Apl. — Carrera de trineos · Apl. — Construir el iglú · Concl.
-**Sesión 3** (Misión «¡Despegue!»): Completar las luces · Act. — Derriba la estrella · Apl. — Sorteo de Navidad · Apl. (sustituye a El Rey Mago; solo nombre y vídeo) — Abetos locos · Apl. — La gran bola de nieve · Apl. — ¡Jo, jo, jo! · Concl. — Reto final: baile en fila con aros · Concl.
+**Sesión 3** (Misión «¡Despegue!»): Completar las luces · Act. — Derriba la estrella · Apl. — Sorteo de Navidad · Apl. (sustituye a El Rey Mago; desarrollo PENDIENTE) — Abetos locos · Apl. — La gran bola de nieve · Apl. — ¡Jo, jo, jo! · Concl. — Reto final: baile en fila con aros · Concl.
 
 ---
 
